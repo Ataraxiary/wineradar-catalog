@@ -1,19 +1,22 @@
 # WineRadar 完整商品目录
 
-数据快照：2026/11/28 17:01:21 +08:00；本轮状态：partial；商品 338 款，规格 646 条。
+数据快照：2026/11/29 05:02:17 +08:00；本轮状态：partial；商品 338 款，规格 646 条。
 
 结构化权威数据：[catalog.json](https://ataraxiary.github.io/wineradar-catalog/catalog.json)；[更新与失败状态](https://ataraxiary.github.io/wineradar-catalog/status.md)。价格为规格总价。库存“未知”不等于售罄；最后验证时间表示历史成功读取时间，不表示当前仍有库存。
 
 | 商品 ID | 名称 | 年份 | 规格 / SKU | 价格（CNY） | 商品库存状态 | SKU 库存状态 | 当前 SKU 库存 | 库存最后验证时间（北京时间） | 原商品链接 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 198117 | Tenuta di Arceno Arcanum Toscana IGT 2008 1500ml | 未标示 | 单支（SKU 395105） | ¥1099.00 | 在售 | 在售 | 1 | 2026/11/28 17:00:20 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198117) |
-| 198095 | Alfred Gratien Cuvee Passation Brut 2008 1.5L | 未标示 | 单支礼盒装（SKU 395032） | ¥3999.00 | 在售 | 在售 | 5 | 2026/11/28 17:00:08 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198095) |
-| 198052 | E. Guigal Cote Rotie La Mouline 2020 | 2020 | 单支（SKU 395062） | ¥2999.00 | 在售 | 在售 | 2 | 2026/11/28 16:59:55 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198052) |
-| 194364 | Cuvee Victoire Gold VIntage Limited Edition 2012 | 2012 | 单支（SKU 393432） | ¥269.00 | 在售 | 在售 | 7 | 2026/11/28 16:59:44 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=194364) |
-| 194364 | Cuvee Victoire Gold VIntage Limited Edition 2012 | 2012 | 双支装（SKU 393433） | ¥529.00 | 在售 | 在售 | 7 | 2026/11/28 16:59:44 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=194364) |
-| 194364 | Cuvee Victoire Gold VIntage Limited Edition 2012 | 2012 | 六支装（SKU 393434） | ¥1559.00 | 在售 | 在售 | 7 | 2026/11/28 16:59:44 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=194364) |
-| 192729 | Le Petit beylot  AOC  2018 | 2018 | 六支装（SKU 384252） | ¥99.90 | 在售 | 在售 | 10 | 2026/11/28 16:58:41 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=192729) |
-| 192729 | Le Petit beylot  AOC  2018 | 2018 | 十二支原箱（SKU 384253） | ¥189.00 | 在售 | 在售 | 5 | 2026/11/28 16:58:41 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=192729) |
+| 179037 | Weingut Georg Muller Hassel Alte Reben Riesling VDP Grosse Lage(Old Vines) 2020 | 2020 | 单支（SKU 355460） | ¥199.00 | 在售 | 在售 | 3 | 2026/11/29 05:00:20 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=179037) |
+| 179037 | Weingut Georg Muller Hassel Alte Reben Riesling VDP Grosse Lage(Old Vines) 2020 | 2020 | 双支装（SKU 355461） | ¥389.00 | 在售 | 在售 | 3 | 2026/11/29 05:00:20 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=179037) |
+| 179037 | Weingut Georg Muller Hassel Alte Reben Riesling VDP Grosse Lage(Old Vines) 2020 | 2020 | 六支装（SKU 355462） | ¥1150.00 | 在售 | 在售 | 1 | 2026/11/29 05:00:20 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=179037) |
+| 198117 | Tenuta di Arceno Arcanum Toscana IGT 2008 1500ml | 未标示 | 单支（SKU 395105） | ¥1099.00 | 未知 | 未知 | 未知 | 2026/11/28 17:00:20 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198117) |
+| 198095 | Alfred Gratien Cuvee Passation Brut 2008 1.5L | 未标示 | 单支礼盒装（SKU 395032） | ¥3999.00 | 未知 | 未知 | 未知 | 2026/11/28 17:00:08 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198095) |
+| 198052 | E. Guigal Cote Rotie La Mouline 2020 | 2020 | 单支（SKU 395062） | ¥2999.00 | 未知 | 未知 | 未知 | 2026/11/28 16:59:55 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198052) |
+| 194364 | Cuvee Victoire Gold VIntage Limited Edition 2012 | 2012 | 单支（SKU 393432） | ¥269.00 | 未知 | 未知 | 未知 | 2026/11/28 16:59:44 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=194364) |
+| 194364 | Cuvee Victoire Gold VIntage Limited Edition 2012 | 2012 | 双支装（SKU 393433） | ¥529.00 | 未知 | 未知 | 未知 | 2026/11/28 16:59:44 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=194364) |
+| 194364 | Cuvee Victoire Gold VIntage Limited Edition 2012 | 2012 | 六支装（SKU 393434） | ¥1559.00 | 未知 | 未知 | 未知 | 2026/11/28 16:59:44 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=194364) |
+| 192729 | Le Petit beylot  AOC  2018 | 2018 | 六支装（SKU 384252） | ¥99.90 | 未知 | 未知 | 未知 | 2026/11/28 16:58:41 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=192729) |
+| 192729 | Le Petit beylot  AOC  2018 | 2018 | 十二支原箱（SKU 384253） | ¥189.00 | 未知 | 未知 | 未知 | 2026/11/28 16:58:41 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=192729) |
 | 198022 | Jean-Marc Millot Clos de Vougeot Grand Cru Grand Maupertui 2019 | 2019 | 单支（SKU 395345） | ¥2299.00 | 未知 | 未知 | 未知 | 2026/11/26 06:41:10 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198022) |
 | 198007 | Mahoney Vineyards Carneros Pinot Noir 2016 | 2016 | 单支（SKU 395330） | ¥168.00 | 未知 | 未知 | 未知 | 2026/11/26 06:40:57 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198007) |
 | 198007 | Mahoney Vineyards Carneros Pinot Noir 2016 | 2016 | 双支装（SKU 395331） | ¥329.00 | 未知 | 未知 | 未知 | 2026/11/26 06:40:57 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198007) |
@@ -644,9 +647,6 @@
 | 185232 | Santa Julia 'La Oveja' Blanco Natural 2022 | 2022 | 单支（SKU 369243） | ¥99.90 | 未知 | 未知 | 未知 | 2026/11/3 07:45:11 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=185232) |
 | 185232 | Santa Julia 'La Oveja' Blanco Natural 2022 | 2022 | 双支装（SKU 369244） | ¥189.00 | 未知 | 未知 | 未知 | 2026/11/3 07:45:11 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=185232) |
 | 185232 | Santa Julia 'La Oveja' Blanco Natural 2022 | 2022 | 六支装（SKU 369245） | ¥550.00 | 未知 | 未知 | 未知 | 2026/11/3 07:45:11 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=185232) |
-| 179037 | Weingut Georg Muller Hassel Alte Reben Riesling VDP Grosse Lage(Old Vines) 2020 | 2020 | 单支（SKU 355460） | ¥199.00 | 未知 | 未知 | 未知 | 2026/11/3 07:33:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=179037) |
-| 179037 | Weingut Georg Muller Hassel Alte Reben Riesling VDP Grosse Lage(Old Vines) 2020 | 2020 | 双支装（SKU 355461） | ¥389.00 | 未知 | 未知 | 未知 | 2026/11/3 07:33:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=179037) |
-| 179037 | Weingut Georg Muller Hassel Alte Reben Riesling VDP Grosse Lage(Old Vines) 2020 | 2020 | 六支装（SKU 355462） | ¥1150.00 | 未知 | 未知 | 未知 | 2026/11/3 07:33:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=179037) |
 | 167797 | E.Guigal Cotes-du-Rhone Rouge | 2021 | 双支装（SKU 332928） | ¥219.90 | 未知 | 未知 | 未知 | 2026/11/3 07:32:10 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=167797) |
 | 167797 | E.Guigal Cotes-du-Rhone Rouge | 2021 | 六支装（SKU 332929） | ¥629.90 | 未知 | 未知 | 未知 | 2026/11/3 07:32:10 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=167797) |
 | 167797 | E.Guigal Cotes-du-Rhone Rouge | 2021 | 十二支装（SKU 332930） | ¥1199.90 | 未知 | 未知 | 未知 | 2026/11/3 07:32:10 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=167797) |
