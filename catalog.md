@@ -1,16 +1,16 @@
 # WineRadar 完整商品目录
 
-数据快照：2026/11/29 16:53:05 +08:00；本轮状态：partial；商品 340 款，规格 648 条。
+数据快照：2026/11/29 16:53:05 +08:00；本轮状态：failed；商品 340 款，规格 648 条。
 
 结构化权威数据：[catalog.json](https://ataraxiary.github.io/wineradar-catalog/catalog.json)；[更新与失败状态](https://ataraxiary.github.io/wineradar-catalog/status.md)。价格为规格总价。库存“未知”不等于售罄；最后验证时间表示历史成功读取时间，不表示当前仍有库存。
 
 | 商品 ID | 名称 | 年份 | 规格 / SKU | 价格（CNY） | 商品库存状态 | SKU 库存状态 | 当前 SKU 库存 | 库存最后验证时间（北京时间） | 原商品链接 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 196869 | Vina Ijalba 'Ijalba' Graciano Rioja DOCa | 未标示 | 单支（SKU 393015） | ¥169.90 | 在售 | 在售 | 3 | 2026/11/29 16:52:04 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196869) |
-| 196869 | Vina Ijalba 'Ijalba' Graciano Rioja DOCa | 未标示 | 双支装（SKU 393016） | ¥328.00 | 在售 | 在售 | 2 | 2026/11/29 16:52:04 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196869) |
-| 198122 | Le Ragnaie Fornace Brunello di Montalcino DOCG 2015 | 2015 | 单支（SKU 395116） | ¥699.00 | 在售 | 在售 | 2 | 2026/11/29 16:51:54 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198122) |
-| 196952 | Domaine Michel Gros Gevrey-Chambertin La Platiere 2022 | 2022 | 单支（SKU 394984） | ¥699.00 | 在售 | 在售 | 6 | 2026/11/29 16:51:18 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196952) |
-| 197040 | Nin-Ortiz Selma - 2020 | 2020 | 单支（SKU 393346） | ¥429.00 | 在售 | 在售 | 6 | 2026/11/29 16:51:08 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=197040) |
+| 196869 | Vina Ijalba 'Ijalba' Graciano Rioja DOCa | 未标示 | 单支（SKU 393015） | ¥169.90 | 未知 | 未知 | 未知 | 2026/11/29 16:52:04 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196869) |
+| 196869 | Vina Ijalba 'Ijalba' Graciano Rioja DOCa | 未标示 | 双支装（SKU 393016） | ¥328.00 | 未知 | 未知 | 未知 | 2026/11/29 16:52:04 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196869) |
+| 198122 | Le Ragnaie Fornace Brunello di Montalcino DOCG 2015 | 2015 | 单支（SKU 395116） | ¥699.00 | 未知 | 未知 | 未知 | 2026/11/29 16:51:54 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198122) |
+| 196952 | Domaine Michel Gros Gevrey-Chambertin La Platiere 2022 | 2022 | 单支（SKU 394984） | ¥699.00 | 未知 | 未知 | 未知 | 2026/11/29 16:51:18 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196952) |
+| 197040 | Nin-Ortiz Selma - 2020 | 2020 | 单支（SKU 393346） | ¥429.00 | 未知 | 未知 | 未知 | 2026/11/29 16:51:08 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=197040) |
 | 179037 | Weingut Georg Muller Hassel Alte Reben Riesling VDP Grosse Lage(Old Vines) 2020 | 2020 | 单支（SKU 355460） | ¥199.00 | 未知 | 未知 | 未知 | 2026/11/29 05:00:20 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=179037) |
 | 179037 | Weingut Georg Muller Hassel Alte Reben Riesling VDP Grosse Lage(Old Vines) 2020 | 2020 | 双支装（SKU 355461） | ¥389.00 | 未知 | 未知 | 未知 | 2026/11/29 05:00:20 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=179037) |
 | 179037 | Weingut Georg Muller Hassel Alte Reben Riesling VDP Grosse Lage(Old Vines) 2020 | 2020 | 六支装（SKU 355462） | ¥1150.00 | 未知 | 未知 | 未知 | 2026/11/29 05:00:20 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=179037) |
