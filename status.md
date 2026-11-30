@@ -4,37 +4,48 @@
 
 | 字段 | 值 |
 | --- | --- |
-| 采集状态 | failed |
-| 目录商品数 | 340 |
+| 采集状态 | partial |
+| 目录商品数 | 341 |
 | 持久队列累计候选 ID 数 | 720 |
 | 本轮页面观察到的唯一候选 ID 数 | 0 |
-| 尚未验证详情的候选 ID 数 | 378 |
-| 历史已验证详情商品数 | 340 |
-| 历史已验证库存 SKU 数 | 648 |
-| 本轮成功更新 | 0 |
+| 尚未验证详情的候选 ID 数 | 377 |
+| 历史已验证详情商品数 | 341 |
+| 历史已验证库存 SKU 数 | 649 |
+| 本轮成功更新 | 1 |
 | 本轮公开接口恢复成功 | 0 |
-| 本轮详情成功率 | 0.0% |
-| 本轮运行耗时 | 243 秒 |
-| 本轮已验证库存 SKU 数 | 0 |
-| 本轮失败 | 3 |
-| 本轮不适合公开目录的商品 | 0 |
-| 价格保密待复查候选 ID 数 | 68 |
+| 本轮详情成功率 | 50.0% |
+| 本轮运行耗时 | 290 秒 |
+| 本轮已验证库存 SKU 数 | 1 |
+| 本轮失败 | 1 |
+| 本轮不适合公开目录的商品 | 13 |
+| 价格保密待复查候选 ID 数 | 69 |
 | 当前库存未知商品数 | 340 |
 | 历史库存已失效的商品数 | 340 |
 | 保留历史数据 | 是 |
-| 商品目录快照时间（北京时间） | 2026/11/29 16:53:05 +08:00 |
-| 最近成功采集时间（北京时间） | 2026/11/29 16:53:05 +08:00 |
-| 最近采集结束时间（北京时间） | 2026/11/30 05:22:56 +08:00 |
-| 数据新鲜度界限（北京时间） | 2026/11/30 10:53:05 +08:00 |
-| 最近采集运行链接 | [GitHub Actions](https://github.com/Ataraxiary/wineradar-catalog/actions/runs/46311394099) |
+| 商品目录快照时间（北京时间） | 2026/11/30 17:58:45 +08:00 |
+| 最近成功采集时间（北京时间） | 2026/11/30 17:58:45 +08:00 |
+| 最近采集结束时间（北京时间） | 2026/11/30 17:58:45 +08:00 |
+| 数据新鲜度界限（北京时间） | 2026/12/1 11:58:45 +08:00 |
+| 最近采集运行链接 | [GitHub Actions](https://github.com/Ataraxiary/wineradar-catalog/actions/runs/46394739945) |
 
 ## 本轮失败或未入库记录
 
 | 商品 ID | 代码 | 原因 | 时间（北京时间） |
 | --- | --- | --- | --- |
-| 167797 | response_timeout | Timed out waiting for detail+inventory; no transport failure reported | 2026/11/30 05:20:10 +08:00 |
-| 197888 | response_timeout | Timed out waiting for detail+inventory; no transport failure reported | 2026/11/30 05:21:33 +08:00 |
-| 197889 | response_timeout | Timed out waiting for detail+inventory; no transport failure reported | 2026/11/30 05:22:56 +08:00 |
+| 167797 | response_timeout | Timed out waiting for detail+inventory; no transport failure reported | 2026/11/30 17:55:15 +08:00 |
+| 197888 | price_not_public | Public page does not display a product price | 2026/11/30 17:55:59 +08:00 |
+| 197889 | price_not_public | Public page does not display a product price | 2026/11/30 17:56:12 +08:00 |
+| 196529 | price_not_public | Public page does not display a product price | 2026/11/30 17:56:25 +08:00 |
+| 197896 | price_not_public | Public page does not display a product price | 2026/11/30 17:56:37 +08:00 |
+| 191694 | price_not_public | Public page does not display a product price | 2026/11/30 17:56:50 +08:00 |
+| 198008 | price_not_public | Public page does not display a product price | 2026/11/30 17:57:02 +08:00 |
+| 198017 | price_not_public | Public page does not display a product price | 2026/11/30 17:57:15 +08:00 |
+| 198027 | price_not_public | Public page does not display a product price | 2026/11/30 17:57:26 +08:00 |
+| 196546 | price_not_public | Public page does not display a product price | 2026/11/30 17:57:38 +08:00 |
+| 192162 | price_not_public | Public page does not display a product price | 2026/11/30 17:57:50 +08:00 |
+| 197885 | price_not_public | Public page does not display a product price | 2026/11/30 17:58:02 +08:00 |
+| 197985 | price_not_public | Public page does not display a product price | 2026/11/30 17:58:25 +08:00 |
+| 197398 | price_not_public | Public page does not display a product price | 2026/11/30 17:58:37 +08:00 |
 
 ## 本轮发现入口
 
@@ -49,7 +60,7 @@
 | --- | --- |
 | 法国 | 120 |
 | 意大利 | 95 |
-| 澳大利亚 | 30 |
+| 澳大利亚 | 31 |
 | 新西兰 | 25 |
 | 西班牙 | 22 |
 | 智利 | 19 |
