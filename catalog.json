@@ -55158,10 +55158,13 @@
       ],
       "minPrice": 139,
       "currency": "CNY",
-      "availability": "available",
+      "availability": "unknown",
       "observedAt": "2026-11-30T09:58:12.784Z",
-      "collectionStatus": "success",
-      "lastAttemptError": null,
+      "collectionStatus": "retained",
+      "lastAttemptError": {
+        "code": "not_refreshed",
+        "message": "Inventory was not refreshed in this collection"
+      },
       "verificationMethod": "page_xhr_visible_price",
       "discoverySources": [
         {
@@ -55176,9 +55179,9 @@
           "name": "单支",
           "price": "139.00",
           "currency": "CNY",
-          "inventory": 6,
+          "inventory": null,
           "lastKnownInventory": 6,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-11-30T09:58:12.784Z",
           "inventoryConflict": true,
           "components": [
