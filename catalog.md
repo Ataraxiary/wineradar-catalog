@@ -1,13 +1,19 @@
 # WineRadar 完整商品目录
 
-数据快照：2026/12/2 19:55:03 +08:00；本轮状态：partial；商品 342 款，规格 651 条。
+数据快照：2026/12/3 23:59:48 +08:00；本轮状态：partial；商品 345 款，规格 657 条。
 
 结构化权威数据：[catalog.json](https://ataraxiary.github.io/wineradar-catalog/catalog.json)；[更新与失败状态](https://ataraxiary.github.io/wineradar-catalog/status.md)。价格为规格总价。库存“未知”不等于售罄；最后验证时间表示历史成功读取时间，不表示当前仍有库存。
 
 | 商品 ID | 名称 | 年份 | 规格 / SKU | 价格（CNY） | 商品库存状态 | SKU 库存状态 | 当前 SKU 库存 | 库存最后验证时间（北京时间） | 原商品链接 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 192366 | Paddy Borthwick Sauvignon Blanc 2025 | 2025 | 双支装（SKU 383194） | ¥179.90 | 在售 | 在售 | 6 | 2026/12/2 19:52:45 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=192366) |
-| 192366 | Paddy Borthwick Sauvignon Blanc 2025 | 2025 | 六支原箱（SKU 383195） | ¥529.00 | 在售 | 在售 | 6 | 2026/12/2 19:52:45 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=192366) |
+| 198188 | Alessandro e Gian Natale Fantino 'Cascina Dardi' Barolo Riserva 2008 | 2008 | 单支（SKU 395216） | ¥599.00 | 在售 | 在售 | 2 | 2026/12/3 23:59:27 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198188) |
+| 198178 | Elio Grasso Barolo Riserva Runcot 2015 | 2015 | 单支（SKU 395324） | ¥1799.00 | 在售 | 在售 | 4 | 2026/12/3 23:59:01 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198178) |
+| 198164 | E.Guigal Cotes-du-Rhone Rouge | 2021 | 单支（SKU 395325） | ¥119.00 | 在售 | 在售 | 6 | 2026/12/3 23:58:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198164) |
+| 198164 | E.Guigal Cotes-du-Rhone Rouge | 2021 | 双支装（SKU 395177） | ¥219.90 | 在售 | 在售 | 6 | 2026/12/3 23:58:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198164) |
+| 198164 | E.Guigal Cotes-du-Rhone Rouge | 2021 | 六支装（SKU 395178） | ¥629.90 | 在售 | 在售 | 6 | 2026/12/3 23:58:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198164) |
+| 198164 | E.Guigal Cotes-du-Rhone Rouge | 2021 | 十二支装（SKU 395179） | ¥1199.90 | 在售 | 在售 | 6 | 2026/12/3 23:58:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198164) |
+| 192366 | Paddy Borthwick Sauvignon Blanc 2025 | 2025 | 双支装（SKU 383194） | ¥179.90 | 未知 | 未知 | 未知 | 2026/12/2 19:52:45 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=192366) |
+| 192366 | Paddy Borthwick Sauvignon Blanc 2025 | 2025 | 六支原箱（SKU 383195） | ¥529.00 | 未知 | 未知 | 未知 | 2026/12/2 19:52:45 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=192366) |
 | 197905 | Small Wonder Landscape Blanco White 2025 | 2025 | 单支（SKU 395003） | ¥139.00 | 未知 | 未知 | 未知 | 2026/11/30 17:58:12 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=197905) |
 | 196869 | Vina Ijalba 'Ijalba' Graciano Rioja DOCa | 未标示 | 单支（SKU 393015） | ¥169.90 | 未知 | 未知 | 未知 | 2026/11/29 16:52:04 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196869) |
 | 196869 | Vina Ijalba 'Ijalba' Graciano Rioja DOCa | 未标示 | 双支装（SKU 393016） | ¥328.00 | 未知 | 未知 | 未知 | 2026/11/29 16:52:04 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196869) |
