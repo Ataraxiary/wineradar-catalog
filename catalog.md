@@ -1,17 +1,31 @@
 # WineRadar 完整商品目录
 
-数据快照：2026/12/3 23:59:48 +08:00；本轮状态：partial；商品 345 款，规格 657 条。
+数据快照：2026/12/4 21:39:54 +08:00；本轮状态：partial；商品 349 款，规格 665 条。
 
 结构化权威数据：[catalog.json](https://ataraxiary.github.io/wineradar-catalog/catalog.json)；[更新与失败状态](https://ataraxiary.github.io/wineradar-catalog/status.md)。价格为规格总价。库存“未知”不等于售罄；最后验证时间表示历史成功读取时间，不表示当前仍有库存。
 
 | 商品 ID | 名称 | 年份 | 规格 / SKU | 价格（CNY） | 商品库存状态 | SKU 库存状态 | 当前 SKU 库存 | 库存最后验证时间（北京时间） | 原商品链接 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 198188 | Alessandro e Gian Natale Fantino 'Cascina Dardi' Barolo Riserva 2008 | 2008 | 单支（SKU 395216） | ¥599.00 | 在售 | 在售 | 2 | 2026/12/3 23:59:27 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198188) |
-| 198178 | Elio Grasso Barolo Riserva Runcot 2015 | 2015 | 单支（SKU 395324） | ¥1799.00 | 在售 | 在售 | 4 | 2026/12/3 23:59:01 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198178) |
-| 198164 | E.Guigal Cotes-du-Rhone Rouge | 2021 | 单支（SKU 395325） | ¥119.00 | 在售 | 在售 | 6 | 2026/12/3 23:58:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198164) |
-| 198164 | E.Guigal Cotes-du-Rhone Rouge | 2021 | 双支装（SKU 395177） | ¥219.90 | 在售 | 在售 | 6 | 2026/12/3 23:58:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198164) |
-| 198164 | E.Guigal Cotes-du-Rhone Rouge | 2021 | 六支装（SKU 395178） | ¥629.90 | 在售 | 在售 | 6 | 2026/12/3 23:58:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198164) |
-| 198164 | E.Guigal Cotes-du-Rhone Rouge | 2021 | 十二支装（SKU 395179） | ¥1199.90 | 在售 | 在售 | 6 | 2026/12/3 23:58:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198164) |
+| 198234 | Nervi Conterno Vigna Molsino Gattinara DOCG 2018 | 2018 | 单支（SKU 395319） | ¥999.00 | 在售 | 在售 | 2 | 2026/12/4 21:39:46 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198234) |
+| 195106 | Porganyi Winery Tokaji Szamorodni sweet 2018 | 2018 | 单支（SKU 389106） | ¥69.90 | 在售 | 在售 | 5 | 2026/12/4 21:38:50 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195106) |
+| 195106 | Porganyi Winery Tokaji Szamorodni sweet 2018 | 2018 | 双支装（SKU 389107） | ¥129.90 | 在售 | 在售 | 5 | 2026/12/4 21:38:50 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195106) |
+| 195106 | Porganyi Winery Tokaji Szamorodni sweet 2018 | 2018 | 六支原箱（SKU 389108） | ¥379.90 | 在售 | 在售 | 5 | 2026/12/4 21:38:50 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195106) |
+| 198078 | Torre de Ona Martelo Rioja DOCa 2016 | 2016 | 单支（SKU 395072） | ¥269.00 | 在售 | 在售 | 7 | 2026/12/4 21:38:26 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198078) |
+| 198078 | Torre de Ona Martelo Rioja DOCa 2016 | 2016 | 双支装（SKU 395073） | ¥529.00 | 在售 | 在售 | 7 | 2026/12/4 21:38:26 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198078) |
+| 198078 | Torre de Ona Martelo Rioja DOCa 2016 | 2016 | 六支装（SKU 395074） | ¥1579.00 | 在售 | 在售 | 3 | 2026/12/4 21:38:26 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198078) |
+| 197831 | La Spinetta Vursu Vigneto Starderi, Barbaresco DOCG 2014 | 2014 | 单支（SKU 395361） | ¥899.00 | 在售 | 在售 | 3 | 2026/12/4 21:38:01 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=197831) |
+| 195035 | Villa Granda prosecco DOC Treviso Extra Dry Millesimato | 2022 | 单支（SKU 389114） | ¥89.90 | 在售 | 在售 | 1 | 2026/12/4 21:37:49 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195035) |
+| 195035 | Villa Granda prosecco DOC Treviso Extra Dry Millesimato | 2022 | 双支装（SKU 389115） | ¥175.00 | 在售 | 售罄 | 0 | 2026/12/4 21:37:49 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195035) |
+| 195035 | Villa Granda prosecco DOC Treviso Extra Dry Millesimato | 2022 | 六支装（SKU 389116） | ¥499.90 | 在售 | 售罄 | 0 | 2026/12/4 21:37:49 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195035) |
+| 197762 | Domaine Trapet Pere et Fils Gevrey-Chambertin Ostrea | 2020 | 单支（SKU 395365） | ¥669.00 | 在售 | 在售 | 5 | 2026/12/4 21:37:37 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=197762) |
+| 197762 | Domaine Trapet Pere et Fils Gevrey-Chambertin Ostrea | 2020 | 双支装（SKU 395366） | ¥1329.00 | 在售 | 在售 | 5 | 2026/12/4 21:37:37 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=197762) |
+| 197762 | Domaine Trapet Pere et Fils Gevrey-Chambertin Ostrea | 2020 | 六支装（SKU 395367） | ¥3969.00 | 在售 | 在售 | 5 | 2026/12/4 21:37:37 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=197762) |
+| 198188 | Alessandro e Gian Natale Fantino 'Cascina Dardi' Barolo Riserva 2008 | 2008 | 单支（SKU 395216） | ¥599.00 | 未知 | 未知 | 未知 | 2026/12/3 23:59:27 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198188) |
+| 198178 | Elio Grasso Barolo Riserva Runcot 2015 | 2015 | 单支（SKU 395324） | ¥1799.00 | 未知 | 未知 | 未知 | 2026/12/3 23:59:01 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198178) |
+| 198164 | E.Guigal Cotes-du-Rhone Rouge | 2021 | 单支（SKU 395325） | ¥119.00 | 未知 | 未知 | 未知 | 2026/12/3 23:58:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198164) |
+| 198164 | E.Guigal Cotes-du-Rhone Rouge | 2021 | 双支装（SKU 395177） | ¥219.90 | 未知 | 未知 | 未知 | 2026/12/3 23:58:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198164) |
+| 198164 | E.Guigal Cotes-du-Rhone Rouge | 2021 | 六支装（SKU 395178） | ¥629.90 | 未知 | 未知 | 未知 | 2026/12/3 23:58:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198164) |
+| 198164 | E.Guigal Cotes-du-Rhone Rouge | 2021 | 十二支装（SKU 395179） | ¥1199.90 | 未知 | 未知 | 未知 | 2026/12/3 23:58:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198164) |
 | 192366 | Paddy Borthwick Sauvignon Blanc 2025 | 2025 | 双支装（SKU 383194） | ¥179.90 | 未知 | 未知 | 未知 | 2026/12/2 19:52:45 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=192366) |
 | 192366 | Paddy Borthwick Sauvignon Blanc 2025 | 2025 | 六支原箱（SKU 383195） | ¥529.00 | 未知 | 未知 | 未知 | 2026/12/2 19:52:45 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=192366) |
 | 197905 | Small Wonder Landscape Blanco White 2025 | 2025 | 单支（SKU 395003） | ¥139.00 | 未知 | 未知 | 未知 | 2026/11/30 17:58:12 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=197905) |
@@ -625,12 +639,6 @@
 | 195232 | Schloss Saarstein Serriger Schloss Saarsteiner Riesling Kabinett 2022 | 2022 | 单支（SKU 389399） | ¥138.00 | 未知 | 未知 | 未知 | 2026/11/3 16:00:55 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195232) |
 | 195232 | Schloss Saarstein Serriger Schloss Saarsteiner Riesling Kabinett 2022 | 2022 | 双支装（SKU 389400） | ¥268.00 | 未知 | 未知 | 未知 | 2026/11/3 16:00:55 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195232) |
 | 195232 | Schloss Saarstein Serriger Schloss Saarsteiner Riesling Kabinett 2022 | 2022 | 六支装（SKU 389401） | ¥799.00 | 未知 | 未知 | 未知 | 2026/11/3 16:00:55 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195232) |
-| 195106 | Porganyi Winery Tokaji Szamorodni sweet 2018 | 2018 | 单支（SKU 389106） | ¥69.90 | 未知 | 未知 | 未知 | 2026/11/3 16:00:33 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195106) |
-| 195106 | Porganyi Winery Tokaji Szamorodni sweet 2018 | 2018 | 双支装（SKU 389107） | ¥129.90 | 未知 | 未知 | 未知 | 2026/11/3 16:00:33 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195106) |
-| 195106 | Porganyi Winery Tokaji Szamorodni sweet 2018 | 2018 | 六支原箱（SKU 389108） | ¥379.90 | 未知 | 未知 | 未知 | 2026/11/3 16:00:33 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195106) |
-| 195035 | Villa Granda prosecco DOC Treviso Extra Dry Millesimato | 2022 | 单支（SKU 389114） | ¥89.90 | 未知 | 未知 | 未知 | 2026/11/3 16:00:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195035) |
-| 195035 | Villa Granda prosecco DOC Treviso Extra Dry Millesimato | 2022 | 双支装（SKU 389115） | ¥175.00 | 未知 | 未知 | 未知 | 2026/11/3 16:00:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195035) |
-| 195035 | Villa Granda prosecco DOC Treviso Extra Dry Millesimato | 2022 | 六支装（SKU 389116） | ¥499.90 | 未知 | 未知 | 未知 | 2026/11/3 16:00:22 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195035) |
 | 194954 | Bulletin Place Shiraz 2019 | 2019 | 六支原箱（SKU 388986） | ¥188.00 | 未知 | 未知 | 未知 | 2026/11/3 16:00:12 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=194954) |
 | 193473 | Torrevento Infinitum Chardonnay | 2024 | 单支（SKU 385859） | ¥59.90 | 未知 | 未知 | 未知 | 2026/11/3 08:05:13 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=193473) |
 | 193473 | Torrevento Infinitum Chardonnay | 2024 | 双支装（SKU 385860） | ¥109.90 | 未知 | 未知 | 未知 | 2026/11/3 08:05:13 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=193473) |
