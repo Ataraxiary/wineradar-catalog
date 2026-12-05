@@ -1,17 +1,17 @@
 # WineRadar 完整商品目录
 
-数据快照：2026/12/5 17:14:10 +08:00；本轮状态：partial；商品 352 款，规格 670 条。
+数据快照：2026/12/5 17:14:10 +08:00；本轮状态：failed；商品 352 款，规格 670 条。
 
 结构化权威数据：[catalog.json](https://ataraxiary.github.io/wineradar-catalog/catalog.json)；[更新与失败状态](https://ataraxiary.github.io/wineradar-catalog/status.md)。价格为规格总价。库存“未知”不等于售罄；最后验证时间表示历史成功读取时间，不表示当前仍有库存。
 
 | 商品 ID | 名称 | 年份 | 规格 / SKU | 价格（CNY） | 商品库存状态 | SKU 库存状态 | 当前 SKU 库存 | 库存最后验证时间（北京时间） | 原商品链接 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 198295 | Feudo Maccari Saia 2021 | 2021 | 单支（SKU 395418） | ¥169.00 | 在售 | 在售 | 7 | 2026/12/5 17:14:02 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198295) |
-| 198295 | Feudo Maccari Saia 2021 | 2021 | 双支装（SKU 395419） | ¥330.00 | 在售 | 在售 | 7 | 2026/12/5 17:14:02 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198295) |
-| 198295 | Feudo Maccari Saia 2021 | 2021 | 六支装（SKU 395420） | ¥900.00 | 在售 | 在售 | 7 | 2026/12/5 17:14:02 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198295) |
-| 198252 | Domaine Christian Clerget Morey-Saint-Denis Les Crais | 2021 | 单支（SKU 395369） | ¥499.00 | 在售 | 在售 | 6 | 2026/12/5 17:13:37 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198252) |
-| 198245 | 2020 Yann Durieux - Recrue des Sens 'Night Cost' | 2020 | 单支（SKU 395372） | ¥499.00 | 在售 | 在售 | 2 | 2026/12/5 17:13:27 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198245) |
-| 194954 | Bulletin Place Shiraz 2019 | 2019 | 六支原箱（SKU 388986） | ¥188.00 | 在售 | 在售 | 11 | 2026/12/5 17:12:16 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=194954) |
+| 198295 | Feudo Maccari Saia 2021 | 2021 | 单支（SKU 395418） | ¥169.00 | 未知 | 未知 | 未知 | 2026/12/5 17:14:02 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198295) |
+| 198295 | Feudo Maccari Saia 2021 | 2021 | 双支装（SKU 395419） | ¥330.00 | 未知 | 未知 | 未知 | 2026/12/5 17:14:02 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198295) |
+| 198295 | Feudo Maccari Saia 2021 | 2021 | 六支装（SKU 395420） | ¥900.00 | 未知 | 未知 | 未知 | 2026/12/5 17:14:02 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198295) |
+| 198252 | Domaine Christian Clerget Morey-Saint-Denis Les Crais | 2021 | 单支（SKU 395369） | ¥499.00 | 未知 | 未知 | 未知 | 2026/12/5 17:13:37 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198252) |
+| 198245 | 2020 Yann Durieux - Recrue des Sens 'Night Cost' | 2020 | 单支（SKU 395372） | ¥499.00 | 未知 | 未知 | 未知 | 2026/12/5 17:13:27 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198245) |
+| 194954 | Bulletin Place Shiraz 2019 | 2019 | 六支原箱（SKU 388986） | ¥188.00 | 未知 | 未知 | 未知 | 2026/12/5 17:12:16 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=194954) |
 | 198234 | Nervi Conterno Vigna Molsino Gattinara DOCG 2018 | 2018 | 单支（SKU 395319） | ¥999.00 | 未知 | 未知 | 未知 | 2026/12/4 21:39:46 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198234) |
 | 195106 | Porganyi Winery Tokaji Szamorodni sweet 2018 | 2018 | 单支（SKU 389106） | ¥69.90 | 未知 | 未知 | 未知 | 2026/12/4 21:38:50 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195106) |
 | 195106 | Porganyi Winery Tokaji Szamorodni sweet 2018 | 2018 | 双支装（SKU 389107） | ¥129.90 | 未知 | 未知 | 未知 | 2026/12/4 21:38:50 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195106) |
