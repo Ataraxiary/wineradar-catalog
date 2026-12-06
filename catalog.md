@@ -1,11 +1,15 @@
 # WineRadar 完整商品目录
 
-数据快照：2026/12/5 17:14:10 +08:00；本轮状态：failed；商品 352 款，规格 670 条。
+数据快照：2026/12/7 05:24:59 +08:00；本轮状态：partial；商品 352 款，规格 670 条。
 
 结构化权威数据：[catalog.json](https://ataraxiary.github.io/wineradar-catalog/catalog.json)；[更新与失败状态](https://ataraxiary.github.io/wineradar-catalog/status.md)。价格为规格总价。库存“未知”不等于售罄；最后验证时间表示历史成功读取时间，不表示当前仍有库存。
 
 | 商品 ID | 名称 | 年份 | 规格 / SKU | 价格（CNY） | 商品库存状态 | SKU 库存状态 | 当前 SKU 库存 | 库存最后验证时间（北京时间） | 原商品链接 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 195351 | Rijckaert Sur la Roche Vieilles Vignes Pouilly-Fuisse  2019 | 2019 | 单支（SKU 389705） | ¥229.00 | 在售 | 在售 | 4 | 2026/12/7 05:23:52 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195351) |
+| 195351 | Rijckaert Sur la Roche Vieilles Vignes Pouilly-Fuisse  2019 | 2019 | 双支装（SKU 389706） | ¥449.00 | 在售 | 在售 | 3 | 2026/12/7 05:23:52 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195351) |
+| 195351 | Rijckaert Sur la Roche Vieilles Vignes Pouilly-Fuisse  2019 | 2019 | 六支装（SKU 389707） | ¥1339.00 | 在售 | 在售 | 1 | 2026/12/7 05:23:52 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195351) |
+| 195335 | Domaine la Haute Fevrie Muscadet Sevre-et-Maine Chateau Thebaud 2020 / Domaine du Haut Bourg Muscadet Cotes de Grandlieu Signature 2018 | 2020 / 2018 | 双支对比套装（SKU 389632） | ¥279.00 | 在售 | 在售 | 4 | 2026/12/7 05:22:52 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195335) |
 | 198295 | Feudo Maccari Saia 2021 | 2021 | 单支（SKU 395418） | ¥169.00 | 未知 | 未知 | 未知 | 2026/12/5 17:14:02 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198295) |
 | 198295 | Feudo Maccari Saia 2021 | 2021 | 双支装（SKU 395419） | ¥330.00 | 未知 | 未知 | 未知 | 2026/12/5 17:14:02 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198295) |
 | 198295 | Feudo Maccari Saia 2021 | 2021 | 六支装（SKU 395420） | ¥900.00 | 未知 | 未知 | 未知 | 2026/12/5 17:14:02 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198295) |
@@ -637,10 +641,6 @@
 | 195371 | Weingut Konrad Pauly Graacher Himmerlreich Riesling Spatlese Fein-Herb 1998 | 1998 | 双支装（SKU 389795） | ¥388.00 | 未知 | 未知 | 未知 | 2026/11/3 16:01:51 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195371) |
 | 195356 | Saint Molly Moscato d'Asti 2024 | 2024 | 双支装（SKU 389619） | ¥99.90 | 未知 | 未知 | 未知 | 2026/11/3 16:01:40 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195356) |
 | 195356 | Saint Molly Moscato d'Asti 2024 | 2024 | 六支原箱（SKU 389620） | ¥259.90 | 未知 | 未知 | 未知 | 2026/11/3 16:01:40 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195356) |
-| 195351 | Rijckaert Sur la Roche Vieilles Vignes Pouilly-Fuisse  2019 | 2019 | 单支（SKU 389705） | ¥229.00 | 未知 | 未知 | 未知 | 2026/11/3 16:01:29 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195351) |
-| 195351 | Rijckaert Sur la Roche Vieilles Vignes Pouilly-Fuisse  2019 | 2019 | 双支装（SKU 389706） | ¥449.00 | 未知 | 未知 | 未知 | 2026/11/3 16:01:29 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195351) |
-| 195351 | Rijckaert Sur la Roche Vieilles Vignes Pouilly-Fuisse  2019 | 2019 | 六支装（SKU 389707） | ¥1339.00 | 未知 | 未知 | 未知 | 2026/11/3 16:01:29 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195351) |
-| 195335 | Domaine la Haute Fevrie Muscadet Sevre-et-Maine Chateau Thebaud 2020 / Domaine du Haut Bourg Muscadet Cotes de Grandlieu Signature 2018 | 2020 / 2018 | 双支对比套装（SKU 389632） | ¥279.00 | 未知 | 未知 | 未知 | 2026/11/3 16:01:17 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195335) |
 | 195311 | Domaine Chandon de Briailles Savigny-les-Beaune Aux Fourneaux 2021 | 2021 | 单支（SKU 391580） | ¥369.00 | 未知 | 未知 | 未知 | 2026/11/3 16:01:07 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195311) |
 | 195232 | Schloss Saarstein Serriger Schloss Saarsteiner Riesling Kabinett 2022 | 2022 | 单支（SKU 389399） | ¥138.00 | 未知 | 未知 | 未知 | 2026/11/3 16:00:55 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195232) |
 | 195232 | Schloss Saarstein Serriger Schloss Saarsteiner Riesling Kabinett 2022 | 2022 | 双支装（SKU 389400） | ¥268.00 | 未知 | 未知 | 未知 | 2026/11/3 16:00:55 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195232) |
