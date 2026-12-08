@@ -4,51 +4,59 @@
 
 | 字段 | 值 |
 | --- | --- |
-| 采集状态 | partial |
+| 采集状态 | failed |
 | 目录商品数 | 355 |
-| 持久队列累计候选 ID 数 | 797 |
-| 本轮页面观察到的唯一候选 ID 数 | 0 |
-| 尚未验证详情的候选 ID 数 | 439 |
+| 持久队列累计候选 ID 数 | 822 |
+| 本轮页面观察到的唯一候选 ID 数 | 150 |
+| 尚未验证详情的候选 ID 数 | 464 |
 | 历史已验证详情商品数 | 355 |
 | 历史已验证库存 SKU 数 | 673 |
-| 本轮成功更新 | 5 |
+| 本轮成功更新 | 0 |
 | 本轮公开接口恢复成功 | 0 |
-| 本轮详情成功率 | 71.4% |
-| 本轮运行耗时 | 376 秒 |
-| 本轮已验证库存 SKU 数 | 7 |
-| 本轮失败 | 2 |
-| 本轮不适合公开目录的商品 | 8 |
-| 价格保密待复查候选 ID 数 | 89 |
-| 当前库存未知商品数 | 350 |
-| 历史库存已失效的商品数 | 350 |
+| 本轮详情成功率 | 未记录 |
+| 本轮运行耗时 | 286 秒 |
+| 本轮已验证库存 SKU 数 | 0 |
+| 本轮失败 | 0 |
+| 本轮不适合公开目录的商品 | 15 |
+| 价格保密待复查候选 ID 数 | 91 |
+| 当前库存未知商品数 | 355 |
+| 历史库存已失效的商品数 | 355 |
 | 保留历史数据 | 是 |
 | 商品目录快照时间（北京时间） | 2026/12/7 17:58:42 +08:00 |
 | 最近成功采集时间（北京时间） | 2026/12/7 17:58:42 +08:00 |
-| 最近采集结束时间（北京时间） | 2026/12/7 17:58:42 +08:00 |
+| 最近采集结束时间（北京时间） | 2026/12/8 11:04:30 +08:00 |
 | 数据新鲜度界限（北京时间） | 2026/12/8 11:58:42 +08:00 |
-| 最近采集运行链接 | [GitHub Actions](https://github.com/Ataraxiary/wineradar-catalog/actions/runs/47794211751) |
+| 最近采集运行链接 | [GitHub Actions](https://github.com/Ataraxiary/wineradar-catalog/actions/runs/47975173366) |
 
 ## 本轮失败或未入库记录
 
 | 商品 ID | 代码 | 原因 | 时间（北京时间） |
 | --- | --- | --- | --- |
-| 191645 | response_timeout | Timed out waiting for detail+inventory; no transport failure reported | 2026/12/7 17:53:45 +08:00 |
-| 197775 | price_not_public | Public page does not display a product price | 2026/12/7 17:54:28 +08:00 |
-| 197549 | price_not_public | Public page does not display a product price | 2026/12/7 17:54:41 +08:00 |
-| 197612 | request_failed | page.goto: Timeout 45000ms exceeded. | 2026/12/7 17:55:44 +08:00 |
-| 197756 | price_not_public | Public page does not display a product price | 2026/12/7 17:56:12 +08:00 |
-| 197987 | not_wine | Non-wine product omitted | 2026/12/7 17:56:24 +08:00 |
-| 198045 | price_not_public | Public page does not display a product price | 2026/12/7 17:56:49 +08:00 |
-| 198143 | price_not_public | Public page does not display a product price | 2026/12/7 17:57:22 +08:00 |
-| 198145 | price_not_public | Public page does not display a product price | 2026/12/7 17:57:50 +08:00 |
-| 198146 | price_not_public | Public page does not display a product price | 2026/12/7 17:58:21 +08:00 |
+| 191645 | price_not_public | Public page does not display a product price | 2026/12/8 11:01:34 +08:00 |
+| 197888 | price_not_public | Public page does not display a product price | 2026/12/8 11:01:46 +08:00 |
+| 197889 | price_not_public | Public page does not display a product price | 2026/12/8 11:01:58 +08:00 |
+| 196529 | price_not_public | Public page does not display a product price | 2026/12/8 11:02:09 +08:00 |
+| 197896 | price_not_public | Public page does not display a product price | 2026/12/8 11:02:21 +08:00 |
+| 191694 | price_not_public | Public page does not display a product price | 2026/12/8 11:02:33 +08:00 |
+| 198008 | price_not_public | Public page does not display a product price | 2026/12/8 11:02:45 +08:00 |
+| 198017 | price_not_public | Public page does not display a product price | 2026/12/8 11:02:58 +08:00 |
+| 198027 | price_not_public | Public page does not display a product price | 2026/12/8 11:03:10 +08:00 |
+| 196546 | price_not_public | Public page does not display a product price | 2026/12/8 11:03:22 +08:00 |
+| 192162 | price_not_public | Public page does not display a product price | 2026/12/8 11:03:34 +08:00 |
+| 197885 | price_not_public | Public page does not display a product price | 2026/12/8 11:03:46 +08:00 |
+| 197985 | price_not_public | Public page does not display a product price | 2026/12/8 11:03:58 +08:00 |
+| 197398 | price_not_public | Public page does not display a product price | 2026/12/8 11:04:10 +08:00 |
+| 197612 | price_not_public | Public page does not display a product price | 2026/12/8 11:04:22 +08:00 |
 
 ## 本轮发现入口
 
 | 入口 | 观察到的候选数 | 入口错误 |
 | --- | --- | --- |
-| 现货速发 | 0 | 无 |
-| 普通商城 | 0 | discovery_navigation_failed |
+| 现货速发 | 15 | 无 |
+| 普通商城 | 108 | 无 |
+| 首页专题活动 | 4 | 无 |
+| 分类·法国 | 12 | 无 |
+| 分类·意大利 | 13 | 无 |
 
 ## 已验证详情商品的产国
 

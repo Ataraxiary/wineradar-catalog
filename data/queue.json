@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T09:58:34.023Z",
+  "updatedAt": "2026-12-08T03:04:22.648Z",
   "entries": [
     {
       "id": 147114,
@@ -60,12 +60,17 @@
       "firstSeenAt": "2026-11-02T23:30:19.376Z",
       "attempts": 2,
       "state": "verified",
-      "title": "新鲜到港！口碑名庄吉佳乐，断货王隆河白新年份！",
+      "title": "口碑名庄吉佳乐，断货王隆河白新年份！",
       "sources": [
         {
           "channel": "现货速发",
           "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
-          "api": "https://h5.vinehoo.com/api/openapi/v3/commodity/list"
+          "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
+        },
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/go-recommend/v3/home/preference"
         },
         {
           "channel": "分类·法国",
@@ -181,6 +186,11 @@
           "channel": "普通商城",
           "url": "https://h5.vinehoo.com/",
           "api": "https://h5.vinehoo.com/api/go-recommend/v3/home/preference"
+        },
+        {
+          "channel": "现货速发",
+          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
+          "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
         }
       ],
       "lastAttemptAt": "2026-11-06T08:00:19.681Z",
@@ -387,7 +397,7 @@
       "firstSeenAt": "2026-11-02T23:30:19.376Z",
       "attempts": 2,
       "state": "verified",
-      "title": "【微瑕捡漏，直降100！低均近500！传统派旗帜名庄，稀缺“艺术标”老年份！】Bartolo Mascarello Artist Label, Barolo DOCG 2012 现货 ",
+      "title": "直降100！稀缺“艺术标”老年份",
       "sources": [
         {
           "channel": "普通商城",
@@ -402,11 +412,6 @@
       "id": 183547,
       "title": "暴降176元！毗邻白马，右岸GCC老年份正牌！",
       "sources": [
-        {
-          "channel": "现货速发",
-          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
-          "api": "https://h5.vinehoo.com/api/openapi/v3/commodity/list"
-        },
         {
           "channel": "分类·法国",
           "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=28&type=colum",
@@ -440,12 +445,17 @@
       "firstSeenAt": "2026-11-02T23:30:19.376Z",
       "attempts": 3,
       "state": "verified",
-      "title": "平台爆卖上千瓶零差评，十八罗汉嫡系\"金殿王后\"！",
+      "title": "十八罗汉嫡系\"金殿王后\"",
       "sources": [
         {
           "channel": "普通商城",
           "url": "https://h5.vinehoo.com/",
           "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        },
+        {
+          "channel": "现货速发",
+          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
+          "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
         }
       ],
       "lastAttemptAt": "2026-11-15T07:56:01.485Z",
@@ -692,11 +702,6 @@
       "id": 185783,
       "title": "罗兰家族旗下中级庄，梅多克性价比楷模！",
       "sources": [
-        {
-          "channel": "现货速发",
-          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
-          "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
-        },
         {
           "channel": "分类·法国",
           "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=28&type=colum",
@@ -953,7 +958,7 @@
     },
     {
       "id": 189792,
-      "title": "国均5.7折！喝过都说好的马丁堡长相思！单支下单立减20",
+      "title": "国均5.7折！喝过都说好！新西兰膜拜庄马丁堡长相思！",
       "sources": [
         {
           "channel": "现货速发",
@@ -1118,7 +1123,7 @@
       "firstSeenAt": "2026-11-02T23:30:19.376Z",
       "attempts": 2,
       "state": "verified",
-      "title": "【稀缺！勃艮第低产名门，世纪大年\"爱侣园\"！】Domaine Amiot-Servelle Les Amoureuses Chambolle-Musigny Premier Cru 2016 现货",
+      "title": "稀缺！勃艮第低产名门，世纪大年\"",
       "sources": [
         {
           "channel": "普通商城",
@@ -1160,6 +1165,20 @@
       ],
       "lastAttemptAt": "2026-11-21T20:11:23.648Z",
       "lastVerifiedAt": "2026-11-21T20:11:23.648Z"
+    },
+    {
+      "id": 190887,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "【50年老藤 + 4年酒泥陈酿！攒出满口的浓缩风味！】Domaine du Haut Bourg Muscadet Cotes de Grandlieu Signature 2018 单支/双支/六支 现货速发！",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
     },
     {
       "id": 191018,
@@ -1268,7 +1287,7 @@
     {
       "id": 191645,
       "firstSeenAt": "2026-11-02T23:30:19.376Z",
-      "attempts": 6,
+      "attempts": 7,
       "state": "pending",
       "title": "【碾压中级庄性价比！预算省大半，严控低产  + 法桶熟化！】Castel Vento Colli Piacentini Cabernet Sauvignon 2018 双支/六支/十二支原箱",
       "sources": [
@@ -1278,10 +1297,10 @@
           "api": "https://h5.vinehoo.com/api/marketing-conf/v3/column/filtergoodslist?cid=29"
         }
       ],
-      "lastAttemptAt": "2026-12-07T09:53:45.283Z",
+      "lastAttemptAt": "2026-12-08T03:01:34.228Z",
       "lastVerifiedAt": "2026-11-02T23:55:58.255Z",
-      "lastErrorCode": "response_timeout",
-      "nextEligibleAt": "2026-12-07T21:53:45.283Z"
+      "lastErrorCode": "price_not_public",
+      "nextEligibleAt": "2026-12-15T03:01:34.228Z"
     },
     {
       "id": 191658,
@@ -1290,6 +1309,11 @@
       "state": "verified",
       "title": "意大利一级庄清新宝藏，盲品成黑皮诺的“另类”托斯卡纳！",
       "sources": [
+        {
+          "channel": "现货速发",
+          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/commodity/list"
+        },
         {
           "channel": "分类·意大利",
           "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=29&type=colum",
@@ -1307,11 +1331,6 @@
       "title": "国均8.4折！像香槟一样卓绝，却比香槟更温柔地对待你的钱包！",
       "sources": [
         {
-          "channel": "现货速发",
-          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
-          "api": "https://h5.vinehoo.com/api/openapi/v3/commodity/list"
-        },
-        {
           "channel": "分类·法国",
           "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=28&type=colum",
           "api": "https://h5.vinehoo.com/api/marketing-conf/v3/column/filtergoodslist?cid=28"
@@ -1323,7 +1342,7 @@
     {
       "id": 191694,
       "firstSeenAt": "2026-11-02T23:30:19.376Z",
-      "attempts": 3,
+      "attempts": 4,
       "state": "pending",
       "title": "亏本清仓，百元入手 496 米高海拔勃艮第名庄黑皮诺",
       "sources": [
@@ -1333,10 +1352,10 @@
           "api": "https://h5.vinehoo.com/api/marketing-conf/v3/column/filtergoodslist?cid=28"
         }
       ],
-      "lastAttemptAt": "2026-11-30T09:56:50.987Z",
+      "lastAttemptAt": "2026-12-08T03:02:33.827Z",
       "lastVerifiedAt": "2026-11-02T23:56:35.913Z",
       "lastErrorCode": "price_not_public",
-      "nextEligibleAt": "2026-12-07T09:56:50.987Z"
+      "nextEligibleAt": "2026-12-15T03:02:33.827Z"
     },
     {
       "id": 191771,
@@ -1359,8 +1378,13 @@
       "firstSeenAt": "2026-11-02T23:30:19.376Z",
       "attempts": 2,
       "state": "verified",
-      "title": "【国均7.3折！酒云基安蒂史底价！质价双优口粮酒】Renzo Masi Chianti DOCG 2024 双支/六支原箱 现货速发！",
+      "title": "【国均7.3折！单支不到50块！酒云Chianti史底价，质价双优口粮酒】Renzo Masi Chianti DOCG 2024 双支/六支原箱 现货速发！",
       "sources": [
+        {
+          "channel": "现货速发",
+          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
+          "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
+        },
         {
           "channel": "分类·意大利",
           "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=29&type=colum",
@@ -1442,7 +1466,7 @@
     {
       "id": 192162,
       "firstSeenAt": "2026-11-02T23:30:19.376Z",
-      "attempts": 3,
+      "attempts": 4,
       "state": "pending",
       "title": "【Paringa Estate 莫宁顿双面套装】2019 Peninsula Pinot Noir + 2018 The Paringa Shiraz",
       "sources": [
@@ -1457,10 +1481,10 @@
           "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
         }
       ],
-      "lastAttemptAt": "2026-11-30T09:57:50.688Z",
+      "lastAttemptAt": "2026-12-08T03:03:34.336Z",
       "lastVerifiedAt": "2026-11-02T23:57:12.861Z",
       "lastErrorCode": "price_not_public",
-      "nextEligibleAt": "2026-12-07T09:57:50.688Z"
+      "nextEligibleAt": "2026-12-15T03:03:34.336Z"
     },
     {
       "id": 192170,
@@ -1638,6 +1662,20 @@
       "lastVerifiedAt": "2026-11-13T08:05:04.331Z"
     },
     {
+      "id": 192792,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "【JS百大NO.15！澳洲膜拜“天外之星”单一园设拉子！】Clarendon Hills Astralis Shiraz 2016",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
+    },
+    {
       "id": 192826,
       "firstSeenAt": "2026-11-02T23:30:19.376Z",
       "attempts": 2,
@@ -1705,9 +1743,9 @@
       "title": "单支仅30+！盛夏必囤的爆款长相思新鲜年份来了！",
       "sources": [
         {
-          "channel": "普通商城",
-          "url": "https://h5.vinehoo.com/",
-          "api": "https://h5.vinehoo.com/api/go-recommend/v3/home/preference"
+          "channel": "现货速发",
+          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
+          "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
         }
       ],
       "lastAttemptAt": "2026-11-13T08:05:18.197Z",
@@ -1752,7 +1790,7 @@
       "firstSeenAt": "2026-11-02T23:30:19.376Z",
       "attempts": 2,
       "state": "verified",
-      "title": "【国均4.6折！价格香上天！十八罗汉同门“金殿王子”！】 Vina Quebrada de Macul 'Alba de Domus' 2015 单支/双支/六支装",
+      "title": "十八罗汉同门金殿王子",
       "sources": [
         {
           "channel": "普通商城",
@@ -1816,7 +1854,7 @@
       "firstSeenAt": "2026-11-05T07:56:29.717Z",
       "attempts": 1,
       "state": "verified",
-      "title": "【德国摩泽尔名庄｜JS 95分高分珍藏雷司令，香料园的矿物盛宴】Dr. Loosen Urziger Wurzgarten Riesling Kabinett 2022",
+      "title": "摩泽尔名庄高分珍藏雷司令",
       "sources": [
         {
           "channel": "普通商城",
@@ -2419,7 +2457,7 @@
       "firstSeenAt": "2026-11-02T23:30:19.376Z",
       "attempts": 2,
       "state": "verified",
-      "title": "【现货速发！1998老年份仙境园晚收雷司令！】Weingut Konrad Pauly Graacher Himmerlreich Riesling Spatlese Fein-Herb 1998 单支/双支  ",
+      "title": "1998老年份仙境园晚收雷司令",
       "sources": [
         {
           "channel": "普通商城",
@@ -2519,9 +2557,9 @@
       "title": "【超新鲜的！小甜水的标杆犀牛庄“小花”】La Spinetta Biancospino Moscato d'Asti DOCG 2025 套餐自选",
       "sources": [
         {
-          "channel": "现货速发",
-          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
-          "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/go-recommend/v3/home/preference"
         }
       ],
       "lastAttemptAt": "2026-11-03T08:02:04.524Z",
@@ -2710,6 +2748,11 @@
       "title": "国均3.7折！性价比夯爆！双金奖加持的中级庄“战斗机”！",
       "sources": [
         {
+          "channel": "现货速发",
+          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
+          "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
+        },
+        {
           "channel": "分类·法国",
           "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=28&type=colum",
           "api": "https://h5.vinehoo.com/api/marketing-conf/v3/column/filtergoodslist?cid=28"
@@ -2772,7 +2815,7 @@
       "firstSeenAt": "2026-11-02T23:30:19.376Z",
       "attempts": 1,
       "state": "verified",
-      "title": "【有花、有草、有果，国均6.4折！马尔堡三支长相思组合！】Allan Scott Sauvignon Blanc 2026 /Ara 'Single Estate' Sauvignon Blanc 2025/Taitira Sauvignon Blanc 2025",
+      "title": "马尔堡三支长相思组合",
       "sources": [
         {
           "channel": "普通商城",
@@ -2902,6 +2945,11 @@
       "title": "【国均5.2折！LM95分，喝他感觉在吃爆汁的车厘子！！】Renzo Masi Contrappasso Rosso di Toscana IGT 2022 单支/双支/六支原箱",
       "sources": [
         {
+          "channel": "现货速发",
+          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
+          "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
+        },
+        {
           "channel": "分类·意大利",
           "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=29&type=colum",
           "api": "https://h5.vinehoo.com/api/marketing-conf/v3/column/filtergoodslist?cid=29"
@@ -2943,7 +2991,7 @@
     {
       "id": 196529,
       "firstSeenAt": "2026-11-04T20:27:01.349Z",
-      "attempts": 3,
+      "attempts": 4,
       "state": "pending",
       "title": "【两千元喝万元级石头园膜拜酒！大小DRC王牌顾问共同打造！】Didier Amiot Clos De La Roche Grand Cru 2023 配额稀少",
       "sources": [
@@ -2953,9 +3001,9 @@
           "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
         }
       ],
-      "lastAttemptAt": "2026-11-30T09:56:25.630Z",
+      "lastAttemptAt": "2026-12-08T03:02:09.873Z",
       "lastErrorCode": "price_not_public",
-      "nextEligibleAt": "2026-12-07T09:56:25.630Z"
+      "nextEligibleAt": "2026-12-15T03:02:09.873Z"
     },
     {
       "id": 196537,
@@ -3024,7 +3072,7 @@
     {
       "id": 196546,
       "firstSeenAt": "2026-11-06T19:58:09.567Z",
-      "attempts": 2,
+      "attempts": 3,
       "state": "pending",
       "title": "【花思蝶旗下名家，麓鹊副牌精品超托！】Tenuta Luce 'Lucente' Toscana IGT 2023 单支/双支/六支装",
       "sources": [
@@ -3034,9 +3082,9 @@
           "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
         }
       ],
-      "lastAttemptAt": "2026-11-30T09:57:38.900Z",
+      "lastAttemptAt": "2026-12-08T03:03:22.660Z",
       "lastErrorCode": "price_not_public",
-      "nextEligibleAt": "2026-12-07T09:57:38.900Z"
+      "nextEligibleAt": "2026-12-15T03:03:22.660Z"
     },
     {
       "id": 196556,
@@ -3121,7 +3169,7 @@
       "firstSeenAt": "2026-11-02T23:30:19.376Z",
       "attempts": 1,
       "state": "verified",
-      "title": "【高酸开胃+热带果香，餐桌杀手实至名归！】Marlborough Sun Sauvignon Blanc Bubbles 2025 套餐任选",
+      "title": "超性价比长相思起泡",
       "sources": [
         {
           "channel": "普通商城",
@@ -3153,7 +3201,7 @@
       "firstSeenAt": "2026-11-02T23:30:19.376Z",
       "attempts": 1,
       "state": "verified",
-      "title": "【1499！买中国雪域名庄霄岭，送新西兰JS98分睿境黑皮诺！】霄岭干红2020 × 赠睿境Rippon黑皮诺2019",
+      "title": "买霄岭送睿境黑皮诺",
       "sources": [
         {
           "channel": "普通商城",
@@ -3644,7 +3692,7 @@
       "firstSeenAt": "2026-11-02T23:30:19.376Z",
       "attempts": 1,
       "state": "verified",
-      "title": "【澳洲炙手可热车库庄，超美酒标一次集齐！】Momento Mori 酒庄 酒标“集邮”系列套装  750ml 单支/组合任选",
+      "title": "超美酒标一次集齐",
       "sources": [
         {
           "channel": "普通商城",
@@ -3805,7 +3853,7 @@
         {
           "channel": "现货速发",
           "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
-          "api": "https://h5.vinehoo.com/api/openapi/v3/commodity/list"
+          "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
         }
       ],
       "lastAttemptAt": "2026-11-11T20:16:08.471Z",
@@ -3991,19 +4039,9 @@
       "title": "神水膜拜庄“大金杯”，Vosne-Romanee村精华独占园“修士之路”！",
       "sources": [
         {
-          "channel": "普通商城",
-          "url": "https://h5.vinehoo.com/",
-          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
-        },
-        {
           "channel": "分类·法国",
           "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=28&type=colum",
           "api": "https://h5.vinehoo.com/api/marketing-conf/v3/column/filtergoodslist?cid=28"
-        },
-        {
-          "channel": "现货速发",
-          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
-          "api": "https://h5.vinehoo.com/api/openapi/v3/commodity/list"
         }
       ],
       "firstSeenAt": "2026-11-02T22:09:09.540Z",
@@ -4062,7 +4100,7 @@
     },
     {
       "id": 197392,
-      "title": "【默尔索“梦之队”核心名庄，与Lafon、Coche Dury并列的绿金杯！】Patrick Javillier Meursault Clos du Cromin 2023",
+      "title": "绿金杯60年藤单一园",
       "sources": [
         {
           "channel": "普通商城",
@@ -4079,7 +4117,7 @@
     {
       "id": 197398,
       "firstSeenAt": "2026-11-08T07:24:15.030Z",
-      "attempts": 2,
+      "attempts": 3,
       "state": "pending",
       "title": "绿金杯优雅渐新世",
       "sources": [
@@ -4089,13 +4127,13 @@
           "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
         }
       ],
-      "lastAttemptAt": "2026-11-30T09:58:37.788Z",
+      "lastAttemptAt": "2026-12-08T03:04:10.760Z",
       "lastErrorCode": "price_not_public",
-      "nextEligibleAt": "2026-12-07T09:58:37.788Z"
+      "nextEligibleAt": "2026-12-15T03:04:10.760Z"
     },
     {
       "id": 197399,
-      "title": "【2023默尔索白大年！默尔索膜拜绿金杯，1+1>2的组合表达！】Patrick Javillier Meursault Les Clousots 2023",
+      "title": "绿金杯大年默尔索白",
       "sources": [
         {
           "channel": "普通商城",
@@ -4111,7 +4149,7 @@
     },
     {
       "id": 197400,
-      "title": "【绿金杯的得意之作，AM曾直呼“见到必买”！】Domaine Patrick Javillier Meursault Cuvee Tete de Murger 2023",
+      "title": "绿金杯的得意之作",
       "sources": [
         {
           "channel": "普通商城",
@@ -4124,6 +4162,20 @@
       "attempts": 1,
       "state": "verified",
       "lastAttemptAt": "2026-11-08T18:28:45.406Z"
+    },
+    {
+      "id": 197416,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "性感桑娇维塞",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
     },
     {
       "id": 197424,
@@ -4194,8 +4246,13 @@
       "firstSeenAt": "2026-11-02T23:30:19.376Z",
       "attempts": 2,
       "state": "verified",
-      "title": "基础波尔多中少见的高比例赤霞珠，碾压同价位的丰富黑果和力量感！",
+      "title": "碾压同价位的丰富黑果和力量感！超高性价比波尔多来了！",
       "sources": [
+        {
+          "channel": "现货速发",
+          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
+          "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
+        },
         {
           "channel": "分类·法国",
           "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=28&type=colum",
@@ -4207,7 +4264,7 @@
     },
     {
       "id": 197450,
-      "title": "膜拜托布雷，最新年份伐木工，表现更超以往！",
+      "title": "JS96！最新年份伐木工",
       "sources": [
         {
           "channel": "普通商城",
@@ -4463,6 +4520,20 @@
       "nextEligibleAt": "2026-12-14T09:54:41.438Z"
     },
     {
+      "id": 197550,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "巴罗洛新派天王",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
+    },
+    {
       "id": 197551,
       "firstSeenAt": "2026-11-02T23:43:14.348Z",
       "attempts": 3,
@@ -4563,7 +4634,7 @@
       "firstSeenAt": "2026-11-13T08:00:22.869Z",
       "attempts": 1,
       "state": "verified",
-      "title": "Falletto",
+      "title": "【意酒典藏膜拜庄，优雅而经典的Falletto！】Falletto di Bruno Giacosa 'Falletto', Barolo DOCG 2014 ",
       "sources": [
         {
           "channel": "普通商城",
@@ -4593,7 +4664,7 @@
     {
       "id": 197612,
       "firstSeenAt": "2026-11-13T08:00:22.869Z",
-      "attempts": 1,
+      "attempts": 2,
       "state": "pending",
       "title": "老年份卫恩日晷园",
       "sources": [
@@ -4603,9 +4674,9 @@
           "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
         }
       ],
-      "lastAttemptAt": "2026-12-07T09:55:44.992Z",
-      "lastErrorCode": "request_failed",
-      "nextEligibleAt": "2026-12-07T21:55:44.992Z"
+      "lastAttemptAt": "2026-12-08T03:04:22.648Z",
+      "lastErrorCode": "price_not_public",
+      "nextEligibleAt": "2026-12-15T03:04:22.648Z"
     },
     {
       "id": 197622,
@@ -4862,7 +4933,7 @@
     },
     {
       "id": 197677,
-      "title": "【Bizot出来的天才！全勃艮第唯一\"第戎丘\"酒庄，远超大区预期的好酒！】Marc Soyard-Domaine De La Cras Bourgogne Blanc 2023 单支/双支/六支自选",
+      "title": "Bizot出来的天才",
       "sources": [
         {
           "channel": "普通商城",
@@ -5119,7 +5190,7 @@
       "firstSeenAt": "2026-11-10T20:29:22.121Z",
       "attempts": 1,
       "state": "verified",
-      "title": "【PVG 的 2020 力量版：黑莓、熏肉、石墨，单宁细得像打磨过——波玛超一级园】Pierre Girardin Les Grands Epenots Pommard Premier Cru 2020 单支/六支（可选原箱）",
+      "title": "PVG波玛超一级园",
       "sources": [
         {
           "channel": "普通商城",
@@ -5248,7 +5319,7 @@
       "firstSeenAt": "2026-11-04T07:30:55.911Z",
       "attempts": 1,
       "state": "verified",
-      "title": "【国均5.5折！激流岛五品种波混，12年陈年依旧鲜活】Obsidian Merlot - Cabernets - Petit Verdot 2014",
+      "title": "激流岛五品种波混",
       "sources": [
         {
           "channel": "普通商城",
@@ -5383,7 +5454,7 @@
       "firstSeenAt": "2026-11-03T07:56:59.740Z",
       "attempts": 1,
       "state": "verified",
-      "title": "【新鲜出炉的JS2026全球百大TOP 5！露纹正牌霞多丽，又一准满分神作！】Leeuwin Estate Art Series Chardonnay 2023",
+      "title": "准满分！西澳史上最卓越年份之一",
       "sources": [
         {
           "channel": "普通商城",
@@ -5639,7 +5710,7 @@
       "firstSeenAt": "2026-11-03T07:56:59.740Z",
       "attempts": 1,
       "state": "verified",
-      "title": "【陈了 10 年正好喝，激流岛名家西拉，国均4折清仓！】Obsidian Syrah Waiheke Island 2016 单支/双支/六支原箱",
+      "title": "激流岛名家黑曜石西拉",
       "sources": [
         {
           "channel": "普通商城",
@@ -5927,7 +5998,7 @@
     {
       "id": 197885,
       "firstSeenAt": "2026-11-06T19:58:09.567Z",
-      "attempts": 2,
+      "attempts": 3,
       "state": "pending",
       "title": "【下单看价格，限时特惠：一套品尽香格里拉风土，霄岭代表力作典藏套装！】霄岭干白葡萄酒 2023 / 霄岭之道干红葡萄酒 2021 / 霄岭干红葡萄酒 2020 三支木盒装",
       "sources": [
@@ -5937,9 +6008,9 @@
           "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
         }
       ],
-      "lastAttemptAt": "2026-11-30T09:58:02.448Z",
+      "lastAttemptAt": "2026-12-08T03:03:46.489Z",
       "lastErrorCode": "price_not_public",
-      "nextEligibleAt": "2026-12-07T09:58:02.448Z"
+      "nextEligibleAt": "2026-12-15T03:03:46.489Z"
     },
     {
       "id": 197887,
@@ -5960,7 +6031,7 @@
     {
       "id": 197888,
       "firstSeenAt": "2026-11-04T07:30:55.911Z",
-      "attempts": 4,
+      "attempts": 5,
       "state": "pending",
       "title": "曾入选AM“年度不可错过之酒”！",
       "sources": [
@@ -5970,14 +6041,14 @@
           "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
         }
       ],
-      "lastAttemptAt": "2026-11-30T09:55:59.998Z",
+      "lastAttemptAt": "2026-12-08T03:01:46.378Z",
       "lastErrorCode": "price_not_public",
-      "nextEligibleAt": "2026-12-07T09:55:59.998Z"
+      "nextEligibleAt": "2026-12-15T03:01:46.378Z"
     },
     {
       "id": 197889,
       "firstSeenAt": "2026-11-04T07:30:55.911Z",
-      "attempts": 4,
+      "attempts": 5,
       "state": "pending",
       "title": "五星传奇老年份",
       "sources": [
@@ -5987,9 +6058,9 @@
           "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
         }
       ],
-      "lastAttemptAt": "2026-11-30T09:56:12.768Z",
+      "lastAttemptAt": "2026-12-08T03:01:58.256Z",
       "lastErrorCode": "price_not_public",
-      "nextEligibleAt": "2026-12-07T09:56:12.768Z"
+      "nextEligibleAt": "2026-12-15T03:01:58.256Z"
     },
     {
       "id": 197890,
@@ -6010,7 +6081,7 @@
     {
       "id": 197896,
       "firstSeenAt": "2026-11-05T20:41:18.495Z",
-      "attempts": 3,
+      "attempts": 4,
       "state": "pending",
       "title": "【《神之水滴》最后使徒庄！酒庄高端款大年适饮！】Chateau le Puy Cuvee Barthelemy 2019",
       "sources": [
@@ -6020,9 +6091,9 @@
           "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
         }
       ],
-      "lastAttemptAt": "2026-11-30T09:56:37.524Z",
+      "lastAttemptAt": "2026-12-08T03:02:21.569Z",
       "lastErrorCode": "price_not_public",
-      "nextEligibleAt": "2026-12-07T09:56:37.524Z"
+      "nextEligibleAt": "2026-12-15T03:02:21.569Z"
     },
     {
       "id": 197903,
@@ -6034,7 +6105,7 @@
         {
           "channel": "现货速发",
           "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
-          "api": "https://h5.vinehoo.com/api/openapi/v3/commodity/list"
+          "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
         }
       ],
       "lastAttemptAt": "2026-11-15T19:26:57.937Z",
@@ -6110,7 +6181,7 @@
       "firstSeenAt": "2026-11-04T07:30:55.911Z",
       "attempts": 1,
       "state": "verified",
-      "title": "【勃艮第也能出“橙酒”？21 天带皮浸渍的阿里高特】Yann Durieux - Recrue des Sens 'Les Grands Ponts Blancs' 2019  单支/双支/六支（可选原箱）",
+      "title": "带皮浸渍的阿里高特",
       "sources": [
         {
           "channel": "普通商城",
@@ -6174,7 +6245,7 @@
       "firstSeenAt": "2026-11-05T20:41:18.495Z",
       "attempts": 1,
       "state": "verified",
-      "title": "【比澳洲本地便宜近百元！双97盛赞，猎人谷巨头把设拉子酿到优雅极限】Tyrrell's Vat 9 Hunter Shiraz 2023",
+      "title": "猎人谷巨头优雅设拉子",
       "sources": [
         {
           "channel": "普通商城",
@@ -6534,7 +6605,7 @@
     {
       "id": 197985,
       "firstSeenAt": "2026-11-06T19:58:09.567Z",
-      "attempts": 2,
+      "attempts": 3,
       "state": "pending",
       "title": "【从蒙哈榭的白色传奇，到夏山的红色诗篇！】Olivier Leflaive Chassagne-Montrachet Rouge 2019",
       "sources": [
@@ -6544,9 +6615,9 @@
           "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
         }
       ],
-      "lastAttemptAt": "2026-11-30T09:58:25.497Z",
+      "lastAttemptAt": "2026-12-08T03:03:58.217Z",
       "lastErrorCode": "price_not_public",
-      "nextEligibleAt": "2026-12-07T09:58:25.497Z"
+      "nextEligibleAt": "2026-12-15T03:03:58.217Z"
     },
     {
       "id": 197986,
@@ -6745,7 +6816,7 @@
     {
       "id": 198008,
       "firstSeenAt": "2026-11-06T07:56:56.032Z",
-      "attempts": 2,
+      "attempts": 3,
       "state": "pending",
       "title": "【下一个 Roumier、Rousseau 或 Coche？\"——Vinous 点名的酒庄！】Domaine Henri et Gilles Buisson Bourgogne Blanc 2022",
       "sources": [
@@ -6755,9 +6826,9 @@
           "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
         }
       ],
-      "lastAttemptAt": "2026-11-30T09:57:02.949Z",
+      "lastAttemptAt": "2026-12-08T03:02:45.716Z",
       "lastErrorCode": "price_not_public",
-      "nextEligibleAt": "2026-12-07T09:57:02.949Z"
+      "nextEligibleAt": "2026-12-15T03:02:45.716Z"
     },
     {
       "id": 198009,
@@ -6794,7 +6865,7 @@
     {
       "id": 198017,
       "firstSeenAt": "2026-11-06T07:56:56.032Z",
-      "attempts": 2,
+      "attempts": 3,
       "state": "pending",
       "title": "【不用调的酒馆级莫吉托，5度微醺的经典快乐！】Aurea Aetas 芙斯莫吉托起泡酒",
       "sources": [
@@ -6804,9 +6875,9 @@
           "api": "https://h5.vinehoo.com/api/go-recommend/v3/home/preference"
         }
       ],
-      "lastAttemptAt": "2026-11-30T09:57:15.100Z",
+      "lastAttemptAt": "2026-12-08T03:02:58.012Z",
       "lastErrorCode": "price_not_public",
-      "nextEligibleAt": "2026-12-07T09:57:15.100Z"
+      "nextEligibleAt": "2026-12-15T03:02:58.012Z"
     },
     {
       "id": 198019,
@@ -6859,7 +6930,7 @@
     {
       "id": 198027,
       "firstSeenAt": "2026-11-06T07:56:56.032Z",
-      "attempts": 2,
+      "attempts": 3,
       "state": "pending",
       "title": "【拒绝沉重甜腻果酱！30出头的南澳西拉，居然喝出了呼吸感！】Angelis Shiraz Reserve South Australia 2023 六支原箱",
       "sources": [
@@ -6869,9 +6940,9 @@
           "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
         }
       ],
-      "lastAttemptAt": "2026-11-30T09:57:26.844Z",
+      "lastAttemptAt": "2026-12-08T03:03:10.085Z",
       "lastErrorCode": "price_not_public",
-      "nextEligibleAt": "2026-12-07T09:57:26.844Z"
+      "nextEligibleAt": "2026-12-15T03:03:10.085Z"
     },
     {
       "id": 198028,
@@ -7248,7 +7319,7 @@
       "firstSeenAt": "2026-11-09T07:59:40.065Z",
       "attempts": 1,
       "state": "verified",
-      "title": "【霜冻把产量砍掉三分之二，却砍出 Decanter 94 分“最爱的 Savigny”！】Domaine Chandon de Briailles Les Lavieres, Savigny-Les-Beaune Premier Cru 2021 单支/双支/六支（可选原箱）",
+      "title": "不到400萨维尼一级园",
       "sources": [
         {
           "channel": "普通商城",
@@ -7531,7 +7602,7 @@
       "firstSeenAt": "2026-11-13T08:00:22.869Z",
       "attempts": 1,
       "state": "verified",
-      "title": "Ribera产区膜拜",
+      "title": "【Ribera产区膜拜，卓越年份老藤旗舰！】Bodegas Aalto P.S. Pagos Seleccionados Tinto 2022",
       "sources": [
         {
           "channel": "普通商城",
@@ -7614,7 +7685,7 @@
         {
           "channel": "现货速发",
           "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
-          "api": "https://h5.vinehoo.com/api/openapi/v3/commodity/list"
+          "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
         }
       ],
       "lastAttemptAt": "2026-12-03T15:58:22.619Z",
@@ -8322,12 +8393,12 @@
       "firstSeenAt": "2026-11-13T08:00:22.869Z",
       "attempts": 0,
       "state": "pending",
-      "title": "莱茵黑森矿物感标杆",
+      "title": "Wittmann酿酒师亲自操刀，莱茵黑森矿物感标杆！",
       "sources": [
         {
-          "channel": "普通商城",
-          "url": "https://h5.vinehoo.com/",
-          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+          "channel": "现货速发",
+          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/commodity/list"
         }
       ]
     },
@@ -9131,6 +9202,20 @@
           "channel": "普通商城",
           "url": "https://h5.vinehoo.com/",
           "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
+    },
+    {
+      "id": 198538,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "新南威尔士最古老西拉葡萄园，猎人谷头牌酒庄高分力荐设拉子",
+      "sources": [
+        {
+          "channel": "现货速发",
+          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/commodity/list"
         }
       ]
     },
@@ -12051,6 +12136,20 @@
       ]
     },
     {
+      "id": 199413,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "紧邻VR 惊艳性价比上夜丘",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
+    },
+    {
       "id": 199419,
       "firstSeenAt": "2026-12-05T21:18:36.080Z",
       "attempts": 0,
@@ -12083,8 +12182,13 @@
       "firstSeenAt": "2026-12-03T15:54:33.147Z",
       "attempts": 0,
       "state": "pending",
-      "title": "新鲜年份日晷名园甜白",
+      "title": "蝉联全德最佳酒庄，日晷名园新年份晚采 Riesling",
       "sources": [
+        {
+          "channel": "现货速发",
+          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/commodity/list"
+        },
         {
           "channel": "普通商城",
           "url": "https://h5.vinehoo.com/",
@@ -12163,6 +12267,34 @@
       ]
     },
     {
+      "id": 199449,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "西班牙“酒王”传奇正牌",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
+    },
+    {
+      "id": 199451,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "大年BDM珍藏",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
+    },
+    {
       "id": 199454,
       "firstSeenAt": "2026-12-05T21:18:36.080Z",
       "attempts": 0,
@@ -12205,6 +12337,20 @@
       ]
     },
     {
+      "id": 199459,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "暴砍国均1100+！准满分欧颂正",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
+    },
+    {
       "id": 199463,
       "firstSeenAt": "2026-12-04T13:33:34.294Z",
       "attempts": 0,
@@ -12215,6 +12361,48 @@
           "channel": "现货速发",
           "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
           "api": "https://h5.vinehoo.com/api/openapi/v3/commodity/list"
+        }
+      ]
+    },
+    {
+      "id": 199464,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "97高分！PDB",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
+    },
+    {
+      "id": 199469,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "现代派先驱高分旗舰",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
+    },
+    {
+      "id": 199470,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "低均300+！50年老藤单一园赤霞珠！",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
         }
       ]
     },
@@ -12233,11 +12421,39 @@
       ]
     },
     {
+      "id": 199491,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "夏布利一级园扶苏园老藤",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
+    },
+    {
       "id": 199497,
       "firstSeenAt": "2026-12-05T21:18:36.080Z",
       "attempts": 0,
       "state": "pending",
       "title": "绿金杯典范单一园",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
+    },
+    {
+      "id": 199502,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "\"爱侣园\"大地主",
       "sources": [
         {
           "channel": "普通商城",
@@ -12289,12 +12505,31 @@
       "firstSeenAt": "2026-12-04T13:33:34.294Z",
       "attempts": 0,
       "state": "pending",
-      "title": "别只盯着高分大牌了！行家都在偷偷囤的个性干白！",
+      "title": "行家都在偷偷囤的个性干白！小众高质宝藏干白双支套装！",
       "sources": [
+        {
+          "channel": "现货速发",
+          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/commodity/list"
+        },
         {
           "channel": "分类·意大利",
           "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=29&type=colum",
           "api": "https://h5.vinehoo.com/api/marketing-conf/v3/column/filtergoodslist?cid=29"
+        }
+      ]
+    },
+    {
+      "id": 199513,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "Albarino颠覆之作！",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
         }
       ]
     },
@@ -12323,6 +12558,151 @@
           "channel": "普通商城",
           "url": "https://h5.vinehoo.com/",
           "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
+    },
+    {
+      "id": 199533,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "WA满分BA",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
+    },
+    {
+      "id": 199554,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "TA 96百年老藤歌海娜，盲品被老手当成了黑皮诺！",
+      "sources": [
+        {
+          "channel": "现货速发",
+          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/commodity/list"
+        }
+      ]
+    },
+    {
+      "id": 199556,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "国均6.6折！BDM女王掌舵，产区创始名庄的教科书酒款！",
+      "sources": [
+        {
+          "channel": "现货速发",
+          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/commodity/list"
+        },
+        {
+          "channel": "分类·意大利",
+          "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=29&type=colum",
+          "api": "https://h5.vinehoo.com/api/marketing-conf/v3/column/filtergoodslist?cid=29"
+        }
+      ]
+    },
+    {
+      "id": 199557,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "平台王牌内比奥罗组合套装！“少年”和“壮年”下的内比奥罗！",
+      "sources": [
+        {
+          "channel": "分类·意大利",
+          "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=29&type=colum",
+          "api": "https://h5.vinehoo.com/api/marketing-conf/v3/column/filtergoodslist?cid=29"
+        }
+      ]
+    },
+    {
+      "id": 199559,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "世界鼎级歌海娜之一！此生必喝的“南法康帝”仙子庄旗舰款！赠一对Rona酒杯！",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/go-recommend/v3/home/preference"
+        }
+      ]
+    },
+    {
+      "id": 199580,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "【WS百大第一酒庄出品，冰镇酒标会变色的夏布利守护神！】Domaine Laroche Chablis Saint Martin 2024 单支/双支",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
+    },
+    {
+      "id": 199584,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "中奥塔哥最会酿黑皮诺的酒庄之一",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
+    },
+    {
+      "id": 199589,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "【低均近800！“澳洲年度酿酒师”夫妻档！高分旗舰“天鹅绒手套”！】Mollydooker Velvet Glove Shiraz 2006 现货  单支礼袋装",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
+    },
+    {
+      "id": 199606,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "【滴血特惠直降1500元！满分膜拜旗舰！LVMH麾下传奇名庄，“几乎独占”特级园！】 Domaine des Lambrays Clos des Lambrays Grand Cru 2023",
+      "sources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/combine/home?client=3"
+        }
+      ]
+    },
+    {
+      "id": 199614,
+      "firstSeenAt": "2026-12-08T02:59:44.570Z",
+      "attempts": 0,
+      "state": "pending",
+      "title": "国均6.8折！纳帕Carneros先驱 |  2016优年黑皮诺！",
+      "sources": [
+        {
+          "channel": "现货速发",
+          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
+          "api": "https://h5.vinehoo.com/api/openapi/v3/commodity/list"
         }
       ]
     }

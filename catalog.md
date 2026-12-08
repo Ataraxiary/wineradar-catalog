@@ -1,18 +1,18 @@
 # WineRadar 完整商品目录
 
-数据快照：2026/12/7 17:58:42 +08:00；本轮状态：partial；商品 355 款，规格 673 条。
+数据快照：2026/12/7 17:58:42 +08:00；本轮状态：failed；商品 355 款，规格 673 条。
 
 结构化权威数据：[catalog.json](https://ataraxiary.github.io/wineradar-catalog/catalog.json)；[更新与失败状态](https://ataraxiary.github.io/wineradar-catalog/status.md)。价格为规格总价。库存“未知”不等于售罄；最后验证时间表示历史成功读取时间，不表示当前仍有库存。
 
 | 商品 ID | 名称 | 年份 | 规格 / SKU | 价格（CNY） | 商品库存状态 | SKU 库存状态 | 当前 SKU 库存 | 库存最后验证时间（北京时间） | 原商品链接 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 198150 | Bodegas Aalto P.S. Pagos Seleccionados Tinto 2022 | 2022 | 单支（SKU 395558） | ¥1199.00 | 在售 | 在售 | 3 | 2026/12/7 17:58:33 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198150) |
-| 195371 | Weingut Konrad Pauly Graacher Himmerlreich Riesling Spatlese Fein-Herb 1998 | 1998 | 单支（SKU 389794） | ¥199.00 | 在售 | 在售 | 9 | 2026/12/7 17:57:00 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195371) |
-| 195371 | Weingut Konrad Pauly Graacher Himmerlreich Riesling Spatlese Fein-Herb 1998 | 1998 | 双支装（SKU 389795） | ¥388.00 | 在售 | 在售 | 9 | 2026/12/7 17:57:00 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195371) |
-| 198037 | Domaine Coquard-Loison-Fleurot Clos de Vougeot Grand Cru 2022 | 2022 | 单支（SKU 395590） | ¥1699.00 | 在售 | 在售 | 2 | 2026/12/7 17:56:36 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198037) |
-| 195356 | Saint Molly Moscato d'Asti 2024 | 2024 | 双支装（SKU 389619） | ¥99.90 | 在售 | 在售 | 4 | 2026/12/7 17:55:58 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195356) |
-| 195356 | Saint Molly Moscato d'Asti 2024 | 2024 | 六支原箱（SKU 389620） | ¥259.90 | 在售 | 在售 | 4 | 2026/12/7 17:55:58 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195356) |
-| 197608 | Falletto di Bruno Giacosa 'Falletto', Barolo DOCG 2014 | 2014 | 单支（SKU 395471） | ¥1299.00 | 在售 | 在售 | 1 | 2026/12/7 17:54:51 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=197608) |
+| 198150 | Bodegas Aalto P.S. Pagos Seleccionados Tinto 2022 | 2022 | 单支（SKU 395558） | ¥1199.00 | 未知 | 未知 | 未知 | 2026/12/7 17:58:33 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198150) |
+| 195371 | Weingut Konrad Pauly Graacher Himmerlreich Riesling Spatlese Fein-Herb 1998 | 1998 | 单支（SKU 389794） | ¥199.00 | 未知 | 未知 | 未知 | 2026/12/7 17:57:00 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195371) |
+| 195371 | Weingut Konrad Pauly Graacher Himmerlreich Riesling Spatlese Fein-Herb 1998 | 1998 | 双支装（SKU 389795） | ¥388.00 | 未知 | 未知 | 未知 | 2026/12/7 17:57:00 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195371) |
+| 198037 | Domaine Coquard-Loison-Fleurot Clos de Vougeot Grand Cru 2022 | 2022 | 单支（SKU 395590） | ¥1699.00 | 未知 | 未知 | 未知 | 2026/12/7 17:56:36 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198037) |
+| 195356 | Saint Molly Moscato d'Asti 2024 | 2024 | 双支装（SKU 389619） | ¥99.90 | 未知 | 未知 | 未知 | 2026/12/7 17:55:58 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195356) |
+| 195356 | Saint Molly Moscato d'Asti 2024 | 2024 | 六支原箱（SKU 389620） | ¥259.90 | 未知 | 未知 | 未知 | 2026/12/7 17:55:58 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195356) |
+| 197608 | Falletto di Bruno Giacosa 'Falletto', Barolo DOCG 2014 | 2014 | 单支（SKU 395471） | ¥1299.00 | 未知 | 未知 | 未知 | 2026/12/7 17:54:51 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=197608) |
 | 195351 | Rijckaert Sur la Roche Vieilles Vignes Pouilly-Fuisse  2019 | 2019 | 单支（SKU 389705） | ¥229.00 | 未知 | 未知 | 未知 | 2026/12/7 05:23:52 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195351) |
 | 195351 | Rijckaert Sur la Roche Vieilles Vignes Pouilly-Fuisse  2019 | 2019 | 双支装（SKU 389706） | ¥449.00 | 未知 | 未知 | 未知 | 2026/12/7 05:23:52 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195351) |
 | 195351 | Rijckaert Sur la Roche Vieilles Vignes Pouilly-Fuisse  2019 | 2019 | 六支装（SKU 389707） | ¥1339.00 | 未知 | 未知 | 未知 | 2026/12/7 05:23:52 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195351) |
