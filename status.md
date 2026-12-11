@@ -24,15 +24,15 @@
 | 保留历史数据 | 是 |
 | 商品目录快照时间（北京时间） | 2026/12/7 17:58:42 +08:00 |
 | 最近成功采集时间（北京时间） | 2026/12/7 17:58:42 +08:00 |
-| 最近采集结束时间（北京时间） | 2026/12/10 12:11:37 +08:00 |
+| 最近采集结束时间（北京时间） | 2026/12/11 14:38:08 +08:00 |
 | 数据新鲜度界限（北京时间） | 2026/12/8 11:58:42 +08:00 |
-| 最近采集运行链接 | [GitHub Actions](https://github.com/Ataraxiary/wineradar-catalog/actions/runs/48469943949) |
+| 最近采集运行链接 | [GitHub Actions](https://github.com/Ataraxiary/wineradar-catalog/actions/runs/48729743240) |
 
 ## 本轮失败或未入库记录
 
 | 商品 ID | 代码 | 原因 | 时间（北京时间） |
 | --- | --- | --- | --- |
-| — | collection_failed | apiRequestContext.get: Timeout 20000ms exceeded. | 2026/12/10 12:11:37 +08:00 |
+| — | collection_failed | apiRequestContext.get: Timeout 20000ms exceeded. | 2026/12/11 14:38:08 +08:00 |
 
 ## 本轮发现入口
 
