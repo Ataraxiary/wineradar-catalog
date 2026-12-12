@@ -6,38 +6,57 @@
 | --- | --- |
 | 采集状态 | failed |
 | 目录商品数 | 355 |
-| 持久队列累计候选 ID 数 | 853 |
-| 本轮页面观察到的唯一候选 ID 数 | 未记录 |
-| 尚未验证详情的候选 ID 数 | 495 |
+| 持久队列累计候选 ID 数 | 874 |
+| 本轮页面观察到的唯一候选 ID 数 | 151 |
+| 尚未验证详情的候选 ID 数 | 516 |
 | 历史已验证详情商品数 | 355 |
 | 历史已验证库存 SKU 数 | 673 |
 | 本轮成功更新 | 0 |
 | 本轮公开接口恢复成功 | 0 |
 | 本轮详情成功率 | 未记录 |
-| 本轮运行耗时 | 20 秒 |
+| 本轮运行耗时 | 294 秒 |
 | 本轮已验证库存 SKU 数 | 0 |
-| 本轮失败 | 1 |
-| 本轮不适合公开目录的商品 | 0 |
+| 本轮失败 | 0 |
+| 本轮不适合公开目录的商品 | 15 |
 | 价格保密待复查候选 ID 数 | 92 |
 | 当前库存未知商品数 | 355 |
 | 历史库存已失效的商品数 | 355 |
 | 保留历史数据 | 是 |
 | 商品目录快照时间（北京时间） | 2026/12/7 17:58:42 +08:00 |
 | 最近成功采集时间（北京时间） | 2026/12/7 17:58:42 +08:00 |
-| 最近采集结束时间（北京时间） | 2026/12/11 14:38:08 +08:00 |
+| 最近采集结束时间（北京时间） | 2026/12/12 14:39:41 +08:00 |
 | 数据新鲜度界限（北京时间） | 2026/12/8 11:58:42 +08:00 |
-| 最近采集运行链接 | [GitHub Actions](https://github.com/Ataraxiary/wineradar-catalog/actions/runs/48729743240) |
+| 最近采集运行链接 | [GitHub Actions](https://github.com/Ataraxiary/wineradar-catalog/actions/runs/48942239197) |
 
 ## 本轮失败或未入库记录
 
 | 商品 ID | 代码 | 原因 | 时间（北京时间） |
 | --- | --- | --- | --- |
-| — | collection_failed | apiRequestContext.get: Timeout 20000ms exceeded. | 2026/12/11 14:38:08 +08:00 |
+| 189889 | price_not_public | Public page does not display a product price | 2026/12/12 14:36:41 +08:00 |
+| 198063 | price_not_public | Public page does not display a product price | 2026/12/12 14:36:53 +08:00 |
+| 198067 | price_not_public | Public page does not display a product price | 2026/12/12 14:37:06 +08:00 |
+| 198109 | price_not_public | Public page does not display a product price | 2026/12/12 14:37:18 +08:00 |
+| 198133 | price_not_public | Public page does not display a product price | 2026/12/12 14:37:31 +08:00 |
+| 192743 | price_not_public | Public page does not display a product price | 2026/12/12 14:37:43 +08:00 |
+| 197639 | price_not_public | Public page does not display a product price | 2026/12/12 14:37:55 +08:00 |
+| 198129 | price_not_public | Public page does not display a product price | 2026/12/12 14:38:08 +08:00 |
+| 198166 | price_not_public | Public page does not display a product price | 2026/12/12 14:38:21 +08:00 |
+| 198187 | price_not_public | Public page does not display a product price | 2026/12/12 14:38:32 +08:00 |
+| 193473 | price_not_public | Public page does not display a product price | 2026/12/12 14:38:44 +08:00 |
+| 198194 | price_not_public | Public page does not display a product price | 2026/12/12 14:38:57 +08:00 |
+| 198202 | price_not_public | Public page does not display a product price | 2026/12/12 14:39:09 +08:00 |
+| 195047 | price_not_public | Public page does not display a product price | 2026/12/12 14:39:21 +08:00 |
+| 196297 | price_not_public | Public page does not display a product price | 2026/12/12 14:39:33 +08:00 |
 
 ## 本轮发现入口
 
 | 入口 | 观察到的候选数 | 入口错误 |
 | --- | --- | --- |
+| 现货速发 | 0 | 无 |
+| 普通商城 | 110 | 无 |
+| 首页专题活动 | 4 | 无 |
+| 分类·法国 | 13 | 无 |
+| 分类·意大利 | 13 | 无 |
 
 ## 已验证详情商品的产国
 
