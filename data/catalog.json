@@ -3,12 +3,12 @@
   "catalogVersion": 1,
   "provider": "vinehoo",
   "observation": {
-    "runId": "2026-12-07T09-52-26-465Z",
+    "runId": "2026-12-14T04-25-47-502Z",
     "environment": "github-actions",
-    "capturedAt": "2026-12-07T09:58:42.060Z"
+    "capturedAt": "2026-12-14T04:31:30.003Z"
   },
-  "generatedAt": "2026-12-07T09:58:42.060Z",
-  "lastCollectionStartedAt": "2026-12-07T09:52:26.465Z",
+  "generatedAt": "2026-12-14T04:31:30.003Z",
+  "lastCollectionStartedAt": "2026-12-14T04:25:47.502Z",
   "wines": [
     {
       "wineId": "vinehoo:wine:112494",
@@ -1052,7 +1052,7 @@
       "country": "意大利",
       "region": "阿斯蒂-莫斯卡托产区（ Moscato d'Asti）",
       "winery": "诗培纳酒庄（La Spinetta）",
-      "observedAt": "2026-11-23T09:12:56.624Z"
+      "observedAt": "2026-12-14T04:28:43.558Z"
     },
     {
       "wineId": "vinehoo:wine:123906",
@@ -1340,7 +1340,7 @@
       "country": "法国",
       "region": "梅多克产区（Medoc）",
       "winery": "杜乐丽酒庄（Chateau des Tourelles）",
-      "observedAt": "2026-11-22T20:26:15.935Z"
+      "observedAt": "2026-12-14T04:29:50.918Z"
     },
     {
       "wineId": "vinehoo:wine:126461",
@@ -5264,6 +5264,105 @@
     }
   ],
   "listings": [
+    {
+      "listingId": "vinehoo:listing:195820",
+      "sourceListingId": 195820,
+      "sourcePage": "https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195820",
+      "title": "国均3.7折！性价比夯爆！双金奖加持的中级庄“战斗机”！",
+      "wineIds": [
+        "vinehoo:wine:123450"
+      ],
+      "skuIds": [
+        "vinehoo:sku:391976"
+      ],
+      "observedAt": "2026-12-14T04:29:51.206Z",
+      "displayedPrice": {
+        "amount": "239.00",
+        "currency": "CNY",
+        "source": "live_sku_inventory_response",
+        "observedAt": "2026-12-14T04:29:51.206Z"
+      },
+      "soldCount": 4510,
+      "predictedShipmentDate": "2026-12-14",
+      "saleWindow": {
+        "start": "2026-09-23 09:41:50",
+        "end": "2026-09-30 00:00:00",
+        "timezone": "not_supplied_by_source"
+      },
+      "onsaleStatusRaw": 2,
+      "staticListingInventory": {
+        "quantity": 12299,
+        "observedAt": "2026-12-14T04:29:50.918Z",
+        "note": "different level; never substituted for live SKU inventory"
+      },
+      "discoverySources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/go-recommend/v3/home/preference"
+        },
+        {
+          "channel": "现货速发",
+          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
+          "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
+        },
+        {
+          "channel": "分类·法国",
+          "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=28&type=colum",
+          "api": "https://h5.vinehoo.com/api/marketing-conf/v3/column/filtergoodslist?cid=28"
+        }
+      ],
+      "categories": [
+        "干红葡萄酒"
+      ],
+      "verificationMethod": "page_xhr_visible_price"
+    },
+    {
+      "listingId": "vinehoo:listing:195426",
+      "sourceListingId": 195426,
+      "sourcePage": "https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195426",
+      "title": "【超新鲜的！小甜水的标杆犀牛庄“小花”】La Spinetta Biancospino Moscato d'Asti DOCG 2025 套餐自选",
+      "wineIds": [
+        "vinehoo:wine:122263"
+      ],
+      "skuIds": [
+        "vinehoo:sku:389687",
+        "vinehoo:sku:389688",
+        "vinehoo:sku:389689"
+      ],
+      "observedAt": "2026-12-14T04:28:43.932Z",
+      "displayedPrice": {
+        "amount": "119.90",
+        "currency": "CNY",
+        "source": "live_sku_inventory_response",
+        "observedAt": "2026-12-14T04:28:43.932Z"
+      },
+      "soldCount": 213,
+      "predictedShipmentDate": "2026-12-14",
+      "saleWindow": {
+        "start": "2026-09-17 14:00:00",
+        "end": "2026-12-17 13:59:54",
+        "timezone": "not_supplied_by_source"
+      },
+      "onsaleStatusRaw": 2,
+      "staticListingInventory": {
+        "quantity": 700,
+        "observedAt": "2026-12-14T04:28:43.558Z",
+        "note": "different level; never substituted for live SKU inventory"
+      },
+      "discoverySources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/go-recommend/v3/home/preference"
+        }
+      ],
+      "categories": [
+        "甜型起泡酒",
+        "甜型起泡酒"
+      ],
+      "verificationMethod": "page_xhr_visible_price"
+    },
     {
       "listingId": "vinehoo:listing:198150",
       "sourceListingId": 198150,
@@ -20382,94 +20481,6 @@
       "verificationMethod": "page_xhr_visible_price"
     },
     {
-      "listingId": "vinehoo:listing:195820",
-      "sourceListingId": 195820,
-      "sourcePage": "https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195820",
-      "title": "国均3.7折！性价比夯爆！双金奖加持的中级庄“战斗机”！",
-      "wineIds": [
-        "vinehoo:wine:123450"
-      ],
-      "skuIds": [
-        "vinehoo:sku:391976"
-      ],
-      "observedAt": "2026-11-03T08:44:03.295Z",
-      "displayedPrice": {
-        "amount": "239.00",
-        "currency": "CNY",
-        "source": "live_sku_inventory_response",
-        "observedAt": "2026-11-03T08:44:03.295Z"
-      },
-      "soldCount": 1418,
-      "predictedShipmentDate": "2026-11-04",
-      "saleWindow": {
-        "start": "2026-09-23 09:41:50",
-        "end": "2026-09-30 00:00:00",
-        "timezone": "not_supplied_by_source"
-      },
-      "onsaleStatusRaw": 2,
-      "staticListingInventory": {
-        "quantity": 15014,
-        "observedAt": "2026-11-03T08:44:03.030Z",
-        "note": "different level; never substituted for live SKU inventory"
-      },
-      "discoverySources": [
-        {
-          "channel": "分类·法国",
-          "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=28&type=colum",
-          "api": "https://h5.vinehoo.com/api/marketing-conf/v3/column/filtergoodslist?cid=28"
-        }
-      ],
-      "categories": [
-        "干红葡萄酒"
-      ],
-      "verificationMethod": "page_xhr_visible_price"
-    },
-    {
-      "listingId": "vinehoo:listing:195426",
-      "sourceListingId": 195426,
-      "sourcePage": "https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195426",
-      "title": "【超新鲜的！小甜水的标杆犀牛庄“小花”】La Spinetta Biancospino Moscato d'Asti DOCG 2025 套餐自选",
-      "wineIds": [
-        "vinehoo:wine:122263"
-      ],
-      "skuIds": [
-        "vinehoo:sku:389687",
-        "vinehoo:sku:389688",
-        "vinehoo:sku:389689"
-      ],
-      "observedAt": "2026-11-03T08:02:04.460Z",
-      "displayedPrice": {
-        "amount": "119.90",
-        "currency": "CNY",
-        "source": "live_sku_inventory_response",
-        "observedAt": "2026-11-03T08:02:04.460Z"
-      },
-      "soldCount": 134,
-      "predictedShipmentDate": "2026-11-04",
-      "saleWindow": {
-        "start": "2026-09-17 14:00:00",
-        "end": "2026-11-05 13:59:57",
-        "timezone": "not_supplied_by_source"
-      },
-      "onsaleStatusRaw": 2,
-      "staticListingInventory": {
-        "quantity": 766,
-        "observedAt": "2026-11-03T08:02:04.222Z",
-        "note": "different level; never substituted for live SKU inventory"
-      },
-      "discoverySources": [
-        {
-          "channel": "现货速发",
-          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
-          "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
-        }
-      ],
-      "categories": [
-        "甜型起泡酒",
-        "甜型起泡酒"
-      ]
-    },
-    {
       "listingId": "vinehoo:listing:195311",
       "sourceListingId": 195311,
       "sourcePage": "https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195311",
@@ -22457,166 +22468,6 @@
         "comparison": "different",
         "conflict": true,
         "difference": 5,
-        "rawFlags": {
-          "isOnsale": 1,
-          "isHidden": 0,
-          "isHiddenPackage": 0,
-          "unlimited": 1
-        },
-        "checkoutVerified": false
-      }
-    },
-    {
-      "skuId": "vinehoo:sku:389687",
-      "sourcePackageId": 389687,
-      "listingId": "vinehoo:listing:195426",
-      "name": "单支",
-      "components": [
-        {
-          "wineId": "vinehoo:wine:122263",
-          "bottlesPerSku": 1,
-          "reportedProductInventory": 766
-        }
-      ],
-      "price": {
-        "amount": "119.90",
-        "currency": "CNY",
-        "source": "live_sku_inventory_response",
-        "observedAt": "2026-11-03T08:02:04.460Z"
-      },
-      "inventory": {
-        "primarySource": "live_sku_inventory_response",
-        "quantity": 7,
-        "observedAt": "2026-11-03T08:02:04.460Z",
-        "unit": "sellable_sku_units",
-        "availability": "available_reported_by_api",
-        "staticSnapshot": {
-          "quantity": 0,
-          "observedAt": "2026-11-03T08:02:04.222Z"
-        },
-        "comparison": "different",
-        "conflict": true,
-        "difference": 7,
-        "rawFlags": {
-          "isOnsale": 1,
-          "isHidden": 0,
-          "isHiddenPackage": 0,
-          "unlimited": 1
-        },
-        "checkoutVerified": false
-      }
-    },
-    {
-      "skuId": "vinehoo:sku:389688",
-      "sourcePackageId": 389688,
-      "listingId": "vinehoo:listing:195426",
-      "name": "双支装",
-      "components": [
-        {
-          "wineId": "vinehoo:wine:122263",
-          "bottlesPerSku": 2,
-          "reportedProductInventory": 766
-        }
-      ],
-      "price": {
-        "amount": "229.90",
-        "currency": "CNY",
-        "source": "live_sku_inventory_response",
-        "observedAt": "2026-11-03T08:02:04.460Z"
-      },
-      "inventory": {
-        "primarySource": "live_sku_inventory_response",
-        "quantity": 7,
-        "observedAt": "2026-11-03T08:02:04.460Z",
-        "unit": "sellable_sku_units",
-        "availability": "available_reported_by_api",
-        "staticSnapshot": {
-          "quantity": 0,
-          "observedAt": "2026-11-03T08:02:04.222Z"
-        },
-        "comparison": "different",
-        "conflict": true,
-        "difference": 7,
-        "rawFlags": {
-          "isOnsale": 1,
-          "isHidden": 0,
-          "isHiddenPackage": 0,
-          "unlimited": 1
-        },
-        "checkoutVerified": false
-      }
-    },
-    {
-      "skuId": "vinehoo:sku:389689",
-      "sourcePackageId": 389689,
-      "listingId": "vinehoo:listing:195426",
-      "name": "六支装",
-      "components": [
-        {
-          "wineId": "vinehoo:wine:122263",
-          "bottlesPerSku": 6,
-          "reportedProductInventory": 766
-        }
-      ],
-      "price": {
-        "amount": "668.00",
-        "currency": "CNY",
-        "source": "live_sku_inventory_response",
-        "observedAt": "2026-11-03T08:02:04.460Z"
-      },
-      "inventory": {
-        "primarySource": "live_sku_inventory_response",
-        "quantity": 7,
-        "observedAt": "2026-11-03T08:02:04.460Z",
-        "unit": "sellable_sku_units",
-        "availability": "available_reported_by_api",
-        "staticSnapshot": {
-          "quantity": 0,
-          "observedAt": "2026-11-03T08:02:04.222Z"
-        },
-        "comparison": "different",
-        "conflict": true,
-        "difference": 7,
-        "rawFlags": {
-          "isOnsale": 1,
-          "isHidden": 0,
-          "isHiddenPackage": 0,
-          "unlimited": 1
-        },
-        "checkoutVerified": false
-      }
-    },
-    {
-      "skuId": "vinehoo:sku:391976",
-      "sourcePackageId": 391976,
-      "listingId": "vinehoo:listing:195820",
-      "name": "六支装",
-      "components": [
-        {
-          "wineId": "vinehoo:wine:123450",
-          "bottlesPerSku": 6,
-          "reportedProductInventory": 15014
-        }
-      ],
-      "price": {
-        "amount": "239.00",
-        "currency": "CNY",
-        "source": "live_sku_inventory_response",
-        "observedAt": "2026-11-03T08:44:03.295Z"
-      },
-      "inventory": {
-        "primarySource": "live_sku_inventory_response",
-        "quantity": 10,
-        "observedAt": "2026-11-03T08:44:03.295Z",
-        "unit": "sellable_sku_units",
-        "availability": "available_reported_by_api",
-        "staticSnapshot": {
-          "quantity": 0,
-          "observedAt": "2026-11-03T08:44:03.030Z"
-        },
-        "comparison": "different",
-        "conflict": true,
-        "difference": 10,
         "rawFlags": {
           "isOnsale": 1,
           "isHidden": 0,
@@ -48210,6 +48061,166 @@
         },
         "checkoutVerified": false
       }
+    },
+    {
+      "skuId": "vinehoo:sku:389687",
+      "sourcePackageId": 389687,
+      "listingId": "vinehoo:listing:195426",
+      "name": "单支",
+      "components": [
+        {
+          "wineId": "vinehoo:wine:122263",
+          "bottlesPerSku": 1,
+          "reportedProductInventory": 700
+        }
+      ],
+      "price": {
+        "amount": "119.90",
+        "currency": "CNY",
+        "source": "live_sku_inventory_response",
+        "observedAt": "2026-12-14T04:28:43.932Z"
+      },
+      "inventory": {
+        "primarySource": "live_sku_inventory_response",
+        "quantity": 700,
+        "observedAt": "2026-12-14T04:28:43.932Z",
+        "unit": "sellable_sku_units",
+        "availability": "available_reported_by_api",
+        "staticSnapshot": {
+          "quantity": 0,
+          "observedAt": "2026-12-14T04:28:43.558Z"
+        },
+        "comparison": "different",
+        "conflict": true,
+        "difference": 700,
+        "rawFlags": {
+          "isOnsale": 1,
+          "isHidden": 0,
+          "isHiddenPackage": 0,
+          "unlimited": 1
+        },
+        "checkoutVerified": false
+      }
+    },
+    {
+      "skuId": "vinehoo:sku:389688",
+      "sourcePackageId": 389688,
+      "listingId": "vinehoo:listing:195426",
+      "name": "双支装",
+      "components": [
+        {
+          "wineId": "vinehoo:wine:122263",
+          "bottlesPerSku": 2,
+          "reportedProductInventory": 700
+        }
+      ],
+      "price": {
+        "amount": "229.90",
+        "currency": "CNY",
+        "source": "live_sku_inventory_response",
+        "observedAt": "2026-12-14T04:28:43.932Z"
+      },
+      "inventory": {
+        "primarySource": "live_sku_inventory_response",
+        "quantity": 350,
+        "observedAt": "2026-12-14T04:28:43.932Z",
+        "unit": "sellable_sku_units",
+        "availability": "available_reported_by_api",
+        "staticSnapshot": {
+          "quantity": 0,
+          "observedAt": "2026-12-14T04:28:43.558Z"
+        },
+        "comparison": "different",
+        "conflict": true,
+        "difference": 350,
+        "rawFlags": {
+          "isOnsale": 1,
+          "isHidden": 0,
+          "isHiddenPackage": 0,
+          "unlimited": 1
+        },
+        "checkoutVerified": false
+      }
+    },
+    {
+      "skuId": "vinehoo:sku:389689",
+      "sourcePackageId": 389689,
+      "listingId": "vinehoo:listing:195426",
+      "name": "六支装",
+      "components": [
+        {
+          "wineId": "vinehoo:wine:122263",
+          "bottlesPerSku": 6,
+          "reportedProductInventory": 700
+        }
+      ],
+      "price": {
+        "amount": "668.00",
+        "currency": "CNY",
+        "source": "live_sku_inventory_response",
+        "observedAt": "2026-12-14T04:28:43.932Z"
+      },
+      "inventory": {
+        "primarySource": "live_sku_inventory_response",
+        "quantity": 116,
+        "observedAt": "2026-12-14T04:28:43.932Z",
+        "unit": "sellable_sku_units",
+        "availability": "available_reported_by_api",
+        "staticSnapshot": {
+          "quantity": 0,
+          "observedAt": "2026-12-14T04:28:43.558Z"
+        },
+        "comparison": "different",
+        "conflict": true,
+        "difference": 116,
+        "rawFlags": {
+          "isOnsale": 1,
+          "isHidden": 0,
+          "isHiddenPackage": 0,
+          "unlimited": 1
+        },
+        "checkoutVerified": false
+      }
+    },
+    {
+      "skuId": "vinehoo:sku:391976",
+      "sourcePackageId": 391976,
+      "listingId": "vinehoo:listing:195820",
+      "name": "六支装",
+      "components": [
+        {
+          "wineId": "vinehoo:wine:123450",
+          "bottlesPerSku": 6,
+          "reportedProductInventory": 12299
+        }
+      ],
+      "price": {
+        "amount": "239.00",
+        "currency": "CNY",
+        "source": "live_sku_inventory_response",
+        "observedAt": "2026-12-14T04:29:51.206Z"
+      },
+      "inventory": {
+        "primarySource": "live_sku_inventory_response",
+        "quantity": 2049,
+        "observedAt": "2026-12-14T04:29:51.206Z",
+        "unit": "sellable_sku_units",
+        "availability": "available_reported_by_api",
+        "staticSnapshot": {
+          "quantity": 0,
+          "observedAt": "2026-12-14T04:29:50.918Z"
+        },
+        "comparison": "different",
+        "conflict": true,
+        "difference": 2049,
+        "rawFlags": {
+          "isOnsale": 1,
+          "isHidden": 0,
+          "isHiddenPackage": 0,
+          "unlimited": 1
+        },
+        "checkoutVerified": false
+      }
     }
   ],
   "inventoryPolicy": {
@@ -48482,38 +48493,6 @@
       "liveQuantity": 5,
       "staticObservedAt": "2026-11-03T08:01:06.881Z",
       "liveObservedAt": "2026-11-03T08:01:07.043Z"
-    },
-    {
-      "type": "same_sku_inventory_mismatch",
-      "skuId": "vinehoo:sku:389687",
-      "staticQuantity": 0,
-      "liveQuantity": 7,
-      "staticObservedAt": "2026-11-03T08:02:04.222Z",
-      "liveObservedAt": "2026-11-03T08:02:04.460Z"
-    },
-    {
-      "type": "same_sku_inventory_mismatch",
-      "skuId": "vinehoo:sku:389688",
-      "staticQuantity": 0,
-      "liveQuantity": 7,
-      "staticObservedAt": "2026-11-03T08:02:04.222Z",
-      "liveObservedAt": "2026-11-03T08:02:04.460Z"
-    },
-    {
-      "type": "same_sku_inventory_mismatch",
-      "skuId": "vinehoo:sku:389689",
-      "staticQuantity": 0,
-      "liveQuantity": 7,
-      "staticObservedAt": "2026-11-03T08:02:04.222Z",
-      "liveObservedAt": "2026-11-03T08:02:04.460Z"
-    },
-    {
-      "type": "same_sku_inventory_mismatch",
-      "skuId": "vinehoo:sku:391976",
-      "staticQuantity": 0,
-      "liveQuantity": 10,
-      "staticObservedAt": "2026-11-03T08:44:03.030Z",
-      "liveObservedAt": "2026-11-03T08:44:03.295Z"
     },
     {
       "type": "same_sku_inventory_mismatch",
@@ -53554,32 +53533,88 @@
       "liveQuantity": 3,
       "staticObservedAt": "2026-12-07T09:58:33.573Z",
       "liveObservedAt": "2026-12-07T09:58:33.842Z"
+    },
+    {
+      "type": "same_sku_inventory_mismatch",
+      "skuId": "vinehoo:sku:389687",
+      "staticQuantity": 0,
+      "liveQuantity": 700,
+      "staticObservedAt": "2026-12-14T04:28:43.558Z",
+      "liveObservedAt": "2026-12-14T04:28:43.932Z"
+    },
+    {
+      "type": "same_sku_inventory_mismatch",
+      "skuId": "vinehoo:sku:389688",
+      "staticQuantity": 0,
+      "liveQuantity": 350,
+      "staticObservedAt": "2026-12-14T04:28:43.558Z",
+      "liveObservedAt": "2026-12-14T04:28:43.932Z"
+    },
+    {
+      "type": "same_sku_inventory_mismatch",
+      "skuId": "vinehoo:sku:389689",
+      "staticQuantity": 0,
+      "liveQuantity": 116,
+      "staticObservedAt": "2026-12-14T04:28:43.558Z",
+      "liveObservedAt": "2026-12-14T04:28:43.932Z"
+    },
+    {
+      "type": "same_sku_inventory_mismatch",
+      "skuId": "vinehoo:sku:391976",
+      "staticQuantity": 0,
+      "liveQuantity": 2049,
+      "staticObservedAt": "2026-12-14T04:29:50.918Z",
+      "liveObservedAt": "2026-12-14T04:29:51.206Z"
     }
   ],
   "coverage": {
-    "discoveredAt": "2026-12-07T09:52:59.884Z",
-    "totalUnique": 0,
+    "discoveredAt": "2026-12-14T04:27:37.283Z",
+    "totalUnique": 143,
     "channels": [
       {
         "channel": "现货速发",
         "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
         "newCandidates": 0,
         "observedCandidates": 0,
-        "elapsedMs": 5877,
+        "elapsedMs": 6176,
         "responseParseFailures": 0,
         "error": null
       },
       {
         "channel": "普通商城",
         "url": "https://h5.vinehoo.com/",
-        "newCandidates": 0,
-        "observedCandidates": 0,
-        "elapsedMs": 8001,
+        "newCandidates": 107,
+        "observedCandidates": 110,
+        "elapsedMs": 13056,
         "responseParseFailures": 0,
-        "error": {
-          "code": "discovery_navigation_failed",
-          "message": "locator.tap: Timeout 8000ms exceeded."
-        }
+        "error": null
+      },
+      {
+        "channel": "首页专题活动",
+        "url": "https://h5.vinehoo.com/packageA/pages/more-than-wine/more-than-wine?id=245",
+        "newCandidates": 0,
+        "observedCandidates": 4,
+        "elapsedMs": 13100,
+        "responseParseFailures": 0,
+        "error": null
+      },
+      {
+        "channel": "分类·法国",
+        "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=28&type=colum",
+        "newCandidates": 7,
+        "observedCandidates": 11,
+        "elapsedMs": 17200,
+        "responseParseFailures": 0,
+        "error": null
+      },
+      {
+        "channel": "分类·意大利",
+        "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=29&type=colum",
+        "newCandidates": 12,
+        "observedCandidates": 14,
+        "elapsedMs": 15763,
+        "responseParseFailures": 0,
+        "error": null
       }
     ],
     "scope": "Bounded anonymous public homepage, visible category links and activity cards plus user-specified regression product; not exhaustive",
@@ -53587,16 +53622,281 @@
       "status": 200,
       "provided": false,
       "note": "Site returned SPA HTML instead of robots directives",
-      "checkedAt": "2026-12-07T09:52:29.955Z"
+      "checkedAt": "2026-12-14T04:25:51.914Z"
     }
   },
   "collectionErrors": [
     {
-      "id": 191645,
-      "code": "response_timeout",
-      "message": "Timed out waiting for detail+inventory; no transport failure reported",
+      "id": 195311,
+      "code": "price_not_public",
+      "message": "Public page does not display a product price",
       "diagnostics": {
-        "received": [],
+        "received": [
+          "detail",
+          "inventory"
+        ],
+        "requestFailures": [],
+        "pageErrors": [],
+        "network": [
+          {
+            "phase": "request",
+            "elapsedMs": 3,
+            "host": "h5.vinehoo.com",
+            "path": "/pages/goods-detail/goods-detail",
+            "type": "document",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 324,
+            "host": "h5.vinehoo.com",
+            "path": "/pages/goods-detail/goods-detail",
+            "type": "document",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 333,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 333,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 334,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 334,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 335,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 343,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 660,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1256,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1368,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1368,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1368,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1368,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1368,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "domcontentloaded",
+            "elapsedMs": 1374
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1619,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1647,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1659,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1669,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 2063,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 2085,
+            "host": "img.vinehoo.com",
+            "path": "/vinehoo/client/commodities/periods/195311.json",
+            "type": "xhr",
+            "kind": "detail"
+          },
+          {
+            "phase": "load",
+            "elapsedMs": 2088
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 3264,
+            "host": "img.vinehoo.com",
+            "path": "/vinehoo/client/commodities/periods/195311.json",
+            "type": "xhr",
+            "kind": "detail",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 3269,
+            "host": "h5.vinehoo.com",
+            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
+            "type": "xhr",
+            "kind": "inventory"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 3685,
+            "host": "h5.vinehoo.com",
+            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
+            "type": "xhr",
+            "kind": "inventory",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 3691,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 3691,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 4077,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 4092,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other",
+            "status": 200
+          }
+        ]
+      },
+      "at": "2026-12-14T04:27:42.565Z"
+    },
+    {
+      "id": 197821,
+      "code": "price_not_public",
+      "message": "Public page does not display a product price",
+      "diagnostics": {
+        "received": [
+          "detail",
+          "inventory"
+        ],
         "requestFailures": [],
         "pageErrors": [],
         "network": [
@@ -53610,7 +53910,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 304,
+            "elapsedMs": 365,
             "host": "h5.vinehoo.com",
             "path": "/pages/goods-detail/goods-detail",
             "type": "document",
@@ -53619,7 +53919,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 313,
+            "elapsedMs": 373,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -53627,7 +53927,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 313,
+            "elapsedMs": 373,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -53635,7 +53935,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 314,
+            "elapsedMs": 373,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -53643,7 +53943,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 314,
+            "elapsedMs": 373,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -53651,16 +53951,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 315,
-            "host": "img.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 317,
+            "elapsedMs": 376,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -53669,90 +53960,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 605,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 825,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          }
-        ]
-      },
-      "at": "2026-12-07T09:53:45.283Z"
-    },
-    {
-      "id": 197775,
-      "code": "price_not_public",
-      "message": "Public page does not display a product price",
-      "diagnostics": {
-        "received": [
-          "detail",
-          "inventory"
-        ],
-        "requestFailures": [],
-        "pageErrors": [],
-        "network": [
-          {
-            "phase": "request",
-            "elapsedMs": 3,
-            "host": "h5.vinehoo.com",
-            "path": "/pages/goods-detail/goods-detail",
-            "type": "document",
-            "kind": "other"
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 281,
-            "host": "h5.vinehoo.com",
-            "path": "/pages/goods-detail/goods-detail",
-            "type": "document",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 289,
-            "host": "img.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 289,
-            "host": "img.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 289,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 289,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 293,
+            "elapsedMs": 378,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -53761,16 +53969,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 295,
-            "host": "img.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 537,
+            "elapsedMs": 699,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -53779,7 +53978,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 580,
+            "elapsedMs": 1738,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -53788,7 +53987,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 1568,
+            "elapsedMs": 1849,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -53796,7 +53995,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 1568,
+            "elapsedMs": 1850,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -53804,7 +54003,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 1569,
+            "elapsedMs": 1850,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -53812,7 +54011,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 1569,
+            "elapsedMs": 1850,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -53820,7 +54019,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 1570,
+            "elapsedMs": 1850,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -53828,11 +54027,11 @@
           },
           {
             "phase": "domcontentloaded",
-            "elapsedMs": 1574
+            "elapsedMs": 1855
           },
           {
             "phase": "response",
-            "elapsedMs": 1754,
+            "elapsedMs": 2128,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -53841,326 +54040,64 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 1767,
+            "elapsedMs": 2129,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
             "kind": "other",
             "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 1771,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 1997,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 2022,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 2045,
-            "host": "img.vinehoo.com",
-            "path": "/vinehoo/client/commodities/periods/197775.json",
-            "type": "xhr",
-            "kind": "detail"
-          },
-          {
-            "phase": "load",
-            "elapsedMs": 2306
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 3582,
-            "host": "img.vinehoo.com",
-            "path": "/vinehoo/client/commodities/periods/197775.json",
-            "type": "xhr",
-            "kind": "detail",
-            "status": 200
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 3647,
-            "host": "h5.vinehoo.com",
-            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
-            "type": "xhr",
-            "kind": "inventory"
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 4004,
-            "host": "h5.vinehoo.com",
-            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
-            "type": "xhr",
-            "kind": "inventory",
-            "status": 200
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 4007,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "xhr",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 4008,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "xhr",
-            "kind": "other"
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 4302,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "xhr",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 4558,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "xhr",
-            "kind": "other",
-            "status": 200
-          }
-        ]
-      },
-      "at": "2026-12-07T09:54:28.886Z"
-    },
-    {
-      "id": 197549,
-      "code": "price_not_public",
-      "message": "Public page does not display a product price",
-      "diagnostics": {
-        "received": [
-          "detail",
-          "inventory"
-        ],
-        "requestFailures": [],
-        "pageErrors": [],
-        "network": [
-          {
-            "phase": "request",
-            "elapsedMs": 5,
-            "host": "h5.vinehoo.com",
-            "path": "/pages/goods-detail/goods-detail",
-            "type": "document",
-            "kind": "other"
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 275,
-            "host": "h5.vinehoo.com",
-            "path": "/pages/goods-detail/goods-detail",
-            "type": "document",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 284,
-            "host": "img.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 284,
-            "host": "img.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 284,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 284,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 285,
-            "host": "img.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 285,
-            "host": "img.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 496,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 776,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 900,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 900,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 900,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 900,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 901,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "domcontentloaded",
-            "elapsedMs": 906
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 1086,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 1092,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 1297,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 1530,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 1532,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 1558,
-            "host": "img.vinehoo.com",
-            "path": "/vinehoo/client/commodities/periods/197549.json",
-            "type": "xhr",
-            "kind": "detail"
-          },
-          {
-            "phase": "load",
-            "elapsedMs": 1561
           },
           {
             "phase": "response",
             "elapsedMs": 2155,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 2172,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 2217,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 2239,
             "host": "img.vinehoo.com",
-            "path": "/vinehoo/client/commodities/periods/197549.json",
+            "path": "/vinehoo/client/commodities/periods/197821.json",
+            "type": "xhr",
+            "kind": "detail"
+          },
+          {
+            "phase": "load",
+            "elapsedMs": 2243
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 2896,
+            "host": "img.vinehoo.com",
+            "path": "/vinehoo/client/commodities/periods/197821.json",
             "type": "xhr",
             "kind": "detail",
             "status": 200
           },
           {
             "phase": "request",
-            "elapsedMs": 2221,
+            "elapsedMs": 2929,
             "host": "h5.vinehoo.com",
             "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
             "type": "xhr",
@@ -54168,7 +54105,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 2951,
+            "elapsedMs": 3344,
             "host": "h5.vinehoo.com",
             "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
             "type": "xhr",
@@ -54177,7 +54114,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 2955,
+            "elapsedMs": 3352,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -54185,7 +54122,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 2955,
+            "elapsedMs": 3352,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -54193,7 +54130,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 3217,
+            "elapsedMs": 3734,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -54202,7 +54139,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 3239,
+            "elapsedMs": 3736,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -54211,36 +54148,10 @@
           }
         ]
       },
-      "at": "2026-12-07T09:54:41.438Z"
+      "at": "2026-12-14T04:27:55.495Z"
     },
     {
-      "id": 197612,
-      "code": "request_failed",
-      "message": "page.goto: Timeout 45000ms exceeded.",
-      "diagnostics": {
-        "received": [],
-        "requestFailures": [
-          {
-            "url": "https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=197612",
-            "reason": "net::ERR_ABORTED"
-          }
-        ],
-        "pageErrors": [],
-        "network": [
-          {
-            "phase": "request",
-            "elapsedMs": 2,
-            "host": "h5.vinehoo.com",
-            "path": "/pages/goods-detail/goods-detail",
-            "type": "document",
-            "kind": "other"
-          }
-        ]
-      },
-      "at": "2026-12-07T09:55:44.992Z"
-    },
-    {
-      "id": 197756,
+      "id": 197959,
       "code": "price_not_public",
       "message": "Public page does not display a product price",
       "diagnostics": {
@@ -54261,7 +54172,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 711,
+            "elapsedMs": 358,
             "host": "h5.vinehoo.com",
             "path": "/pages/goods-detail/goods-detail",
             "type": "document",
@@ -54270,7 +54181,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 719,
+            "elapsedMs": 366,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54278,7 +54189,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 719,
+            "elapsedMs": 366,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54286,7 +54197,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 719,
+            "elapsedMs": 366,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54294,7 +54205,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 719,
+            "elapsedMs": 366,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54302,16 +54213,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 721,
-            "host": "img.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 722,
+            "elapsedMs": 372,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54320,7 +54222,16 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 1773,
+            "elapsedMs": 376,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 791,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54329,7 +54240,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 2271,
+            "elapsedMs": 954,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54338,7 +54249,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 2397,
+            "elapsedMs": 1064,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54346,7 +54257,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 2398,
+            "elapsedMs": 1065,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54354,7 +54265,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 2398,
+            "elapsedMs": 1065,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54362,7 +54273,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 2398,
+            "elapsedMs": 1065,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54370,7 +54281,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 2398,
+            "elapsedMs": 1065,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54378,11 +54289,11 @@
           },
           {
             "phase": "domcontentloaded",
-            "elapsedMs": 2404
+            "elapsedMs": 1070
           },
           {
             "phase": "response",
-            "elapsedMs": 2601,
+            "elapsedMs": 1327,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54391,7 +54302,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 2607,
+            "elapsedMs": 1344,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54400,7 +54311,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 2827,
+            "elapsedMs": 1347,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54409,7 +54320,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 3052,
+            "elapsedMs": 1371,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54418,7 +54329,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 3104,
+            "elapsedMs": 1428,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54427,28 +54338,28 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 3128,
+            "elapsedMs": 1450,
             "host": "img.vinehoo.com",
-            "path": "/vinehoo/client/commodities/periods/197756.json",
+            "path": "/vinehoo/client/commodities/periods/197959.json",
             "type": "xhr",
             "kind": "detail"
           },
           {
             "phase": "load",
-            "elapsedMs": 3130
+            "elapsedMs": 1455
           },
           {
             "phase": "response",
-            "elapsedMs": 3727,
+            "elapsedMs": 2117,
             "host": "img.vinehoo.com",
-            "path": "/vinehoo/client/commodities/periods/197756.json",
+            "path": "/vinehoo/client/commodities/periods/197959.json",
             "type": "xhr",
             "kind": "detail",
             "status": 200
           },
           {
             "phase": "request",
-            "elapsedMs": 3760,
+            "elapsedMs": 2177,
             "host": "h5.vinehoo.com",
             "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
             "type": "xhr",
@@ -54456,7 +54367,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 4074,
+            "elapsedMs": 2596,
             "host": "h5.vinehoo.com",
             "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
             "type": "xhr",
@@ -54465,7 +54376,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 4079,
+            "elapsedMs": 2962,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -54473,7 +54384,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 4079,
+            "elapsedMs": 2962,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -54481,7 +54392,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 4614,
+            "elapsedMs": 3322,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -54490,7 +54401,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 4637,
+            "elapsedMs": 3340,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -54499,12 +54410,12 @@
           }
         ]
       },
-      "at": "2026-12-07T09:56:12.163Z"
+      "at": "2026-12-14T04:28:08.048Z"
     },
     {
-      "id": 197987,
-      "code": "not_wine",
-      "message": "Non-wine product omitted",
+      "id": 197970,
+      "code": "price_not_public",
+      "message": "Public page does not display a product price",
       "diagnostics": {
         "received": [
           "detail",
@@ -54523,7 +54434,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 702,
+            "elapsedMs": 363,
             "host": "h5.vinehoo.com",
             "path": "/pages/goods-detail/goods-detail",
             "type": "document",
@@ -54532,7 +54443,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 710,
+            "elapsedMs": 372,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54540,7 +54451,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 710,
+            "elapsedMs": 373,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54548,7 +54459,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 710,
+            "elapsedMs": 373,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54556,7 +54467,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 710,
+            "elapsedMs": 373,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54564,16 +54475,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 713,
-            "host": "img.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 714,
+            "elapsedMs": 373,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54582,7 +54484,16 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 1239,
+            "elapsedMs": 376,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 786,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54591,7 +54502,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 1481,
+            "elapsedMs": 964,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54600,7 +54511,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 1603,
+            "elapsedMs": 1475,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54608,7 +54519,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 1603,
+            "elapsedMs": 1476,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54616,7 +54527,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 1603,
+            "elapsedMs": 1476,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54624,7 +54535,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 1603,
+            "elapsedMs": 1476,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54632,7 +54543,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 1604,
+            "elapsedMs": 1476,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54640,11 +54551,11 @@
           },
           {
             "phase": "domcontentloaded",
-            "elapsedMs": 1609
+            "elapsedMs": 1482
           },
           {
             "phase": "response",
-            "elapsedMs": 1818,
+            "elapsedMs": 1756,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54653,7 +54564,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 2429,
+            "elapsedMs": 1758,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54662,7 +54573,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 2638,
+            "elapsedMs": 1769,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54671,7 +54582,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 2760,
+            "elapsedMs": 1789,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54680,7 +54591,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 2870,
+            "elapsedMs": 1842,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -54689,28 +54600,28 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 2893,
+            "elapsedMs": 1864,
             "host": "img.vinehoo.com",
-            "path": "/vinehoo/client/commodities/periods/197987.json",
+            "path": "/vinehoo/client/commodities/periods/197970.json",
             "type": "xhr",
             "kind": "detail"
           },
           {
             "phase": "load",
-            "elapsedMs": 2895
+            "elapsedMs": 1867
           },
           {
             "phase": "response",
-            "elapsedMs": 3909,
+            "elapsedMs": 3022,
             "host": "img.vinehoo.com",
-            "path": "/vinehoo/client/commodities/periods/197987.json",
+            "path": "/vinehoo/client/commodities/periods/197970.json",
             "type": "xhr",
             "kind": "detail",
             "status": 200
           },
           {
             "phase": "request",
-            "elapsedMs": 3933,
+            "elapsedMs": 3064,
             "host": "h5.vinehoo.com",
             "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
             "type": "xhr",
@@ -54718,260 +54629,24 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 4252,
+            "elapsedMs": 3482,
             "host": "h5.vinehoo.com",
             "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
             "type": "xhr",
             "kind": "inventory",
-            "status": 200
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 4256,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "xhr",
-            "kind": "other"
-          }
-        ]
-      },
-      "at": "2026-12-07T09:56:24.492Z"
-    },
-    {
-      "id": 198045,
-      "code": "price_not_public",
-      "message": "Public page does not display a product price",
-      "diagnostics": {
-        "received": [
-          "detail",
-          "inventory"
-        ],
-        "requestFailures": [],
-        "pageErrors": [],
-        "network": [
-          {
-            "phase": "request",
-            "elapsedMs": 3,
-            "host": "h5.vinehoo.com",
-            "path": "/pages/goods-detail/goods-detail",
-            "type": "document",
-            "kind": "other"
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 714,
-            "host": "h5.vinehoo.com",
-            "path": "/pages/goods-detail/goods-detail",
-            "type": "document",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 722,
-            "host": "img.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 722,
-            "host": "img.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 723,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 723,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 723,
-            "host": "img.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 726,
-            "host": "img.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 1772,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 2116,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 2233,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 2234,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 2234,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 2234,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 2234,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other"
-          },
-          {
-            "phase": "domcontentloaded",
-            "elapsedMs": 2239
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 2420,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 2445,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 2668,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 2892,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 2901,
-            "host": "h5.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 2926,
-            "host": "img.vinehoo.com",
-            "path": "/vinehoo/client/commodities/periods/198045.json",
-            "type": "xhr",
-            "kind": "detail"
-          },
-          {
-            "phase": "load",
-            "elapsedMs": 2928
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 3465,
-            "host": "img.vinehoo.com",
-            "path": "/vinehoo/client/commodities/periods/198045.json",
-            "type": "xhr",
-            "kind": "detail",
             "status": 200
           },
           {
             "phase": "request",
             "elapsedMs": 3489,
             "host": "h5.vinehoo.com",
-            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
-            "type": "xhr",
-            "kind": "inventory"
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 3797,
-            "host": "h5.vinehoo.com",
-            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
-            "type": "xhr",
-            "kind": "inventory",
-            "status": 200
-          },
-          {
-            "phase": "request",
-            "elapsedMs": 3800,
-            "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
             "kind": "other"
           },
           {
             "phase": "request",
-            "elapsedMs": 3801,
+            "elapsedMs": 3489,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -54979,7 +54654,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 4505,
+            "elapsedMs": 3864,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -54988,7 +54663,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 4559,
+            "elapsedMs": 3901,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -54997,10 +54672,272 @@
           }
         ]
       },
-      "at": "2026-12-07T09:56:49.881Z"
+      "at": "2026-12-14T04:28:21.110Z"
     },
     {
-      "id": 198143,
+      "id": 197982,
+      "code": "price_not_public",
+      "message": "Public page does not display a product price",
+      "diagnostics": {
+        "received": [
+          "detail",
+          "inventory"
+        ],
+        "requestFailures": [],
+        "pageErrors": [],
+        "network": [
+          {
+            "phase": "request",
+            "elapsedMs": 2,
+            "host": "h5.vinehoo.com",
+            "path": "/pages/goods-detail/goods-detail",
+            "type": "document",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 360,
+            "host": "h5.vinehoo.com",
+            "path": "/pages/goods-detail/goods-detail",
+            "type": "document",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 368,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 368,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 368,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 368,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 369,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 372,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 729,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 959,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1073,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1073,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1073,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1073,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1074,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "domcontentloaded",
+            "elapsedMs": 1079
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1337,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1353,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1363,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1441,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1494,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1517,
+            "host": "img.vinehoo.com",
+            "path": "/vinehoo/client/commodities/periods/197982.json",
+            "type": "xhr",
+            "kind": "detail"
+          },
+          {
+            "phase": "load",
+            "elapsedMs": 1519
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 2176,
+            "host": "img.vinehoo.com",
+            "path": "/vinehoo/client/commodities/periods/197982.json",
+            "type": "xhr",
+            "kind": "detail",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 2219,
+            "host": "h5.vinehoo.com",
+            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
+            "type": "xhr",
+            "kind": "inventory"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 2638,
+            "host": "h5.vinehoo.com",
+            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
+            "type": "xhr",
+            "kind": "inventory",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 2643,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 2643,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 3015,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 3023,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other",
+            "status": 200
+          }
+        ]
+      },
+      "at": "2026-12-14T04:28:33.342Z"
+    },
+    {
+      "id": 197998,
       "code": "price_not_public",
       "message": "Public page does not display a product price",
       "diagnostics": {
@@ -55021,7 +54958,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 634,
+            "elapsedMs": 363,
             "host": "h5.vinehoo.com",
             "path": "/pages/goods-detail/goods-detail",
             "type": "document",
@@ -55030,7 +54967,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 642,
+            "elapsedMs": 371,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55038,7 +54975,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 642,
+            "elapsedMs": 371,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55046,7 +54983,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 642,
+            "elapsedMs": 371,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55054,7 +54991,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 642,
+            "elapsedMs": 371,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55062,16 +54999,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 648,
-            "host": "img.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 648,
+            "elapsedMs": 374,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55080,7 +55008,16 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 2142,
+            "elapsedMs": 374,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 734,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55089,7 +55026,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 9171,
+            "elapsedMs": 1042,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55098,7 +55035,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 9289,
+            "elapsedMs": 1156,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55106,7 +55043,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 9289,
+            "elapsedMs": 1156,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55114,7 +55051,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 9289,
+            "elapsedMs": 1156,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55122,7 +55059,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 9289,
+            "elapsedMs": 1156,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55130,7 +55067,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 9289,
+            "elapsedMs": 1157,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55138,11 +55075,11 @@
           },
           {
             "phase": "domcontentloaded",
-            "elapsedMs": 9295
+            "elapsedMs": 1162
           },
           {
             "phase": "response",
-            "elapsedMs": 9684,
+            "elapsedMs": 1443,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55151,7 +55088,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 10266,
+            "elapsedMs": 1446,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55160,7 +55097,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 10611,
+            "elapsedMs": 1746,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55169,7 +55106,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 10972,
+            "elapsedMs": 1787,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55178,7 +55115,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 11534,
+            "elapsedMs": 2567,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55187,28 +55124,28 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 11556,
+            "elapsedMs": 2590,
             "host": "img.vinehoo.com",
-            "path": "/vinehoo/client/commodities/periods/198143.json",
+            "path": "/vinehoo/client/commodities/periods/197998.json",
             "type": "xhr",
             "kind": "detail"
           },
           {
             "phase": "load",
-            "elapsedMs": 11561
+            "elapsedMs": 2593
           },
           {
             "phase": "response",
-            "elapsedMs": 12169,
+            "elapsedMs": 3263,
             "host": "img.vinehoo.com",
-            "path": "/vinehoo/client/commodities/periods/198143.json",
+            "path": "/vinehoo/client/commodities/periods/197998.json",
             "type": "xhr",
             "kind": "detail",
             "status": 200
           },
           {
             "phase": "request",
-            "elapsedMs": 12202,
+            "elapsedMs": 3293,
             "host": "h5.vinehoo.com",
             "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
             "type": "xhr",
@@ -55216,7 +55153,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 12498,
+            "elapsedMs": 3645,
             "host": "h5.vinehoo.com",
             "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
             "type": "xhr",
@@ -55225,7 +55162,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 12510,
+            "elapsedMs": 3650,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -55233,7 +55170,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 12510,
+            "elapsedMs": 3650,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -55241,7 +55178,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 13148,
+            "elapsedMs": 4029,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -55250,7 +55187,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 13306,
+            "elapsedMs": 4650,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -55259,10 +55196,534 @@
           }
         ]
       },
-      "at": "2026-12-07T09:57:22.714Z"
+      "at": "2026-12-14T04:28:57.273Z"
     },
     {
-      "id": 198145,
+      "id": 198002,
+      "code": "price_not_public",
+      "message": "Public page does not display a product price",
+      "diagnostics": {
+        "received": [
+          "detail",
+          "inventory"
+        ],
+        "requestFailures": [],
+        "pageErrors": [],
+        "network": [
+          {
+            "phase": "request",
+            "elapsedMs": 2,
+            "host": "h5.vinehoo.com",
+            "path": "/pages/goods-detail/goods-detail",
+            "type": "document",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 2401,
+            "host": "h5.vinehoo.com",
+            "path": "/pages/goods-detail/goods-detail",
+            "type": "document",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 2409,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 2409,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 2409,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 2409,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 2412,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 2412,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 3586,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 4517,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 4631,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 4631,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 4631,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 4631,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 4631,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "domcontentloaded",
+            "elapsedMs": 4636
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 4836,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 4850,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 4855,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 4926,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 5055,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 5078,
+            "host": "img.vinehoo.com",
+            "path": "/vinehoo/client/commodities/periods/198002.json",
+            "type": "xhr",
+            "kind": "detail"
+          },
+          {
+            "phase": "load",
+            "elapsedMs": 5080
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 5720,
+            "host": "img.vinehoo.com",
+            "path": "/vinehoo/client/commodities/periods/198002.json",
+            "type": "xhr",
+            "kind": "detail",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 5753,
+            "host": "h5.vinehoo.com",
+            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
+            "type": "xhr",
+            "kind": "inventory"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 6171,
+            "host": "h5.vinehoo.com",
+            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
+            "type": "xhr",
+            "kind": "inventory",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 6176,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 6176,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 6477,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 6493,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other",
+            "status": 200
+          }
+        ]
+      },
+      "at": "2026-12-14T04:29:13.028Z"
+    },
+    {
+      "id": 197908,
+      "code": "price_not_public",
+      "message": "Public page does not display a product price",
+      "diagnostics": {
+        "received": [
+          "detail",
+          "inventory"
+        ],
+        "requestFailures": [],
+        "pageErrors": [],
+        "network": [
+          {
+            "phase": "request",
+            "elapsedMs": 2,
+            "host": "h5.vinehoo.com",
+            "path": "/pages/goods-detail/goods-detail",
+            "type": "document",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 367,
+            "host": "h5.vinehoo.com",
+            "path": "/pages/goods-detail/goods-detail",
+            "type": "document",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 375,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 375,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 375,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 375,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 378,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 380,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1176,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1199,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1313,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1314,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1314,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1314,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1314,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "domcontentloaded",
+            "elapsedMs": 1319
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1544,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1595,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1598,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1609,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 2530,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 2553,
+            "host": "img.vinehoo.com",
+            "path": "/vinehoo/client/commodities/periods/197908.json",
+            "type": "xhr",
+            "kind": "detail"
+          },
+          {
+            "phase": "load",
+            "elapsedMs": 2556
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 3215,
+            "host": "img.vinehoo.com",
+            "path": "/vinehoo/client/commodities/periods/197908.json",
+            "type": "xhr",
+            "kind": "detail",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 3253,
+            "host": "h5.vinehoo.com",
+            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
+            "type": "xhr",
+            "kind": "inventory"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 3614,
+            "host": "h5.vinehoo.com",
+            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
+            "type": "xhr",
+            "kind": "inventory",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 3618,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 3619,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 3924,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 3999,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other",
+            "status": 200
+          }
+        ]
+      },
+      "at": "2026-12-14T04:29:26.244Z"
+    },
+    {
+      "id": 197935,
       "code": "price_not_public",
       "message": "Public page does not display a product price",
       "diagnostics": {
@@ -55283,7 +55744,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 228,
+            "elapsedMs": 458,
             "host": "h5.vinehoo.com",
             "path": "/pages/goods-detail/goods-detail",
             "type": "document",
@@ -55292,7 +55753,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 235,
+            "elapsedMs": 466,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55300,7 +55761,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 235,
+            "elapsedMs": 466,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55308,7 +55769,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 235,
+            "elapsedMs": 466,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55316,7 +55777,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 235,
+            "elapsedMs": 466,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55324,16 +55785,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 239,
-            "host": "img.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 239,
+            "elapsedMs": 469,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55342,7 +55794,16 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 625,
+            "elapsedMs": 471,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 794,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55351,7 +55812,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 14412,
+            "elapsedMs": 1124,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55360,7 +55821,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 14532,
+            "elapsedMs": 1236,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55368,7 +55829,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 14532,
+            "elapsedMs": 1236,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55376,7 +55837,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 14532,
+            "elapsedMs": 1236,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55384,7 +55845,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 14532,
+            "elapsedMs": 1237,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55392,7 +55853,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 14532,
+            "elapsedMs": 1237,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55400,11 +55861,11 @@
           },
           {
             "phase": "domcontentloaded",
-            "elapsedMs": 14538
+            "elapsedMs": 1242
           },
           {
             "phase": "response",
-            "elapsedMs": 14684,
+            "elapsedMs": 1450,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55413,7 +55874,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 15225,
+            "elapsedMs": 1456,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55422,7 +55883,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 15390,
+            "elapsedMs": 1456,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55431,7 +55892,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 15570,
+            "elapsedMs": 1531,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55440,7 +55901,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 16692,
+            "elapsedMs": 1533,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55449,28 +55910,28 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 16715,
+            "elapsedMs": 1556,
             "host": "img.vinehoo.com",
-            "path": "/vinehoo/client/commodities/periods/198145.json",
+            "path": "/vinehoo/client/commodities/periods/197935.json",
             "type": "xhr",
             "kind": "detail"
           },
           {
             "phase": "load",
-            "elapsedMs": 16717
+            "elapsedMs": 1560
           },
           {
             "phase": "response",
-            "elapsedMs": 17740,
+            "elapsedMs": 2214,
             "host": "img.vinehoo.com",
-            "path": "/vinehoo/client/commodities/periods/198145.json",
+            "path": "/vinehoo/client/commodities/periods/197935.json",
             "type": "xhr",
             "kind": "detail",
             "status": 200
           },
           {
             "phase": "request",
-            "elapsedMs": 17779,
+            "elapsedMs": 2256,
             "host": "h5.vinehoo.com",
             "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
             "type": "xhr",
@@ -55478,7 +55939,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 18057,
+            "elapsedMs": 2620,
             "host": "h5.vinehoo.com",
             "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
             "type": "xhr",
@@ -55487,7 +55948,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 18115,
+            "elapsedMs": 2625,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -55495,7 +55956,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 18116,
+            "elapsedMs": 2625,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -55503,7 +55964,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 18574,
+            "elapsedMs": 2951,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -55512,7 +55973,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 18747,
+            "elapsedMs": 3027,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -55521,10 +55982,272 @@
           }
         ]
       },
-      "at": "2026-12-07T09:57:50.413Z"
+      "at": "2026-12-14T04:29:38.461Z"
     },
     {
-      "id": 198146,
+      "id": 197949,
+      "code": "price_not_public",
+      "message": "Public page does not display a product price",
+      "diagnostics": {
+        "received": [
+          "detail",
+          "inventory"
+        ],
+        "requestFailures": [],
+        "pageErrors": [],
+        "network": [
+          {
+            "phase": "request",
+            "elapsedMs": 2,
+            "host": "h5.vinehoo.com",
+            "path": "/pages/goods-detail/goods-detail",
+            "type": "document",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 358,
+            "host": "h5.vinehoo.com",
+            "path": "/pages/goods-detail/goods-detail",
+            "type": "document",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 365,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 365,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 365,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 366,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 369,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 369,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 623,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1026,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1190,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1190,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1190,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1190,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1190,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "domcontentloaded",
+            "elapsedMs": 1195
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1399,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1409,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1858,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 2087,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 2529,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 2551,
+            "host": "img.vinehoo.com",
+            "path": "/vinehoo/client/commodities/periods/197949.json",
+            "type": "xhr",
+            "kind": "detail"
+          },
+          {
+            "phase": "load",
+            "elapsedMs": 2553
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 3479,
+            "host": "img.vinehoo.com",
+            "path": "/vinehoo/client/commodities/periods/197949.json",
+            "type": "xhr",
+            "kind": "detail",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 3512,
+            "host": "h5.vinehoo.com",
+            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
+            "type": "xhr",
+            "kind": "inventory"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 3896,
+            "host": "h5.vinehoo.com",
+            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
+            "type": "xhr",
+            "kind": "inventory",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 3901,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 3901,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 4213,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 4265,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other",
+            "status": 200
+          }
+        ]
+      },
+      "at": "2026-12-14T04:30:04.781Z"
+    },
+    {
+      "id": 197992,
       "code": "price_not_public",
       "message": "Public page does not display a product price",
       "diagnostics": {
@@ -55545,7 +56268,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 244,
+            "elapsedMs": 307,
             "host": "h5.vinehoo.com",
             "path": "/pages/goods-detail/goods-detail",
             "type": "document",
@@ -55554,7 +56277,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 252,
+            "elapsedMs": 315,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55562,7 +56285,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 252,
+            "elapsedMs": 315,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55570,7 +56293,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 252,
+            "elapsedMs": 315,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55578,7 +56301,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 252,
+            "elapsedMs": 315,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55586,16 +56309,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 256,
-            "host": "img.vinehoo.com",
-            "path": "[first-party script or commodity endpoint]",
-            "type": "script",
-            "kind": "other",
-            "status": 200
-          },
-          {
-            "phase": "response",
-            "elapsedMs": 256,
+            "elapsedMs": 318,
             "host": "img.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55604,7 +56318,16 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 613,
+            "elapsedMs": 318,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1672,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55613,7 +56336,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 18563,
+            "elapsedMs": 23329,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55622,7 +56345,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 18689,
+            "elapsedMs": 23442,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55630,7 +56353,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 18689,
+            "elapsedMs": 23442,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55638,7 +56361,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 18689,
+            "elapsedMs": 23442,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55646,7 +56369,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 18690,
+            "elapsedMs": 23442,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55654,7 +56377,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 18690,
+            "elapsedMs": 23442,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55662,11 +56385,11 @@
           },
           {
             "phase": "domcontentloaded",
-            "elapsedMs": 18695
+            "elapsedMs": 23447
           },
           {
             "phase": "response",
-            "elapsedMs": 18845,
+            "elapsedMs": 23659,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55675,7 +56398,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 19248,
+            "elapsedMs": 23674,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55684,7 +56407,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 19413,
+            "elapsedMs": 23730,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55693,7 +56416,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 19593,
+            "elapsedMs": 23785,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55702,7 +56425,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 19934,
+            "elapsedMs": 27128,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "script",
@@ -55711,28 +56434,28 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 19957,
+            "elapsedMs": 27150,
             "host": "img.vinehoo.com",
-            "path": "/vinehoo/client/commodities/periods/198146.json",
+            "path": "/vinehoo/client/commodities/periods/197992.json",
             "type": "xhr",
             "kind": "detail"
           },
           {
             "phase": "load",
-            "elapsedMs": 19961
+            "elapsedMs": 27153
           },
           {
             "phase": "response",
-            "elapsedMs": 20621,
+            "elapsedMs": 27839,
             "host": "img.vinehoo.com",
-            "path": "/vinehoo/client/commodities/periods/198146.json",
+            "path": "/vinehoo/client/commodities/periods/197992.json",
             "type": "xhr",
             "kind": "detail",
             "status": 200
           },
           {
             "phase": "request",
-            "elapsedMs": 20654,
+            "elapsedMs": 27882,
             "host": "h5.vinehoo.com",
             "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
             "type": "xhr",
@@ -55740,7 +56463,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 20936,
+            "elapsedMs": 28562,
             "host": "h5.vinehoo.com",
             "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
             "type": "xhr",
@@ -55749,7 +56472,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 21155,
+            "elapsedMs": 28566,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -55757,7 +56480,7 @@
           },
           {
             "phase": "request",
-            "elapsedMs": 21155,
+            "elapsedMs": 28566,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -55765,7 +56488,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 21531,
+            "elapsedMs": 28868,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -55774,7 +56497,7 @@
           },
           {
             "phase": "response",
-            "elapsedMs": 21693,
+            "elapsedMs": 28928,
             "host": "h5.vinehoo.com",
             "path": "[first-party script or commodity endpoint]",
             "type": "xhr",
@@ -55783,11 +56506,699 @@
           }
         ]
       },
-      "at": "2026-12-07T09:58:21.154Z"
+      "at": "2026-12-14T04:30:42.927Z"
+    },
+    {
+      "id": 197995,
+      "code": "price_not_public",
+      "message": "Public page does not display a product price",
+      "diagnostics": {
+        "received": [
+          "detail",
+          "inventory"
+        ],
+        "requestFailures": [],
+        "pageErrors": [],
+        "network": [
+          {
+            "phase": "request",
+            "elapsedMs": 3,
+            "host": "h5.vinehoo.com",
+            "path": "/pages/goods-detail/goods-detail",
+            "type": "document",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 329,
+            "host": "h5.vinehoo.com",
+            "path": "/pages/goods-detail/goods-detail",
+            "type": "document",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 337,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 338,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 338,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 338,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 340,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 341,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 586,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1121,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1231,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1231,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1231,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1232,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 1232,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "domcontentloaded",
+            "elapsedMs": 1237
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1443,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1471,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1473,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1533,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 2267,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 2289,
+            "host": "img.vinehoo.com",
+            "path": "/vinehoo/client/commodities/periods/197995.json",
+            "type": "xhr",
+            "kind": "detail"
+          },
+          {
+            "phase": "load",
+            "elapsedMs": 2291
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 2928,
+            "host": "img.vinehoo.com",
+            "path": "/vinehoo/client/commodities/periods/197995.json",
+            "type": "xhr",
+            "kind": "detail",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 3302,
+            "host": "h5.vinehoo.com",
+            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
+            "type": "xhr",
+            "kind": "inventory"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 3716,
+            "host": "h5.vinehoo.com",
+            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
+            "type": "xhr",
+            "kind": "inventory",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 4673,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 4673,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 5039,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 5049,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other",
+            "status": 200
+          }
+        ]
+      },
+      "at": "2026-12-14T04:30:57.196Z"
+    },
+    {
+      "id": 197755,
+      "code": "price_not_public",
+      "message": "Public page does not display a product price",
+      "diagnostics": {
+        "received": [
+          "detail",
+          "inventory"
+        ],
+        "requestFailures": [],
+        "pageErrors": [],
+        "network": [
+          {
+            "phase": "request",
+            "elapsedMs": 3,
+            "host": "h5.vinehoo.com",
+            "path": "/pages/goods-detail/goods-detail",
+            "type": "document",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 357,
+            "host": "h5.vinehoo.com",
+            "path": "/pages/goods-detail/goods-detail",
+            "type": "document",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 365,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 365,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 365,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 365,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 368,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 368,
+            "host": "img.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 1652,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 9497,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 9608,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 9609,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 9609,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 9609,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 9609,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other"
+          },
+          {
+            "phase": "domcontentloaded",
+            "elapsedMs": 9614
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 9829,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 9855,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 9860,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 9905,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 13381,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "script",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 13403,
+            "host": "img.vinehoo.com",
+            "path": "/vinehoo/client/commodities/periods/197755.json",
+            "type": "xhr",
+            "kind": "detail"
+          },
+          {
+            "phase": "load",
+            "elapsedMs": 13405
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 14072,
+            "host": "img.vinehoo.com",
+            "path": "/vinehoo/client/commodities/periods/197755.json",
+            "type": "xhr",
+            "kind": "detail",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 14104,
+            "host": "h5.vinehoo.com",
+            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
+            "type": "xhr",
+            "kind": "inventory"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 14480,
+            "host": "h5.vinehoo.com",
+            "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
+            "type": "xhr",
+            "kind": "inventory",
+            "status": 200
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 15195,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other"
+          },
+          {
+            "phase": "request",
+            "elapsedMs": 15195,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other"
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 15523,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other",
+            "status": 200
+          },
+          {
+            "phase": "response",
+            "elapsedMs": 15603,
+            "host": "h5.vinehoo.com",
+            "path": "[first-party script or commodity endpoint]",
+            "type": "xhr",
+            "kind": "other",
+            "status": 200
+          }
+        ]
+      },
+      "at": "2026-12-14T04:31:21.968Z"
     }
   ],
-  "runUrl": "https://github.com/Ataraxiary/wineradar-catalog/actions/runs/47794211751",
+  "runUrl": "https://github.com/Ataraxiary/wineradar-catalog/actions/runs/49212114702",
   "items": [
+    {
+      "id": 195820,
+      "title": "国均3.7折！性价比夯爆！双金奖加持的中级庄“战斗机”！",
+      "url": "https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195820",
+      "wineNames": [
+        "Chateau des Tourelles 2017"
+      ],
+      "wineNamesZh": [
+        "杜乐丽酒庄红葡萄酒"
+      ],
+      "vintages": [
+        2017
+      ],
+      "vintageUnknownCount": 0,
+      "countries": [
+        "法国"
+      ],
+      "countryUnknownCount": 0,
+      "regions": [
+        "梅多克产区（Medoc）"
+      ],
+      "capacities": [
+        "750ml"
+      ],
+      "minPrice": 239,
+      "currency": "CNY",
+      "availability": "available",
+      "observedAt": "2026-12-14T04:29:51.206Z",
+      "collectionStatus": "success",
+      "lastAttemptError": null,
+      "verificationMethod": "page_xhr_visible_price",
+      "discoverySources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/go-recommend/v3/home/preference"
+        },
+        {
+          "channel": "现货速发",
+          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
+          "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
+        },
+        {
+          "channel": "分类·法国",
+          "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=28&type=colum",
+          "api": "https://h5.vinehoo.com/api/marketing-conf/v3/column/filtergoodslist?cid=28"
+        }
+      ],
+      "offers": [
+        {
+          "skuId": 391976,
+          "name": "六支装",
+          "price": "239.00",
+          "currency": "CNY",
+          "inventory": 2049,
+          "lastKnownInventory": 2049,
+          "availability": "available_reported_by_api",
+          "observedAt": "2026-12-14T04:29:51.206Z",
+          "inventoryConflict": true,
+          "components": [
+            {
+              "wineId": "vinehoo:wine:123450",
+              "bottlesPerSku": 6,
+              "reportedProductInventory": 12299
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 195426,
+      "title": "【超新鲜的！小甜水的标杆犀牛庄“小花”】La Spinetta Biancospino Moscato d'Asti DOCG 2025 套餐自选",
+      "url": "https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195426",
+      "wineNames": [
+        "La Spinetta Biancospino Moscato d'Asti DOCG 2025"
+      ],
+      "wineNamesZh": [
+        "诗培纳小花慕斯卡托阿斯蒂低醇低泡葡萄酒"
+      ],
+      "vintages": [
+        2025
+      ],
+      "vintageUnknownCount": 0,
+      "countries": [
+        "意大利"
+      ],
+      "countryUnknownCount": 0,
+      "regions": [
+        "阿斯蒂-莫斯卡托产区（ Moscato d'Asti）"
+      ],
+      "capacities": [
+        "750ml"
+      ],
+      "minPrice": 119.9,
+      "currency": "CNY",
+      "availability": "available",
+      "observedAt": "2026-12-14T04:28:43.932Z",
+      "collectionStatus": "success",
+      "lastAttemptError": null,
+      "verificationMethod": "page_xhr_visible_price",
+      "discoverySources": [
+        {
+          "channel": "普通商城",
+          "url": "https://h5.vinehoo.com/",
+          "api": "https://h5.vinehoo.com/api/go-recommend/v3/home/preference"
+        }
+      ],
+      "offers": [
+        {
+          "skuId": 389687,
+          "name": "单支",
+          "price": "119.90",
+          "currency": "CNY",
+          "inventory": 700,
+          "lastKnownInventory": 700,
+          "availability": "available_reported_by_api",
+          "observedAt": "2026-12-14T04:28:43.932Z",
+          "inventoryConflict": true,
+          "components": [
+            {
+              "wineId": "vinehoo:wine:122263",
+              "bottlesPerSku": 1,
+              "reportedProductInventory": 700
+            }
+          ]
+        },
+        {
+          "skuId": 389688,
+          "name": "双支装",
+          "price": "229.90",
+          "currency": "CNY",
+          "inventory": 350,
+          "lastKnownInventory": 350,
+          "availability": "available_reported_by_api",
+          "observedAt": "2026-12-14T04:28:43.932Z",
+          "inventoryConflict": true,
+          "components": [
+            {
+              "wineId": "vinehoo:wine:122263",
+              "bottlesPerSku": 2,
+              "reportedProductInventory": 700
+            }
+          ]
+        },
+        {
+          "skuId": 389689,
+          "name": "六支装",
+          "price": "668.00",
+          "currency": "CNY",
+          "inventory": 116,
+          "lastKnownInventory": 116,
+          "availability": "available_reported_by_api",
+          "observedAt": "2026-12-14T04:28:43.932Z",
+          "inventoryConflict": true,
+          "components": [
+            {
+              "wineId": "vinehoo:wine:122263",
+              "bottlesPerSku": 6,
+              "reportedProductInventory": 700
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": 198150,
       "title": "【Ribera产区膜拜，卓越年份老藤旗舰！】Bodegas Aalto P.S. Pagos Seleccionados Tinto 2022",
@@ -55814,10 +57225,13 @@
       ],
       "minPrice": 1199,
       "currency": "CNY",
-      "availability": "available",
+      "availability": "unknown",
       "observedAt": "2026-12-07T09:58:33.842Z",
-      "collectionStatus": "success",
-      "lastAttemptError": null,
+      "collectionStatus": "failed",
+      "lastAttemptError": {
+        "code": "not_refreshed",
+        "message": "Retained from an earlier observation"
+      },
       "verificationMethod": "page_xhr_visible_price",
       "discoverySources": [
         {
@@ -55832,9 +57246,9 @@
           "name": "单支",
           "price": "1199.00",
           "currency": "CNY",
-          "inventory": 3,
+          "inventory": null,
           "lastKnownInventory": 3,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-07T09:58:33.842Z",
           "inventoryConflict": true,
           "components": [
@@ -55873,10 +57287,13 @@
       ],
       "minPrice": 199,
       "currency": "CNY",
-      "availability": "available",
+      "availability": "unknown",
       "observedAt": "2026-12-07T09:57:00.504Z",
-      "collectionStatus": "success",
-      "lastAttemptError": null,
+      "collectionStatus": "failed",
+      "lastAttemptError": {
+        "code": "not_refreshed",
+        "message": "Retained from an earlier observation"
+      },
       "verificationMethod": "page_xhr_visible_price",
       "discoverySources": [
         {
@@ -55891,9 +57308,9 @@
           "name": "单支",
           "price": "199.00",
           "currency": "CNY",
-          "inventory": 9,
+          "inventory": null,
           "lastKnownInventory": 9,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-07T09:57:00.504Z",
           "inventoryConflict": true,
           "components": [
@@ -55909,9 +57326,9 @@
           "name": "双支装",
           "price": "388.00",
           "currency": "CNY",
-          "inventory": 9,
+          "inventory": null,
           "lastKnownInventory": 9,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-07T09:57:00.504Z",
           "inventoryConflict": true,
           "components": [
@@ -55950,10 +57367,13 @@
       ],
       "minPrice": 1699,
       "currency": "CNY",
-      "availability": "available",
+      "availability": "unknown",
       "observedAt": "2026-12-07T09:56:36.384Z",
-      "collectionStatus": "success",
-      "lastAttemptError": null,
+      "collectionStatus": "failed",
+      "lastAttemptError": {
+        "code": "not_refreshed",
+        "message": "Retained from an earlier observation"
+      },
       "verificationMethod": "page_xhr_visible_price",
       "discoverySources": [
         {
@@ -55968,9 +57388,9 @@
           "name": "单支",
           "price": "1699.00",
           "currency": "CNY",
-          "inventory": 2,
+          "inventory": null,
           "lastKnownInventory": 2,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-07T09:56:36.384Z",
           "inventoryConflict": true,
           "components": [
@@ -56009,10 +57429,13 @@
       ],
       "minPrice": 99.9,
       "currency": "CNY",
-      "availability": "available",
+      "availability": "unknown",
       "observedAt": "2026-12-07T09:55:58.381Z",
-      "collectionStatus": "success",
-      "lastAttemptError": null,
+      "collectionStatus": "failed",
+      "lastAttemptError": {
+        "code": "not_refreshed",
+        "message": "Retained from an earlier observation"
+      },
       "verificationMethod": "page_xhr_visible_price",
       "discoverySources": [
         {
@@ -56027,9 +57450,9 @@
           "name": "双支装",
           "price": "99.90",
           "currency": "CNY",
-          "inventory": 4,
+          "inventory": null,
           "lastKnownInventory": 4,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-07T09:55:58.381Z",
           "inventoryConflict": true,
           "components": [
@@ -56045,9 +57468,9 @@
           "name": "六支原箱",
           "price": "259.90",
           "currency": "CNY",
-          "inventory": 4,
+          "inventory": null,
           "lastKnownInventory": 4,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-07T09:55:58.381Z",
           "inventoryConflict": true,
           "components": [
@@ -56086,10 +57509,13 @@
       ],
       "minPrice": 1299,
       "currency": "CNY",
-      "availability": "available",
+      "availability": "unknown",
       "observedAt": "2026-12-07T09:54:51.803Z",
-      "collectionStatus": "success",
-      "lastAttemptError": null,
+      "collectionStatus": "failed",
+      "lastAttemptError": {
+        "code": "not_refreshed",
+        "message": "Retained from an earlier observation"
+      },
       "verificationMethod": "page_xhr_visible_price",
       "discoverySources": [
         {
@@ -56104,9 +57530,9 @@
           "name": "单支",
           "price": "1299.00",
           "currency": "CNY",
-          "inventory": 1,
+          "inventory": null,
           "lastKnownInventory": 1,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-07T09:54:51.803Z",
           "inventoryConflict": true,
           "components": [
@@ -82548,166 +83974,6 @@
       ]
     },
     {
-      "id": 195820,
-      "title": "国均3.7折！性价比夯爆！双金奖加持的中级庄“战斗机”！",
-      "url": "https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195820",
-      "wineNames": [
-        "Chateau des Tourelles 2017"
-      ],
-      "wineNamesZh": [
-        "杜乐丽酒庄红葡萄酒"
-      ],
-      "vintages": [
-        2017
-      ],
-      "vintageUnknownCount": 0,
-      "countries": [
-        "法国"
-      ],
-      "countryUnknownCount": 0,
-      "regions": [
-        "梅多克产区（Medoc）"
-      ],
-      "capacities": [
-        "750ml"
-      ],
-      "minPrice": 239,
-      "currency": "CNY",
-      "availability": "unknown",
-      "observedAt": "2026-11-03T08:44:03.295Z",
-      "collectionStatus": "failed",
-      "lastAttemptError": {
-        "code": "not_refreshed",
-        "message": "Retained from an earlier observation"
-      },
-      "verificationMethod": "page_xhr_visible_price",
-      "discoverySources": [
-        {
-          "channel": "分类·法国",
-          "url": "https://h5.vinehoo.com/pages/miaofa/cardDetail?cid=28&type=colum",
-          "api": "https://h5.vinehoo.com/api/marketing-conf/v3/column/filtergoodslist?cid=28"
-        }
-      ],
-      "offers": [
-        {
-          "skuId": 391976,
-          "name": "六支装",
-          "price": "239.00",
-          "currency": "CNY",
-          "inventory": null,
-          "lastKnownInventory": 10,
-          "availability": "unknown",
-          "observedAt": "2026-11-03T08:44:03.295Z",
-          "inventoryConflict": true,
-          "components": [
-            {
-              "wineId": "vinehoo:wine:123450",
-              "bottlesPerSku": 6,
-              "reportedProductInventory": 15014
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 195426,
-      "title": "【超新鲜的！小甜水的标杆犀牛庄“小花”】La Spinetta Biancospino Moscato d'Asti DOCG 2025 套餐自选",
-      "url": "https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195426",
-      "wineNames": [
-        "La Spinetta Biancospino Moscato d'Asti DOCG 2025"
-      ],
-      "wineNamesZh": [
-        "诗培纳小花慕斯卡托阿斯蒂低醇低泡葡萄酒"
-      ],
-      "vintages": [
-        2025
-      ],
-      "vintageUnknownCount": 0,
-      "countries": [
-        "意大利"
-      ],
-      "countryUnknownCount": 0,
-      "regions": [
-        "阿斯蒂-莫斯卡托产区（ Moscato d'Asti）"
-      ],
-      "capacities": [
-        "750ml"
-      ],
-      "minPrice": 119.9,
-      "currency": "CNY",
-      "availability": "unknown",
-      "observedAt": "2026-11-03T08:02:04.460Z",
-      "collectionStatus": "failed",
-      "lastAttemptError": {
-        "code": "not_refreshed",
-        "message": "Retained from an earlier observation"
-      },
-      "verificationMethod": "page_xhr_visible_price",
-      "discoverySources": [
-        {
-          "channel": "现货速发",
-          "url": "https://h5.vinehoo.com/pages/miaofa/miaofa",
-          "api": "https://h5.vinehoo.com/api/commodities_server/v3/second_home/aggregation_v2?client=3"
-        }
-      ],
-      "offers": [
-        {
-          "skuId": 389687,
-          "name": "单支",
-          "price": "119.90",
-          "currency": "CNY",
-          "inventory": null,
-          "lastKnownInventory": 7,
-          "availability": "unknown",
-          "observedAt": "2026-11-03T08:02:04.460Z",
-          "inventoryConflict": true,
-          "components": [
-            {
-              "wineId": "vinehoo:wine:122263",
-              "bottlesPerSku": 1,
-              "reportedProductInventory": 766
-            }
-          ]
-        },
-        {
-          "skuId": 389688,
-          "name": "双支装",
-          "price": "229.90",
-          "currency": "CNY",
-          "inventory": null,
-          "lastKnownInventory": 7,
-          "availability": "unknown",
-          "observedAt": "2026-11-03T08:02:04.460Z",
-          "inventoryConflict": true,
-          "components": [
-            {
-              "wineId": "vinehoo:wine:122263",
-              "bottlesPerSku": 2,
-              "reportedProductInventory": 766
-            }
-          ]
-        },
-        {
-          "skuId": 389689,
-          "name": "六支装",
-          "price": "668.00",
-          "currency": "CNY",
-          "inventory": null,
-          "lastKnownInventory": 7,
-          "availability": "unknown",
-          "observedAt": "2026-11-03T08:02:04.460Z",
-          "inventoryConflict": true,
-          "components": [
-            {
-              "wineId": "vinehoo:wine:122263",
-              "bottlesPerSku": 6,
-              "reportedProductInventory": 766
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": 195311,
       "title": "【国均8.8折！花村级的钱，喝过一级园的风骨！】Domaine Chandon de Briailles Savigny-les-Beaune Aux Fourneaux 2021",
       "url": "https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195311",
@@ -82737,8 +84003,266 @@
       "observedAt": "2026-11-03T08:01:07.043Z",
       "collectionStatus": "failed",
       "lastAttemptError": {
-        "code": "not_refreshed",
-        "message": "Retained from an earlier observation"
+        "id": 195311,
+        "code": "price_not_public",
+        "message": "Public page does not display a product price",
+        "diagnostics": {
+          "received": [
+            "detail",
+            "inventory"
+          ],
+          "requestFailures": [],
+          "pageErrors": [],
+          "network": [
+            {
+              "phase": "request",
+              "elapsedMs": 3,
+              "host": "h5.vinehoo.com",
+              "path": "/pages/goods-detail/goods-detail",
+              "type": "document",
+              "kind": "other"
+            },
+            {
+              "phase": "response",
+              "elapsedMs": 324,
+              "host": "h5.vinehoo.com",
+              "path": "/pages/goods-detail/goods-detail",
+              "type": "document",
+              "kind": "other",
+              "status": 200
+            },
+            {
+              "phase": "request",
+              "elapsedMs": 333,
+              "host": "img.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other"
+            },
+            {
+              "phase": "request",
+              "elapsedMs": 333,
+              "host": "img.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other"
+            },
+            {
+              "phase": "request",
+              "elapsedMs": 334,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other"
+            },
+            {
+              "phase": "request",
+              "elapsedMs": 334,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other"
+            },
+            {
+              "phase": "response",
+              "elapsedMs": 335,
+              "host": "img.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other",
+              "status": 200
+            },
+            {
+              "phase": "response",
+              "elapsedMs": 343,
+              "host": "img.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other",
+              "status": 200
+            },
+            {
+              "phase": "response",
+              "elapsedMs": 660,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other",
+              "status": 200
+            },
+            {
+              "phase": "response",
+              "elapsedMs": 1256,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other",
+              "status": 200
+            },
+            {
+              "phase": "request",
+              "elapsedMs": 1368,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other"
+            },
+            {
+              "phase": "request",
+              "elapsedMs": 1368,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other"
+            },
+            {
+              "phase": "request",
+              "elapsedMs": 1368,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other"
+            },
+            {
+              "phase": "request",
+              "elapsedMs": 1368,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other"
+            },
+            {
+              "phase": "request",
+              "elapsedMs": 1368,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other"
+            },
+            {
+              "phase": "domcontentloaded",
+              "elapsedMs": 1374
+            },
+            {
+              "phase": "response",
+              "elapsedMs": 1619,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other",
+              "status": 200
+            },
+            {
+              "phase": "response",
+              "elapsedMs": 1647,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other",
+              "status": 200
+            },
+            {
+              "phase": "response",
+              "elapsedMs": 1659,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other",
+              "status": 200
+            },
+            {
+              "phase": "response",
+              "elapsedMs": 1669,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other",
+              "status": 200
+            },
+            {
+              "phase": "response",
+              "elapsedMs": 2063,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "script",
+              "kind": "other",
+              "status": 200
+            },
+            {
+              "phase": "request",
+              "elapsedMs": 2085,
+              "host": "img.vinehoo.com",
+              "path": "/vinehoo/client/commodities/periods/195311.json",
+              "type": "xhr",
+              "kind": "detail"
+            },
+            {
+              "phase": "load",
+              "elapsedMs": 2088
+            },
+            {
+              "phase": "response",
+              "elapsedMs": 3264,
+              "host": "img.vinehoo.com",
+              "path": "/vinehoo/client/commodities/periods/195311.json",
+              "type": "xhr",
+              "kind": "detail",
+              "status": 200
+            },
+            {
+              "phase": "request",
+              "elapsedMs": 3269,
+              "host": "h5.vinehoo.com",
+              "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
+              "type": "xhr",
+              "kind": "inventory"
+            },
+            {
+              "phase": "response",
+              "elapsedMs": 3685,
+              "host": "h5.vinehoo.com",
+              "path": "/api/commodities/v3/package/getPeriodsPackageInventory",
+              "type": "xhr",
+              "kind": "inventory",
+              "status": 200
+            },
+            {
+              "phase": "request",
+              "elapsedMs": 3691,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "xhr",
+              "kind": "other"
+            },
+            {
+              "phase": "request",
+              "elapsedMs": 3691,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "xhr",
+              "kind": "other"
+            },
+            {
+              "phase": "response",
+              "elapsedMs": 4077,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "xhr",
+              "kind": "other",
+              "status": 200
+            },
+            {
+              "phase": "response",
+              "elapsedMs": 4092,
+              "host": "h5.vinehoo.com",
+              "path": "[first-party script or commodity endpoint]",
+              "type": "xhr",
+              "kind": "other",
+              "status": 200
+            }
+          ]
+        },
+        "at": "2026-12-14T04:27:42.565Z"
       },
       "verificationMethod": "page_xhr_visible_price",
       "discoverySources": [
@@ -83361,102 +84885,8 @@
       "observedAt": "2026-11-02T23:55:58.224Z",
       "collectionStatus": "failed",
       "lastAttemptError": {
-        "id": 191645,
-        "code": "response_timeout",
-        "message": "Timed out waiting for detail+inventory; no transport failure reported",
-        "diagnostics": {
-          "received": [],
-          "requestFailures": [],
-          "pageErrors": [],
-          "network": [
-            {
-              "phase": "request",
-              "elapsedMs": 4,
-              "host": "h5.vinehoo.com",
-              "path": "/pages/goods-detail/goods-detail",
-              "type": "document",
-              "kind": "other"
-            },
-            {
-              "phase": "response",
-              "elapsedMs": 304,
-              "host": "h5.vinehoo.com",
-              "path": "/pages/goods-detail/goods-detail",
-              "type": "document",
-              "kind": "other",
-              "status": 200
-            },
-            {
-              "phase": "request",
-              "elapsedMs": 313,
-              "host": "img.vinehoo.com",
-              "path": "[first-party script or commodity endpoint]",
-              "type": "script",
-              "kind": "other"
-            },
-            {
-              "phase": "request",
-              "elapsedMs": 313,
-              "host": "img.vinehoo.com",
-              "path": "[first-party script or commodity endpoint]",
-              "type": "script",
-              "kind": "other"
-            },
-            {
-              "phase": "request",
-              "elapsedMs": 314,
-              "host": "h5.vinehoo.com",
-              "path": "[first-party script or commodity endpoint]",
-              "type": "script",
-              "kind": "other"
-            },
-            {
-              "phase": "request",
-              "elapsedMs": 314,
-              "host": "h5.vinehoo.com",
-              "path": "[first-party script or commodity endpoint]",
-              "type": "script",
-              "kind": "other"
-            },
-            {
-              "phase": "response",
-              "elapsedMs": 315,
-              "host": "img.vinehoo.com",
-              "path": "[first-party script or commodity endpoint]",
-              "type": "script",
-              "kind": "other",
-              "status": 200
-            },
-            {
-              "phase": "response",
-              "elapsedMs": 317,
-              "host": "img.vinehoo.com",
-              "path": "[first-party script or commodity endpoint]",
-              "type": "script",
-              "kind": "other",
-              "status": 200
-            },
-            {
-              "phase": "response",
-              "elapsedMs": 605,
-              "host": "h5.vinehoo.com",
-              "path": "[first-party script or commodity endpoint]",
-              "type": "script",
-              "kind": "other",
-              "status": 200
-            },
-            {
-              "phase": "response",
-              "elapsedMs": 825,
-              "host": "h5.vinehoo.com",
-              "path": "[first-party script or commodity endpoint]",
-              "type": "script",
-              "kind": "other",
-              "status": 200
-            }
-          ]
-        },
-        "at": "2026-12-07T09:53:45.283Z"
+        "code": "not_refreshed",
+        "message": "Retained from an earlier observation"
       },
       "verificationMethod": "page_xhr_visible_price",
       "discoverySources": [
