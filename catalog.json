@@ -57061,10 +57061,13 @@
       ],
       "minPrice": 239,
       "currency": "CNY",
-      "availability": "available",
+      "availability": "unknown",
       "observedAt": "2026-12-14T04:29:51.206Z",
-      "collectionStatus": "success",
-      "lastAttemptError": null,
+      "collectionStatus": "retained",
+      "lastAttemptError": {
+        "code": "not_refreshed",
+        "message": "Inventory was not refreshed in this collection"
+      },
       "verificationMethod": "page_xhr_visible_price",
       "discoverySources": [
         {
@@ -57089,9 +57092,9 @@
           "name": "六支装",
           "price": "239.00",
           "currency": "CNY",
-          "inventory": 2049,
+          "inventory": null,
           "lastKnownInventory": 2049,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-14T04:29:51.206Z",
           "inventoryConflict": true,
           "components": [
@@ -57130,10 +57133,13 @@
       ],
       "minPrice": 119.9,
       "currency": "CNY",
-      "availability": "available",
+      "availability": "unknown",
       "observedAt": "2026-12-14T04:28:43.932Z",
-      "collectionStatus": "success",
-      "lastAttemptError": null,
+      "collectionStatus": "retained",
+      "lastAttemptError": {
+        "code": "not_refreshed",
+        "message": "Inventory was not refreshed in this collection"
+      },
       "verificationMethod": "page_xhr_visible_price",
       "discoverySources": [
         {
@@ -57148,9 +57154,9 @@
           "name": "单支",
           "price": "119.90",
           "currency": "CNY",
-          "inventory": 700,
+          "inventory": null,
           "lastKnownInventory": 700,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-14T04:28:43.932Z",
           "inventoryConflict": true,
           "components": [
@@ -57166,9 +57172,9 @@
           "name": "双支装",
           "price": "229.90",
           "currency": "CNY",
-          "inventory": 350,
+          "inventory": null,
           "lastKnownInventory": 350,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-14T04:28:43.932Z",
           "inventoryConflict": true,
           "components": [
@@ -57184,9 +57190,9 @@
           "name": "六支装",
           "price": "668.00",
           "currency": "CNY",
-          "inventory": 116,
+          "inventory": null,
           "lastKnownInventory": 116,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-14T04:28:43.932Z",
           "inventoryConflict": true,
           "components": [

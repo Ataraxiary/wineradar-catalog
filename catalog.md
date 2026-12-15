@@ -1,15 +1,15 @@
 # WineRadar 完整商品目录
 
-数据快照：2026/12/14 12:31:30 +08:00；本轮状态：partial；商品 355 款，规格 673 条。
+数据快照：2026/12/14 12:31:30 +08:00；本轮状态：failed；商品 355 款，规格 673 条。
 
 结构化权威数据：[catalog.json](https://ataraxiary.github.io/wineradar-catalog/catalog.json)；[更新与失败状态](https://ataraxiary.github.io/wineradar-catalog/status.md)。价格为规格总价。库存“未知”不等于售罄；最后验证时间表示历史成功读取时间，不表示当前仍有库存。
 
 | 商品 ID | 名称 | 年份 | 规格 / SKU | 价格（CNY） | 商品库存状态 | SKU 库存状态 | 当前 SKU 库存 | 库存最后验证时间（北京时间） | 原商品链接 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 195820 | Chateau des Tourelles 2017 | 2017 | 六支装（SKU 391976） | ¥239.00 | 在售 | 在售 | 2049 | 2026/12/14 12:29:51 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195820) |
-| 195426 | La Spinetta Biancospino Moscato d'Asti DOCG 2025 | 2025 | 单支（SKU 389687） | ¥119.90 | 在售 | 在售 | 700 | 2026/12/14 12:28:43 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195426) |
-| 195426 | La Spinetta Biancospino Moscato d'Asti DOCG 2025 | 2025 | 双支装（SKU 389688） | ¥229.90 | 在售 | 在售 | 350 | 2026/12/14 12:28:43 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195426) |
-| 195426 | La Spinetta Biancospino Moscato d'Asti DOCG 2025 | 2025 | 六支装（SKU 389689） | ¥668.00 | 在售 | 在售 | 116 | 2026/12/14 12:28:43 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195426) |
+| 195820 | Chateau des Tourelles 2017 | 2017 | 六支装（SKU 391976） | ¥239.00 | 未知 | 未知 | 未知 | 2026/12/14 12:29:51 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195820) |
+| 195426 | La Spinetta Biancospino Moscato d'Asti DOCG 2025 | 2025 | 单支（SKU 389687） | ¥119.90 | 未知 | 未知 | 未知 | 2026/12/14 12:28:43 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195426) |
+| 195426 | La Spinetta Biancospino Moscato d'Asti DOCG 2025 | 2025 | 双支装（SKU 389688） | ¥229.90 | 未知 | 未知 | 未知 | 2026/12/14 12:28:43 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195426) |
+| 195426 | La Spinetta Biancospino Moscato d'Asti DOCG 2025 | 2025 | 六支装（SKU 389689） | ¥668.00 | 未知 | 未知 | 未知 | 2026/12/14 12:28:43 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195426) |
 | 198150 | Bodegas Aalto P.S. Pagos Seleccionados Tinto 2022 | 2022 | 单支（SKU 395558） | ¥1199.00 | 未知 | 未知 | 未知 | 2026/12/7 17:58:33 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198150) |
 | 195371 | Weingut Konrad Pauly Graacher Himmerlreich Riesling Spatlese Fein-Herb 1998 | 1998 | 单支（SKU 389794） | ¥199.00 | 未知 | 未知 | 未知 | 2026/12/7 17:57:00 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195371) |
 | 195371 | Weingut Konrad Pauly Graacher Himmerlreich Riesling Spatlese Fein-Herb 1998 | 1998 | 双支装（SKU 389795） | ¥388.00 | 未知 | 未知 | 未知 | 2026/12/7 17:57:00 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195371) |
