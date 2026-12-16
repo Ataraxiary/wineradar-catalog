@@ -1,11 +1,13 @@
 # WineRadar 完整商品目录
 
-数据快照：2026/12/14 12:31:30 +08:00；本轮状态：failed；商品 355 款，规格 673 条。
+数据快照：2026/12/16 14:42:11 +08:00；本轮状态：partial；商品 355 款，规格 673 条。
 
 结构化权威数据：[catalog.json](https://ataraxiary.github.io/wineradar-catalog/catalog.json)；[更新与失败状态](https://ataraxiary.github.io/wineradar-catalog/status.md)。价格为规格总价。库存“未知”不等于售罄；最后验证时间表示历史成功读取时间，不表示当前仍有库存。
 
 | 商品 ID | 名称 | 年份 | 规格 / SKU | 价格（CNY） | 商品库存状态 | SKU 库存状态 | 当前 SKU 库存 | 库存最后验证时间（北京时间） | 原商品链接 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 196283 | Cordella Brunello di Montalcino DOCG 2019 / Baricci Colombaio di Montosoli Brunello di Montalcino DOCG | 2019 / 部分未标示 | 双支组合装（SKU 391813） | ¥598.00 | 在售 | 在售 | 55 | 2026/12/16 14:41:08 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196283) |
+| 195997 | Allan Scott Sauvignon Blanc 2026 / Taitira Sauvignon Blanc 2025 / Ara 'Single Estate' Sauvignon Blanc 2025 | 2026 / 2025 | 三支组合装（SKU 391455） | ¥199.90 | 在售 | 在售 | 89 | 2026/12/16 14:40:01 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195997) |
 | 195820 | Chateau des Tourelles 2017 | 2017 | 六支装（SKU 391976） | ¥239.00 | 未知 | 未知 | 未知 | 2026/12/14 12:29:51 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195820) |
 | 195426 | La Spinetta Biancospino Moscato d'Asti DOCG 2025 | 2025 | 单支（SKU 389687） | ¥119.90 | 未知 | 未知 | 未知 | 2026/12/14 12:28:43 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195426) |
 | 195426 | La Spinetta Biancospino Moscato d'Asti DOCG 2025 | 2025 | 双支装（SKU 389688） | ¥229.90 | 未知 | 未知 | 未知 | 2026/12/14 12:28:43 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195426) |
@@ -642,8 +644,6 @@
 | 196386 | Renzo Masi Contrappasso Rosso di Toscana IGT 2022 | 2022 | 双支装（SKU 391570） | ¥135.00 | 未知 | 未知 | 未知 | 2026/11/3 16:45:56 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196386) |
 | 196386 | Renzo Masi Contrappasso Rosso di Toscana IGT 2022 | 2022 | 六支原箱（SKU 391571） | ¥399.00 | 未知 | 未知 | 未知 | 2026/11/3 16:45:56 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196386) |
 | 196289 | Palari Faro 2016 | 2016 | 单支（SKU 391356） | ¥299.00 | 未知 | 未知 | 未知 | 2026/11/3 16:45:42 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196289) |
-| 196283 | Cordella Brunello di Montalcino DOCG 2019 / Baricci Colombaio di Montosoli Brunello di Montalcino DOCG | 2019 / 部分未标示 | 双支组合装（SKU 391813） | ¥598.00 | 未知 | 未知 | 未知 | 2026/11/3 16:45:28 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196283) |
-| 195997 | Allan Scott Sauvignon Blanc 2026 / Taitira Sauvignon Blanc 2025 / Ara 'Single Estate' Sauvignon Blanc 2025 | 2026 / 2025 | 三支组合装（SKU 391455） | ¥199.90 | 未知 | 未知 | 未知 | 2026/11/3 16:45:15 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195997) |
 | 195311 | Domaine Chandon de Briailles Savigny-les-Beaune Aux Fourneaux 2021 | 2021 | 单支（SKU 391580） | ¥369.00 | 未知 | 未知 | 未知 | 2026/11/3 16:01:07 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195311) |
 | 195232 | Schloss Saarstein Serriger Schloss Saarsteiner Riesling Kabinett 2022 | 2022 | 单支（SKU 389399） | ¥138.00 | 未知 | 未知 | 未知 | 2026/11/3 16:00:55 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195232) |
 | 195232 | Schloss Saarstein Serriger Schloss Saarsteiner Riesling Kabinett 2022 | 2022 | 双支装（SKU 389400） | ¥268.00 | 未知 | 未知 | 未知 | 2026/11/3 16:00:55 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195232) |
