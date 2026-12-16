@@ -56522,10 +56522,13 @@
       ],
       "minPrice": 598,
       "currency": "CNY",
-      "availability": "available",
+      "availability": "unknown",
       "observedAt": "2026-12-16T06:41:08.616Z",
-      "collectionStatus": "success",
-      "lastAttemptError": null,
+      "collectionStatus": "retained",
+      "lastAttemptError": {
+        "code": "not_refreshed",
+        "message": "Inventory was not refreshed in this collection"
+      },
       "verificationMethod": "page_xhr_visible_price",
       "discoverySources": [
         {
@@ -56540,9 +56543,9 @@
           "name": "双支组合装",
           "price": "598.00",
           "currency": "CNY",
-          "inventory": 55,
+          "inventory": null,
           "lastKnownInventory": 55,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-16T06:41:08.616Z",
           "inventoryConflict": false,
           "components": [
@@ -56591,10 +56594,13 @@
       ],
       "minPrice": 199.9,
       "currency": "CNY",
-      "availability": "available",
+      "availability": "unknown",
       "observedAt": "2026-12-16T06:40:01.625Z",
-      "collectionStatus": "success",
-      "lastAttemptError": null,
+      "collectionStatus": "retained",
+      "lastAttemptError": {
+        "code": "not_refreshed",
+        "message": "Inventory was not refreshed in this collection"
+      },
       "verificationMethod": "page_xhr_visible_price",
       "discoverySources": [
         {
@@ -56609,9 +56615,9 @@
           "name": "三支组合装",
           "price": "199.90",
           "currency": "CNY",
-          "inventory": 89,
+          "inventory": null,
           "lastKnownInventory": 89,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-16T06:40:01.625Z",
           "inventoryConflict": true,
           "components": [
