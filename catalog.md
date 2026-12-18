@@ -1,15 +1,27 @@
 # WineRadar 完整商品目录
 
-数据快照：2026/12/18 02:32:17 +08:00；本轮状态：partial；商品 355 款，规格 673 条。
+数据快照：2026/12/18 14:43:46 +08:00；本轮状态：partial；商品 360 款，规格 682 条。
 
 结构化权威数据：[catalog.json](https://ataraxiary.github.io/wineradar-catalog/catalog.json)；[更新与失败状态](https://ataraxiary.github.io/wineradar-catalog/status.md)。价格为规格总价。库存“未知”不等于售罄；最后验证时间表示历史成功读取时间，不表示当前仍有库存。
 
 | 商品 ID | 名称 | 年份 | 规格 / SKU | 价格（CNY） | 商品库存状态 | SKU 库存状态 | 当前 SKU 库存 | 库存最后验证时间（北京时间） | 原商品链接 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 196386 | Renzo Masi Contrappasso Rosso di Toscana IGT 2022 | 2022 | 单支（SKU 391569） | ¥69.90 | 在售 | 在售 | 804 | 2026/12/18 02:31:19 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196386) |
-| 196386 | Renzo Masi Contrappasso Rosso di Toscana IGT 2022 | 2022 | 双支装（SKU 391570） | ¥135.00 | 在售 | 在售 | 402 | 2026/12/18 02:31:19 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196386) |
-| 196386 | Renzo Masi Contrappasso Rosso di Toscana IGT 2022 | 2022 | 六支原箱（SKU 391571） | ¥399.00 | 在售 | 在售 | 134 | 2026/12/18 02:31:19 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196386) |
-| 196289 | Palari Faro 2016 | 2016 | 单支（SKU 391356） | ¥299.00 | 在售 | 在售 | 107 | 2026/12/18 02:30:19 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196289) |
+| 198353 | Domaine de la Chapelle Hermitage La Chapelle 2006 | 2006 | 单支（SKU 395582） | ¥1499.00 | 在售 | 在售 | 199 | 2026/12/18 14:43:02 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198353) |
+| 198337 | Immel Riesling RESERVE 2024 | 2024 | 单支（SKU 395537） | ¥169.00 | 在售 | 在售 | 111 | 2026/12/18 14:42:51 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198337) |
+| 198337 | Immel Riesling RESERVE 2024 | 2024 | 六支装（SKU 395538） | ¥989.00 | 在售 | 在售 | 18 | 2026/12/18 14:42:51 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198337) |
+| 198335 | Cavalli Tenuta degli Dei Chianti Classico 2018 | 2018 | 单支（SKU 395534） | ¥99.90 | 在售 | 在售 | 222 | 2026/12/18 14:42:27 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198335) |
+| 198335 | Cavalli Tenuta degli Dei Chianti Classico 2018 | 2018 | 双支装（SKU 395535） | ¥199.00 | 在售 | 在售 | 111 | 2026/12/18 14:42:27 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198335) |
+| 198335 | Cavalli Tenuta degli Dei Chianti Classico 2018 | 2018 | 六支原箱（SKU 395536） | ¥569.00 | 在售 | 在售 | 37 | 2026/12/18 14:42:27 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198335) |
+| 196489 | Palari Rosso del Soprano Sicilia IGT 2019 | 2019 | 单支（SKU 391890） | ¥169.00 | 在售 | 在售 | 57 | 2026/12/18 14:41:36 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196489) |
+| 196489 | Palari Rosso del Soprano Sicilia IGT 2019 | 2019 | 双支装（SKU 391884） | ¥329.00 | 在售 | 在售 | 28 | 2026/12/18 14:41:36 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196489) |
+| 196489 | Palari Rosso del Soprano Sicilia IGT 2019 | 2019 | 六支装（SKU 391885） | ¥979.00 | 在售 | 在售 | 9 | 2026/12/18 14:41:36 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196489) |
+| 198282 | Produttori del Barbaresco Rio Sordo Barbaresco Riserva DOCG 2020 | 2020 | 单支（SKU 395486） | ¥399.00 | 在售 | 在售 | 89 | 2026/12/18 14:41:10 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198282) |
+| 198282 | Produttori del Barbaresco Rio Sordo Barbaresco Riserva DOCG 2020 | 2020 | 双支装（SKU 395488） | ¥789.00 | 在售 | 在售 | 44 | 2026/12/18 14:41:10 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198282) |
+| 198281 | E. Pira & Figli Chiara Boschis Via Nuova 2020 | 2020 | 单支（SKU 395490） | ¥549.00 | 在售 | 在售 | 43 | 2026/12/18 14:41:00 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198281) |
+| 196386 | Renzo Masi Contrappasso Rosso di Toscana IGT 2022 | 2022 | 单支（SKU 391569） | ¥69.90 | 未知 | 未知 | 未知 | 2026/12/18 02:31:19 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196386) |
+| 196386 | Renzo Masi Contrappasso Rosso di Toscana IGT 2022 | 2022 | 双支装（SKU 391570） | ¥135.00 | 未知 | 未知 | 未知 | 2026/12/18 02:31:19 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196386) |
+| 196386 | Renzo Masi Contrappasso Rosso di Toscana IGT 2022 | 2022 | 六支原箱（SKU 391571） | ¥399.00 | 未知 | 未知 | 未知 | 2026/12/18 02:31:19 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196386) |
+| 196289 | Palari Faro 2016 | 2016 | 单支（SKU 391356） | ¥299.00 | 未知 | 未知 | 未知 | 2026/12/18 02:30:19 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196289) |
 | 196283 | Cordella Brunello di Montalcino DOCG 2019 / Baricci Colombaio di Montosoli Brunello di Montalcino DOCG | 2019 / 部分未标示 | 双支组合装（SKU 391813） | ¥598.00 | 未知 | 未知 | 未知 | 2026/12/16 14:41:08 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196283) |
 | 195997 | Allan Scott Sauvignon Blanc 2026 / Taitira Sauvignon Blanc 2025 / Ara 'Single Estate' Sauvignon Blanc 2025 | 2026 / 2025 | 三支组合装（SKU 391455） | ¥199.90 | 未知 | 未知 | 未知 | 2026/12/16 14:40:01 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195997) |
 | 195820 | Chateau des Tourelles 2017 | 2017 | 六支装（SKU 391976） | ¥239.00 | 未知 | 未知 | 未知 | 2026/12/14 12:29:51 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195820) |
@@ -641,9 +653,6 @@
 | 196537 | BAROLO DOCG SERRA | 未标示 | 单支（SKU 392065） | ¥399.00 | 未知 | 未知 | 未知 | 2026/11/3 16:46:25 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196537) |
 | 196537 | BAROLO DOCG SERRA | 未标示 | 双支装（SKU 392066） | ¥789.00 | 未知 | 未知 | 未知 | 2026/11/3 16:46:25 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196537) |
 | 196537 | BAROLO DOCG SERRA | 未标示 | 六支装（SKU 392067） | ¥2349.00 | 未知 | 未知 | 未知 | 2026/11/3 16:46:25 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196537) |
-| 196489 | Palari Rosso del Soprano Sicilia IGT 2019 | 2019 | 单支（SKU 391890） | ¥169.00 | 未知 | 未知 | 未知 | 2026/11/3 16:46:09 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196489) |
-| 196489 | Palari Rosso del Soprano Sicilia IGT 2019 | 2019 | 双支装（SKU 391884） | ¥329.00 | 未知 | 未知 | 未知 | 2026/11/3 16:46:09 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196489) |
-| 196489 | Palari Rosso del Soprano Sicilia IGT 2019 | 2019 | 六支装（SKU 391885） | ¥979.00 | 未知 | 未知 | 未知 | 2026/11/3 16:46:09 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196489) |
 | 195311 | Domaine Chandon de Briailles Savigny-les-Beaune Aux Fourneaux 2021 | 2021 | 单支（SKU 391580） | ¥369.00 | 未知 | 未知 | 未知 | 2026/11/3 16:01:07 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195311) |
 | 195232 | Schloss Saarstein Serriger Schloss Saarsteiner Riesling Kabinett 2022 | 2022 | 单支（SKU 389399） | ¥138.00 | 未知 | 未知 | 未知 | 2026/11/3 16:00:55 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195232) |
 | 195232 | Schloss Saarstein Serriger Schloss Saarsteiner Riesling Kabinett 2022 | 2022 | 双支装（SKU 389400） | ¥268.00 | 未知 | 未知 | 未知 | 2026/11/3 16:00:55 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=195232) |
