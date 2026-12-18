@@ -1,23 +1,32 @@
 # WineRadar 完整商品目录
 
-数据快照：2026/12/18 14:43:46 +08:00；本轮状态：partial；商品 360 款，规格 682 条。
+数据快照：2026/12/19 02:13:49 +08:00；本轮状态：partial；商品 365 款，规格 689 条。
 
 结构化权威数据：[catalog.json](https://ataraxiary.github.io/wineradar-catalog/catalog.json)；[更新与失败状态](https://ataraxiary.github.io/wineradar-catalog/status.md)。价格为规格总价。库存“未知”不等于售罄；最后验证时间表示历史成功读取时间，不表示当前仍有库存。
 
 | 商品 ID | 名称 | 年份 | 规格 / SKU | 价格（CNY） | 商品库存状态 | SKU 库存状态 | 当前 SKU 库存 | 库存最后验证时间（北京时间） | 原商品链接 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 198353 | Domaine de la Chapelle Hermitage La Chapelle 2006 | 2006 | 单支（SKU 395582） | ¥1499.00 | 在售 | 在售 | 199 | 2026/12/18 14:43:02 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198353) |
-| 198337 | Immel Riesling RESERVE 2024 | 2024 | 单支（SKU 395537） | ¥169.00 | 在售 | 在售 | 111 | 2026/12/18 14:42:51 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198337) |
-| 198337 | Immel Riesling RESERVE 2024 | 2024 | 六支装（SKU 395538） | ¥989.00 | 在售 | 在售 | 18 | 2026/12/18 14:42:51 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198337) |
-| 198335 | Cavalli Tenuta degli Dei Chianti Classico 2018 | 2018 | 单支（SKU 395534） | ¥99.90 | 在售 | 在售 | 222 | 2026/12/18 14:42:27 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198335) |
-| 198335 | Cavalli Tenuta degli Dei Chianti Classico 2018 | 2018 | 双支装（SKU 395535） | ¥199.00 | 在售 | 在售 | 111 | 2026/12/18 14:42:27 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198335) |
-| 198335 | Cavalli Tenuta degli Dei Chianti Classico 2018 | 2018 | 六支原箱（SKU 395536） | ¥569.00 | 在售 | 在售 | 37 | 2026/12/18 14:42:27 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198335) |
-| 196489 | Palari Rosso del Soprano Sicilia IGT 2019 | 2019 | 单支（SKU 391890） | ¥169.00 | 在售 | 在售 | 57 | 2026/12/18 14:41:36 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196489) |
-| 196489 | Palari Rosso del Soprano Sicilia IGT 2019 | 2019 | 双支装（SKU 391884） | ¥329.00 | 在售 | 在售 | 28 | 2026/12/18 14:41:36 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196489) |
-| 196489 | Palari Rosso del Soprano Sicilia IGT 2019 | 2019 | 六支装（SKU 391885） | ¥979.00 | 在售 | 在售 | 9 | 2026/12/18 14:41:36 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196489) |
-| 198282 | Produttori del Barbaresco Rio Sordo Barbaresco Riserva DOCG 2020 | 2020 | 单支（SKU 395486） | ¥399.00 | 在售 | 在售 | 89 | 2026/12/18 14:41:10 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198282) |
-| 198282 | Produttori del Barbaresco Rio Sordo Barbaresco Riserva DOCG 2020 | 2020 | 双支装（SKU 395488） | ¥789.00 | 在售 | 在售 | 44 | 2026/12/18 14:41:10 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198282) |
-| 198281 | E. Pira & Figli Chiara Boschis Via Nuova 2020 | 2020 | 单支（SKU 395490） | ¥549.00 | 在售 | 在售 | 43 | 2026/12/18 14:41:00 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198281) |
+| 197974 | Torbreck Runrig Shiraz - Viognier 2004 | 2004 | 单支（SKU 395646） | ¥1699.00 | 在售 | 在售 | 6 | 2026/12/19 02:13:41 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=197974) |
+| 198358 | Chateau Angelus 2013 | 2013 | 单支（SKU 395633） | ¥2499.00 | 在售 | 在售 | 189 | 2026/12/19 02:13:29 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198358) |
+| 198228 | George Duboeuf Beaujolais Villages Nouveau（Pigeon） | 未标示 | 单支（SKU 395296） | ¥135.00 | 在售 | 在售 | 171 | 2026/12/19 02:12:32 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198228) |
+| 198228 | George Duboeuf Beaujolais Villages Nouveau（Pigeon） | 未标示 | 双支装（SKU 395297） | ¥259.00 | 在售 | 在售 | 85 | 2026/12/19 02:12:32 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198228) |
+| 198228 | George Duboeuf Beaujolais Villages Nouveau（Pigeon） | 未标示 | 六支装（SKU 395299） | ¥759.00 | 在售 | 在售 | 28 | 2026/12/19 02:12:32 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198228) |
+| 198072 | Rotem & Mounir Saouma Chateauneuf-du-Pape 'Omnia' | 2020 | 单支（SKU 394997） | ¥699.00 | 在售 | 在售 | 15 | 2026/12/19 02:12:17 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198072) |
+| 196541 | Alfred Gratien Brut Champagne 1.5L | 未标示 | 单支（SKU 391959） | ¥599.00 | 在售 | 在售 | 44 | 2026/12/19 02:11:55 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196541) |
+| 196541 | Alfred Gratien Brut Champagne 1.5L | 未标示 | 六支装（SKU 391960） | ¥3549.00 | 在售 | 在售 | 7 | 2026/12/19 02:11:55 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196541) |
+| 196956 | Domaine Michel Gros Vosne-Romanee 2022 | 2022 | 单支（SKU 395097） | ¥899.00 | 在售 | 在售 | 17 | 2026/12/19 02:11:44 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196956) |
+| 198353 | Domaine de la Chapelle Hermitage La Chapelle 2006 | 2006 | 单支（SKU 395582） | ¥1499.00 | 未知 | 未知 | 未知 | 2026/12/18 14:43:02 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198353) |
+| 198337 | Immel Riesling RESERVE 2024 | 2024 | 单支（SKU 395537） | ¥169.00 | 未知 | 未知 | 未知 | 2026/12/18 14:42:51 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198337) |
+| 198337 | Immel Riesling RESERVE 2024 | 2024 | 六支装（SKU 395538） | ¥989.00 | 未知 | 未知 | 未知 | 2026/12/18 14:42:51 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198337) |
+| 198335 | Cavalli Tenuta degli Dei Chianti Classico 2018 | 2018 | 单支（SKU 395534） | ¥99.90 | 未知 | 未知 | 未知 | 2026/12/18 14:42:27 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198335) |
+| 198335 | Cavalli Tenuta degli Dei Chianti Classico 2018 | 2018 | 双支装（SKU 395535） | ¥199.00 | 未知 | 未知 | 未知 | 2026/12/18 14:42:27 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198335) |
+| 198335 | Cavalli Tenuta degli Dei Chianti Classico 2018 | 2018 | 六支原箱（SKU 395536） | ¥569.00 | 未知 | 未知 | 未知 | 2026/12/18 14:42:27 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198335) |
+| 196489 | Palari Rosso del Soprano Sicilia IGT 2019 | 2019 | 单支（SKU 391890） | ¥169.00 | 未知 | 未知 | 未知 | 2026/12/18 14:41:36 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196489) |
+| 196489 | Palari Rosso del Soprano Sicilia IGT 2019 | 2019 | 双支装（SKU 391884） | ¥329.00 | 未知 | 未知 | 未知 | 2026/12/18 14:41:36 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196489) |
+| 196489 | Palari Rosso del Soprano Sicilia IGT 2019 | 2019 | 六支装（SKU 391885） | ¥979.00 | 未知 | 未知 | 未知 | 2026/12/18 14:41:36 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196489) |
+| 198282 | Produttori del Barbaresco Rio Sordo Barbaresco Riserva DOCG 2020 | 2020 | 单支（SKU 395486） | ¥399.00 | 未知 | 未知 | 未知 | 2026/12/18 14:41:10 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198282) |
+| 198282 | Produttori del Barbaresco Rio Sordo Barbaresco Riserva DOCG 2020 | 2020 | 双支装（SKU 395488） | ¥789.00 | 未知 | 未知 | 未知 | 2026/12/18 14:41:10 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198282) |
+| 198281 | E. Pira & Figli Chiara Boschis Via Nuova 2020 | 2020 | 单支（SKU 395490） | ¥549.00 | 未知 | 未知 | 未知 | 2026/12/18 14:41:00 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198281) |
 | 196386 | Renzo Masi Contrappasso Rosso di Toscana IGT 2022 | 2022 | 单支（SKU 391569） | ¥69.90 | 未知 | 未知 | 未知 | 2026/12/18 02:31:19 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196386) |
 | 196386 | Renzo Masi Contrappasso Rosso di Toscana IGT 2022 | 2022 | 双支装（SKU 391570） | ¥135.00 | 未知 | 未知 | 未知 | 2026/12/18 02:31:19 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196386) |
 | 196386 | Renzo Masi Contrappasso Rosso di Toscana IGT 2022 | 2022 | 六支原箱（SKU 391571） | ¥399.00 | 未知 | 未知 | 未知 | 2026/12/18 02:31:19 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196386) |
@@ -645,8 +654,6 @@
 | 196281 | Olivier Riviere Vinas De Eusebio - 2016 | 2016 | 双支装（SKU 391333） | ¥588.00 | 未知 | 未知 | 未知 | 2026/11/3 16:53:20 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196281) |
 | 196281 | Olivier Riviere Vinas De Eusebio - 2016 | 2016 | 六支装（SKU 391334） | ¥1728.00 | 未知 | 未知 | 未知 | 2026/11/3 16:53:20 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196281) |
 | 196657 | Ferrer Bobet Seleccio Especial Vinyes Velles 2019 | 2019 | 单支（SKU 392197） | ¥699.00 | 未知 | 未知 | 未知 | 2026/11/3 16:47:06 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196657) |
-| 196541 | Alfred Gratien Brut Champagne 1.5L | 未标示 | 单支（SKU 391959） | ¥599.00 | 未知 | 未知 | 未知 | 2026/11/3 16:46:52 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196541) |
-| 196541 | Alfred Gratien Brut Champagne 1.5L | 未标示 | 六支装（SKU 391960） | ¥3549.00 | 未知 | 未知 | 未知 | 2026/11/3 16:46:52 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196541) |
 | 196540 | Auntsfield Single Vineyard Pinot Noir 2023 | 2023 | 单支（SKU 391956） | ¥179.00 | 未知 | 未知 | 未知 | 2026/11/3 16:46:38 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196540) |
 | 196540 | Auntsfield Single Vineyard Pinot Noir 2023 | 2023 | 双支装（SKU 391957） | ¥348.00 | 未知 | 未知 | 未知 | 2026/11/3 16:46:38 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196540) |
 | 196540 | Auntsfield Single Vineyard Pinot Noir 2023 | 2023 | 六支装（SKU 391958） | ¥999.90 | 未知 | 未知 | 未知 | 2026/11/3 16:46:38 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196540) |
