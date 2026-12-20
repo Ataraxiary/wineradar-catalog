@@ -1,11 +1,16 @@
 # WineRadar 完整商品目录
 
-数据快照：2026/12/19 02:13:49 +08:00；本轮状态：failed；商品 365 款，规格 689 条。
+数据快照：2026/12/21 01:52:21 +08:00；本轮状态：partial；商品 368 款，规格 694 条。
 
 结构化权威数据：[catalog.json](https://ataraxiary.github.io/wineradar-catalog/catalog.json)；[更新与失败状态](https://ataraxiary.github.io/wineradar-catalog/status.md)。价格为规格总价。库存“未知”不等于售罄；最后验证时间表示历史成功读取时间，不表示当前仍有库存。
 
 | 商品 ID | 名称 | 年份 | 规格 / SKU | 价格（CNY） | 商品库存状态 | SKU 库存状态 | 当前 SKU 库存 | 库存最后验证时间（北京时间） | 原商品链接 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 198413 | Domaine Georges Noellat Nuits-Saint-Georges | 2020 | 单支（SKU 395649） | ¥499.00 | 在售 | 在售 | 1 | 2026/12/21 01:52:13 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198413) |
+| 198412 | Nada Fiorenzo Rombone Barbaresco DOCG 2018 | 2018 | 单支（SKU 395645） | ¥599.00 | 在售 | 在售 | 1 | 2026/12/21 01:52:03 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198412) |
+| 198284 | 2016 Raul Perez 'El Rapolao' Lomas de Valtuille | 2016 | 单支（SKU 395664） | ¥199.90 | 在售 | 在售 | 15 | 2026/12/21 01:50:04 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198284) |
+| 198284 | 2016 Raul Perez 'El Rapolao' Lomas de Valtuille | 2016 | 双支装（SKU 395665） | ¥389.90 | 在售 | 在售 | 7 | 2026/12/21 01:50:04 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198284) |
+| 198284 | 2016 Raul Perez 'El Rapolao' Lomas de Valtuille | 2016 | 六支装（SKU 395666） | ¥1159.00 | 在售 | 在售 | 2 | 2026/12/21 01:50:04 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198284) |
 | 197974 | Torbreck Runrig Shiraz - Viognier 2004 | 2004 | 单支（SKU 395646） | ¥1699.00 | 未知 | 未知 | 未知 | 2026/12/19 02:13:41 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=197974) |
 | 198358 | Chateau Angelus 2013 | 2013 | 单支（SKU 395633） | ¥2499.00 | 未知 | 未知 | 未知 | 2026/12/19 02:13:29 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198358) |
 | 198228 | George Duboeuf Beaujolais Villages Nouveau（Pigeon） | 未标示 | 单支（SKU 395296） | ¥135.00 | 未知 | 未知 | 未知 | 2026/12/19 02:12:32 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198228) |
