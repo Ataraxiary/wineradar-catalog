@@ -58537,10 +58537,13 @@
       ],
       "minPrice": 499,
       "currency": "CNY",
-      "availability": "available",
+      "availability": "unknown",
       "observedAt": "2026-12-20T17:52:13.808Z",
-      "collectionStatus": "success",
-      "lastAttemptError": null,
+      "collectionStatus": "retained",
+      "lastAttemptError": {
+        "code": "not_refreshed",
+        "message": "Inventory was not refreshed in this collection"
+      },
       "verificationMethod": "page_xhr_visible_price",
       "discoverySources": [
         {
@@ -58555,9 +58558,9 @@
           "name": "单支",
           "price": "499.00",
           "currency": "CNY",
-          "inventory": 1,
+          "inventory": null,
           "lastKnownInventory": 1,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-20T17:52:13.808Z",
           "inventoryConflict": true,
           "components": [
@@ -58596,10 +58599,13 @@
       ],
       "minPrice": 599,
       "currency": "CNY",
-      "availability": "available",
+      "availability": "unknown",
       "observedAt": "2026-12-20T17:52:03.109Z",
-      "collectionStatus": "success",
-      "lastAttemptError": null,
+      "collectionStatus": "retained",
+      "lastAttemptError": {
+        "code": "not_refreshed",
+        "message": "Inventory was not refreshed in this collection"
+      },
       "verificationMethod": "page_xhr_visible_price",
       "discoverySources": [
         {
@@ -58614,9 +58620,9 @@
           "name": "单支",
           "price": "599.00",
           "currency": "CNY",
-          "inventory": 1,
+          "inventory": null,
           "lastKnownInventory": 1,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-20T17:52:03.109Z",
           "inventoryConflict": true,
           "components": [
@@ -58655,10 +58661,13 @@
       ],
       "minPrice": 199.9,
       "currency": "CNY",
-      "availability": "available",
+      "availability": "unknown",
       "observedAt": "2026-12-20T17:50:04.655Z",
-      "collectionStatus": "success",
-      "lastAttemptError": null,
+      "collectionStatus": "retained",
+      "lastAttemptError": {
+        "code": "not_refreshed",
+        "message": "Inventory was not refreshed in this collection"
+      },
       "verificationMethod": "page_xhr_visible_price",
       "discoverySources": [
         {
@@ -58673,9 +58682,9 @@
           "name": "单支",
           "price": "199.90",
           "currency": "CNY",
-          "inventory": 15,
+          "inventory": null,
           "lastKnownInventory": 15,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-20T17:50:04.655Z",
           "inventoryConflict": true,
           "components": [
@@ -58691,9 +58700,9 @@
           "name": "双支装",
           "price": "389.90",
           "currency": "CNY",
-          "inventory": 7,
+          "inventory": null,
           "lastKnownInventory": 7,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-20T17:50:04.655Z",
           "inventoryConflict": true,
           "components": [
@@ -58709,9 +58718,9 @@
           "name": "六支装",
           "price": "1159.00",
           "currency": "CNY",
-          "inventory": 2,
+          "inventory": null,
           "lastKnownInventory": 2,
-          "availability": "available_reported_by_api",
+          "availability": "unknown",
           "observedAt": "2026-12-20T17:50:04.655Z",
           "inventoryConflict": true,
           "components": [

@@ -4,46 +4,35 @@
 
 | 字段 | 值 |
 | --- | --- |
-| 采集状态 | partial |
+| 采集状态 | failed |
 | 目录商品数 | 368 |
 | 持久队列累计候选 ID 数 | 1006 |
 | 本轮页面观察到的唯一候选 ID 数 | 150 |
 | 尚未验证详情的候选 ID 数 | 635 |
 | 历史已验证详情商品数 | 368 |
 | 历史已验证库存 SKU 数 | 694 |
-| 本轮成功更新 | 3 |
+| 本轮成功更新 | 0 |
 | 本轮公开接口恢复成功 | 0 |
-| 本轮详情成功率 | 100.0% |
-| 本轮运行耗时 | 280 秒 |
-| 本轮已验证库存 SKU 数 | 5 |
-| 本轮失败 | 0 |
-| 本轮不适合公开目录的商品 | 12 |
+| 本轮详情成功率 | 未记录 |
+| 本轮运行耗时 | 未记录 |
+| 本轮已验证库存 SKU 数 | 0 |
+| 本轮失败 | 1 |
+| 本轮不适合公开目录的商品 | 0 |
 | 价格保密待复查候选 ID 数 | 119 |
-| 当前库存未知商品数 | 365 |
-| 历史库存已失效的商品数 | 365 |
+| 当前库存未知商品数 | 368 |
+| 历史库存已失效的商品数 | 368 |
 | 保留历史数据 | 是 |
 | 商品目录快照时间（北京时间） | 2026/12/21 01:52:21 +08:00 |
 | 最近成功采集时间（北京时间） | 2026/12/21 01:52:21 +08:00 |
-| 最近采集结束时间（北京时间） | 2026/12/21 01:52:21 +08:00 |
+| 最近采集结束时间（北京时间） | 2026/12/21 15:17:25 +08:00 |
 | 数据新鲜度界限（北京时间） | 2026/12/21 19:52:21 +08:00 |
-| 最近采集运行链接 | [GitHub Actions](https://github.com/Ataraxiary/wineradar-catalog/actions/runs/50658804082) |
+| 最近采集运行链接 | [GitHub Actions](https://github.com/Ataraxiary/wineradar-catalog/actions/runs/50749846212) |
 
 ## 本轮失败或未入库记录
 
 | 商品 ID | 代码 | 原因 | 时间（北京时间） |
 | --- | --- | --- | --- |
-| 193473 | price_not_public | Public page does not display a product price | 2026/12/21 01:49:30 +08:00 |
-| 198063 | price_not_public | Public page does not display a product price | 2026/12/21 01:49:42 +08:00 |
-| 198160 | price_not_public | Public page does not display a product price | 2026/12/21 01:49:54 +08:00 |
-| 198293 | price_not_public | Public page does not display a product price | 2026/12/21 01:50:16 +08:00 |
-| 195232 | price_not_public | Public page does not display a product price | 2026/12/21 01:50:29 +08:00 |
-| 198357 | price_not_public | Public page does not display a product price | 2026/12/21 01:50:41 +08:00 |
-| 198370 | price_not_public | Public page does not display a product price | 2026/12/21 01:50:53 +08:00 |
-| 198387 | price_not_public | Public page does not display a product price | 2026/12/21 01:51:05 +08:00 |
-| 198388 | price_not_public | Public page does not display a product price | 2026/12/21 01:51:17 +08:00 |
-| 196281 | price_not_public | Public page does not display a product price | 2026/12/21 01:51:29 +08:00 |
-| 198390 | price_not_public | Public page does not display a product price | 2026/12/21 01:51:40 +08:00 |
-| 198398 | price_not_public | Public page does not display a product price | 2026/12/21 01:51:52 +08:00 |
+| — | workflow_browser_failed | Workflow step failed before a successful collection; inspect the linked run | 2026/12/21 15:17:25 +08:00 |
 
 ## 本轮发现入口
 
