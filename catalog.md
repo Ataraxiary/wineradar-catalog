@@ -1,16 +1,16 @@
 # WineRadar 完整商品目录
 
-数据快照：2026/12/22 15:41:02 +08:00；本轮状态：partial；商品 369 款，规格 695 条。
+数据快照：2026/12/22 15:41:02 +08:00；本轮状态：failed；商品 369 款，规格 695 条。
 
 结构化权威数据：[catalog.json](https://ataraxiary.github.io/wineradar-catalog/catalog.json)；[更新与失败状态](https://ataraxiary.github.io/wineradar-catalog/status.md)。价格为规格总价。库存“未知”不等于售罄；最后验证时间表示历史成功读取时间，不表示当前仍有库存。
 
 | 商品 ID | 名称 | 年份 | 规格 / SKU | 价格（CNY） | 商品库存状态 | SKU 库存状态 | 当前 SKU 库存 | 库存最后验证时间（北京时间） | 原商品链接 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 198375 | Envinate 'Migan' Tinto 2020 | 2020 | 单支（SKU 395719） | ¥359.00 | 在售 | 在售 | 6 | 2026/12/22 15:40:53 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198375) |
-| 196759 | XiaoLing霄岭干红葡萄酒 / Rippon Mature Vines Pinot Noir 2019 | 2019 / 部分未标示 | 霄岭干红2020单支赠睿境Rippon黑皮诺2019单支（SKU 392852） | ¥1499.00 | 在售 | 在售 | 18 | 2026/12/22 15:40:07 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196759) |
-| 196754 | 2017 Boroli Barolo DOCG | 2017 | 单支（SKU 392803） | ¥175.00 | 在售 | 在售 | 151 | 2026/12/22 15:39:07 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196754) |
-| 196754 | 2017 Boroli Barolo DOCG | 2017 | 双支装（SKU 392804） | ¥345.00 | 在售 | 在售 | 75 | 2026/12/22 15:39:07 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196754) |
-| 196754 | 2017 Boroli Barolo DOCG | 2017 | 六支装（SKU 392805） | ¥1025.00 | 在售 | 在售 | 25 | 2026/12/22 15:39:07 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196754) |
+| 198375 | Envinate 'Migan' Tinto 2020 | 2020 | 单支（SKU 395719） | ¥359.00 | 未知 | 未知 | 未知 | 2026/12/22 15:40:53 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198375) |
+| 196759 | XiaoLing霄岭干红葡萄酒 / Rippon Mature Vines Pinot Noir 2019 | 2019 / 部分未标示 | 霄岭干红2020单支赠睿境Rippon黑皮诺2019单支（SKU 392852） | ¥1499.00 | 未知 | 未知 | 未知 | 2026/12/22 15:40:07 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196759) |
+| 196754 | 2017 Boroli Barolo DOCG | 2017 | 单支（SKU 392803） | ¥175.00 | 未知 | 未知 | 未知 | 2026/12/22 15:39:07 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196754) |
+| 196754 | 2017 Boroli Barolo DOCG | 2017 | 双支装（SKU 392804） | ¥345.00 | 未知 | 未知 | 未知 | 2026/12/22 15:39:07 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196754) |
+| 196754 | 2017 Boroli Barolo DOCG | 2017 | 六支装（SKU 392805） | ¥1025.00 | 未知 | 未知 | 未知 | 2026/12/22 15:39:07 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=196754) |
 | 198413 | Domaine Georges Noellat Nuits-Saint-Georges | 2020 | 单支（SKU 395649） | ¥499.00 | 未知 | 未知 | 未知 | 2026/12/21 01:52:13 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198413) |
 | 198412 | Nada Fiorenzo Rombone Barbaresco DOCG 2018 | 2018 | 单支（SKU 395645） | ¥599.00 | 未知 | 未知 | 未知 | 2026/12/21 01:52:03 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198412) |
 | 198284 | 2016 Raul Perez 'El Rapolao' Lomas de Valtuille | 2016 | 单支（SKU 395664） | ¥199.90 | 未知 | 未知 | 未知 | 2026/12/21 01:50:04 +08:00 | [原商品](https://h5.vinehoo.com/pages/goods-detail/goods-detail?id=198284) |
