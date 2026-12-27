@@ -14,39 +14,34 @@
 | 本轮成功更新 | 0 |
 | 本轮公开接口恢复成功 | 0 |
 | 本轮详情成功率 | 0.0% |
-| 本轮运行耗时 | 286 秒 |
+| 本轮运行耗时 | 363 秒 |
 | 本轮已验证库存 SKU 数 | 0 |
-| 本轮失败 | 1 |
-| 本轮不适合公开目录的商品 | 14 |
-| 价格保密待复查候选 ID 数 | 130 |
+| 本轮失败 | 4 |
+| 本轮不适合公开目录的商品 | 6 |
+| 价格保密待复查候选 ID 数 | 127 |
 | 当前库存未知商品数 | 369 |
 | 历史库存已失效的商品数 | 369 |
 | 保留历史数据 | 是 |
 | 商品目录快照时间（北京时间） | 2026/12/22 15:41:02 +08:00 |
 | 最近成功采集时间（北京时间） | 2026/12/22 15:41:02 +08:00 |
-| 最近采集结束时间（北京时间） | 2026/12/27 02:11:33 +08:00 |
+| 最近采集结束时间（北京时间） | 2026/12/27 15:23:44 +08:00 |
 | 数据新鲜度界限（北京时间） | 2026/12/23 09:41:02 +08:00 |
-| 最近采集运行链接 | [GitHub Actions](https://github.com/Ataraxiary/wineradar-catalog/actions/runs/51987134552) |
+| 最近采集运行链接 | [GitHub Actions](https://github.com/Ataraxiary/wineradar-catalog/actions/runs/52073959227) |
 
 ## 本轮失败或未入库记录
 
 | 商品 ID | 代码 | 原因 | 时间（北京时间） |
 | --- | --- | --- | --- |
-| 167797 | response_timeout | Timed out waiting for detail+inventory; no transport failure reported | 2026/12/27 02:08:05 +08:00 |
-| 197930 | price_not_public | Public page does not display a product price | 2026/12/27 02:08:50 +08:00 |
-| 197933 | price_not_public | Public page does not display a product price | 2026/12/27 02:09:02 +08:00 |
-| 198067 | price_not_public | Public page does not display a product price | 2026/12/27 02:09:15 +08:00 |
-| 198109 | price_not_public | Public page does not display a product price | 2026/12/27 02:09:27 +08:00 |
-| 189889 | price_not_public | Public page does not display a product price | 2026/12/27 02:09:39 +08:00 |
-| 198133 | price_not_public | Public page does not display a product price | 2026/12/27 02:09:51 +08:00 |
-| 197639 | price_not_public | Public page does not display a product price | 2026/12/27 02:10:03 +08:00 |
-| 198129 | price_not_public | Public page does not display a product price | 2026/12/27 02:10:15 +08:00 |
-| 198166 | price_not_public | Public page does not display a product price | 2026/12/27 02:10:26 +08:00 |
-| 192743 | price_not_public | Public page does not display a product price | 2026/12/27 02:10:38 +08:00 |
-| 198187 | price_not_public | Public page does not display a product price | 2026/12/27 02:10:50 +08:00 |
-| 198194 | price_not_public | Public page does not display a product price | 2026/12/27 02:11:02 +08:00 |
-| 198202 | price_not_public | Public page does not display a product price | 2026/12/27 02:11:14 +08:00 |
-| 195047 | price_not_public | Public page does not display a product price | 2026/12/27 02:11:25 +08:00 |
+| 167797 | response_timeout | Timed out waiting for detail+inventory; no transport failure reported | 2026/12/27 15:19:00 +08:00 |
+| 197278 | price_not_public | Public page does not display a product price | 2026/12/27 15:19:48 +08:00 |
+| 194197 | price_not_public | Public page does not display a product price | 2026/12/27 15:20:01 +08:00 |
+| 180018 | price_not_public | Public page does not display a product price | 2026/12/27 15:20:12 +08:00 |
+| 194439 | price_not_public | Public page does not display a product price | 2026/12/27 15:20:26 +08:00 |
+| 185232 | price_not_public | Public page does not display a product price | 2026/12/27 15:20:39 +08:00 |
+| 195686 | price_not_public | Public page does not display a product price | 2026/12/27 15:21:05 +08:00 |
+| 197825 | request_failed | page.goto: Timeout 45000ms exceeded. | 2026/12/27 15:21:58 +08:00 |
+| 197827 | request_failed | page.goto: Timeout 45000ms exceeded. | 2026/12/27 15:22:51 +08:00 |
+| 197856 | request_failed | page.goto: Timeout 45000ms exceeded. | 2026/12/27 15:23:44 +08:00 |
 
 ## 本轮发现入口
 
