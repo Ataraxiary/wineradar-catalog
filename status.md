@@ -7,16 +7,16 @@
 | 采集状态 | failed |
 | 目录商品数 | 369 |
 | 持久队列累计候选 ID 数 | 1123 |
-| 本轮页面观察到的唯一候选 ID 数 | 未记录 |
+| 本轮页面观察到的唯一候选 ID 数 | 0 |
 | 尚未验证详情的候选 ID 数 | 751 |
 | 历史已验证详情商品数 | 369 |
 | 历史已验证库存 SKU 数 | 695 |
 | 本轮成功更新 | 0 |
 | 本轮公开接口恢复成功 | 0 |
-| 本轮详情成功率 | 未记录 |
-| 本轮运行耗时 | 23 秒 |
+| 本轮详情成功率 | 0.0% |
+| 本轮运行耗时 | 246 秒 |
 | 本轮已验证库存 SKU 数 | 0 |
-| 本轮失败 | 1 |
+| 本轮失败 | 3 |
 | 本轮不适合公开目录的商品 | 0 |
 | 价格保密待复查候选 ID 数 | 129 |
 | 当前库存未知商品数 | 369 |
@@ -24,20 +24,24 @@
 | 保留历史数据 | 是 |
 | 商品目录快照时间（北京时间） | 2026/12/22 15:41:02 +08:00 |
 | 最近成功采集时间（北京时间） | 2026/12/22 15:41:02 +08:00 |
-| 最近采集结束时间（北京时间） | 2027/1/1 04:34:15 +08:00 |
+| 最近采集结束时间（北京时间） | 2027/1/1 16:27:34 +08:00 |
 | 数据新鲜度界限（北京时间） | 2026/12/23 09:41:02 +08:00 |
-| 最近采集运行链接 | [GitHub Actions](https://github.com/Ataraxiary/wineradar-catalog/actions/runs/53034018471) |
+| 最近采集运行链接 | [GitHub Actions](https://github.com/Ataraxiary/wineradar-catalog/actions/runs/53112555651) |
 
 ## 本轮失败或未入库记录
 
 | 商品 ID | 代码 | 原因 | 时间（北京时间） |
 | --- | --- | --- | --- |
-| — | collection_failed | apiRequestContext.get: Timeout 20000ms exceeded. | 2027/1/1 04:34:15 +08:00 |
+| 191694 | response_timeout | Timed out waiting for detail+inventory; no transport failure reported | 2027/1/1 16:24:47 +08:00 |
+| 197549 | response_timeout | Timed out waiting for detail+inventory; no transport failure reported | 2027/1/1 16:26:11 +08:00 |
+| 197612 | response_timeout | Timed out waiting for detail+inventory; no transport failure reported | 2027/1/1 16:27:34 +08:00 |
 
 ## 本轮发现入口
 
 | 入口 | 观察到的候选数 | 入口错误 |
 | --- | --- | --- |
+| 现货速发 | 0 | 无 |
+| 普通商城 | 0 | discovery_navigation_failed |
 
 ## 已验证详情商品的产国
 
